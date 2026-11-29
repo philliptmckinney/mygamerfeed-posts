@@ -67,13 +67,17 @@ Every reel opens with a 0.2 s cover frame built for the profile grid (`tools/cov
      knows the topic and why it matters to them, from the voice AND the on-screen text. The first frame's text matches
      the hook Tyler chose from the script's hook options. Fail it if the first 2 seconds are setup, a logo or a pause.
    - Data reels reach the chart within 3 seconds.
-   - The closing question and the follow card are one combined card of about 2 seconds.
-   - Merch CTA (Nov 26): every reel has the merch line and merch card (assets/endcards, or ~/mygamerfeed/images/mgf-merch-endcard*.png)
-     right BEFORE the closing question: ...follow line, merch CTA, question, end card. About 0.25 s of air on each side,
-     no dead gap. Music plays straight through the CTA (never a restart or jump), at bed level under the voice.
-     Through Cyber Monday use the BLACKFRIDAY20 card and Tyler's recorded line (2026.11.26 - 1.wav, 90.30-99.20 s);
-     after that use the everyday card and a new general merch line.
-   - The script has one natural share line ("Send this to...") before the closing question.
+   - Retention audit rules (Nov 28, approved by Tyler; from Studio retention on 14 YouTube Shorts and 7 TikToks):
+     a. Frame 1 already shows the hook text, over motion (mascot pose change or game footage). No slam-in delay:
+        TikTok viewers leave at 0:01 to 0:02 on every reel, before a slammed headline finishes landing.
+     b. Hook straight into point 1 with no reset or re-title. YouTube loses 25 to 35% at seconds 4 to 8 on news-style
+        reels; the reels that went straight into the first point (patch, Switch 2 settings) lost about 10%.
+     c. End on the payoff and cut. No "Subscribe"/"Follow" line, no merch card and no end card inside the video, so it
+        loops. About half the remaining viewers left the moment "Subscribe for..." appeared, and the Black Friday merch
+        card took retention from 37% to 9% in 3 seconds. Save one tip or fact for the last line as the payoff.
+     d. The follow ask, gear line and store link live in the caption and a pinned comment only.
+     This replaces the Nov 26 in-video merch CTA rule and the combined question/follow card. The Cyber Monday reel
+     (Nov 30) was built before this rule and keeps its merch card.
 8. Safe zones: no text or pills in the top 260 px (Instagram back arrow and + button, TikTok top bar) or the bottom 420 px and right 140 px (captions and action buttons).
    One source credit only.
 
