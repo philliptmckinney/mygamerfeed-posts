@@ -1,0 +1,252 @@
+{
+ "vo": "assets/silent-0.3s.wav",
+ "music": "~/mygamerfeed/Music/Falls_Endless_Adventures_instrumental_2_56.mp3",
+ "music_offset": 20.0,
+ "tag": "GTA 6",
+ "tail": 24.4,
+ "seed": 33,
+ "cover": {
+  "l1": "3 GTA 6 SETTINGS",
+  "l2": "YOU MISSED",
+  "stamp": "CHANGE THESE",
+  "stamp_color": "red",
+  "pose": "thinking_a"
+ },
+ "scenes": [
+  {
+   "t0": 0.0,
+   "t1": 3.2,
+   "kind": "text",
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "3 GTA 6 SETTINGS",
+     "size": 110,
+     "y": 440,
+     "anim": "pop"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "text": "YOU MISSED",
+     "size": 160,
+     "y": 600,
+     "anim": "pop"
+    },
+    {
+     "t": 0.6,
+     "type": "pill",
+     "text": "NOT THE USUAL ONES",
+     "size": 54,
+     "y": 840
+    },
+    {
+     "t": 0.3,
+     "type": "img",
+     "path": "poses/mgf_pose_thinking_b_cutout.png",
+     "h": 500,
+     "y": 980,
+     "anim": "rise"
+    }
+   ]
+  },
+  {
+   "t0": 3.2,
+   "t1": 8.0,
+   "kind": "text",
+   "items": [
+    {
+     "t": 3.25,
+     "type": "num",
+     "text": "1",
+     "y": 360
+    },
+    {
+     "t": 3.3,
+     "type": "white",
+     "text": "MINIMAP",
+     "size": 170,
+     "y": 520,
+     "anim": "slam"
+    },
+    {
+     "t": 4.0,
+     "type": "yellow",
+     "text": "SET IT TO ON",
+     "size": 100,
+     "y": 740,
+     "anim": "slide_r"
+    },
+    {
+     "t": 4.9,
+     "type": "pill",
+     "text": "DEFAULT KEEPS HIDING IT",
+     "size": 54,
+     "y": 920
+    },
+    {
+     "t": 5.8,
+     "type": "sticker",
+     "text": "UI > NAVIGATION",
+     "size": 50,
+     "color": "pink",
+     "angle": -3,
+     "y": 1070
+    }
+   ]
+  },
+  {
+   "t0": 8.0,
+   "t1": 12.4,
+   "kind": "text",
+   "items": [
+    {
+     "t": 8.05,
+     "type": "num",
+     "text": "2",
+     "y": 360
+    },
+    {
+     "t": 8.1,
+     "type": "white",
+     "text": "STREET NAMES",
+     "size": 130,
+     "y": 520,
+     "anim": "slam"
+    },
+    {
+     "t": 8.8,
+     "type": "yellow",
+     "text": "TURN THEM ON",
+     "size": 100,
+     "y": 720,
+     "anim": "slide_r"
+    },
+    {
+     "t": 9.7,
+     "type": "pill",
+     "text": "THEY'RE OFF BY DEFAULT",
+     "size": 54,
+     "y": 900
+    },
+    {
+     "t": 10.6,
+     "type": "sticker",
+     "text": "UI TAB",
+     "size": 50,
+     "color": "pink",
+     "angle": 3,
+     "y": 1050
+    }
+   ]
+  },
+  {
+   "t0": 12.4,
+   "t1": 17.6,
+   "kind": "text",
+   "items": [
+    {
+     "t": 12.45,
+     "type": "num",
+     "text": "3",
+     "y": 360
+    },
+    {
+     "t": 12.5,
+     "type": "white",
+     "text": "STICK DEADZONE",
+     "size": 120,
+     "y": 520,
+     "anim": "slam"
+    },
+    {
+     "t": 13.2,
+     "type": "yellow",
+     "text": "LOWER IT FROM 4",
+     "size": 100,
+     "y": 720,
+     "anim": "slide_r"
+    },
+    {
+     "t": 14.1,
+     "type": "pill",
+     "text": "SNAPPIER AIM",
+     "size": 54,
+     "y": 900
+    },
+    {
+     "t": 15.4,
+     "type": "sticker",
+     "text": "CONTROLLER TAB",
+     "size": 50,
+     "color": "pink",
+     "angle": -3,
+     "y": 1150
+    },
+    {
+     "t": 14.6,
+     "type": "pill",
+     "text": "RAISE IT IF YOUR STICK DRIFTS",
+     "size": 46,
+     "y": 1010
+    }
+   ]
+  },
+  {
+   "t0": 17.6,
+   "t1": 99,
+   "kind": "text",
+   "items": [
+    {
+     "t": 17.65,
+     "type": "pill",
+     "text": "BONUS ON PS5",
+     "size": 46,
+     "y": 380,
+     "color": "yellow"
+    },
+    {
+     "t": 17.8,
+     "type": "white",
+     "text": "HOLD R2 TO THE",
+     "size": 110,
+     "y": 500,
+     "anim": "slam"
+    },
+    {
+     "t": 18.2,
+     "type": "yellow",
+     "text": "RESISTANCE POINT",
+     "size": 110,
+     "y": 640,
+     "anim": "slam"
+    },
+    {
+     "t": 19.2,
+     "type": "pill",
+     "text": "STEADY ROAD SPEED",
+     "size": 54,
+     "y": 840
+    },
+    {
+     "t": 20.2,
+     "type": "pill",
+     "text": "ADAPTIVE SPEED LIMITER",
+     "size": 50,
+     "y": 950,
+     "color": "white"
+    },
+    {
+     "t": 21.2,
+     "type": "sticker",
+     "text": "EASIER TO LAY LOW",
+     "size": 54,
+     "color": "green",
+     "angle": -4,
+     "y": 1090
+    }
+   ]
+  }
+ ]
+}
