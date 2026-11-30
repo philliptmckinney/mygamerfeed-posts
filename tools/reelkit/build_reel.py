@@ -6,7 +6,9 @@ Spec keys:
   vo: path to the approved voiceover wav (voice is used untouched)
   music: path to the music track; music_offset: seconds into the track to start
   tag: yellow topic pill in the top bar
-  cover: {"l1","l2","stamp","stamp_color","pose"}
+  cover: {"l1","l2","stamp","stamp_color","pose","bg"}
+  scene "bg": {"path","mode":"card"|"full","card_y","dim","credit","focus_x","crop":[l,t,r,b]}; item anim "hold" = on the cover already, no re-entrance: official press still behind the scene,
+     credited on screen (default "IMAGE: EPIC GAMES"; set credit per publisher)
   scenes: [{"t0","t1","kind":"text"|"merch"|"end", "items":[...]}]
      text item: {"t","type":"white|yellow|pill|sticker|num|check|icon","text","y","size","color","angle","icon"}
      end scene: {"question":[l1,l2],"next":"...","follow":[l1,l2],"extra":{"t","text"}}
@@ -267,6 +269,8 @@ def ease_out(x):
 def anim_state(kind, dt, seed):
     """Return (scale, dx, dy, angle, alpha) for an element dt seconds after it enters."""
     bob = 6 * math.sin(2 * math.pi * 0.7 * dt + seed)
+    if kind == "hold":  # already on the cover frame: no re-entrance, just the idle bob
+        return 1.0, 0, bob, 0, 1
     if kind == "slam":
         if dt < 0.14: sc = 1.9 - 0.95 * (dt / 0.14)
         elif dt < 0.26: sc = 0.95 + 0.05 * ((dt - 0.14) / 0.12)
@@ -343,6 +347,66 @@ def build_sprite(it):
     return None
 
 
+# ---------- official art (press stills from the publisher, always credited on screen) ----------
+_ART = {}
+_CROP = {}  # path -> (left, top, right, bottom) fractions trimmed off the still
+_FOCUS = {}  # path -> horizontal focus (0 left .. 1 right) for the full-frame crop
+
+def _art(path):
+    if path in _ART: return _ART[path]
+    src = Image.open(os.path.expanduser(path) if path.startswith("~") or path.startswith("/") else os.path.join(ASSETS, path)).convert("RGB")
+    cl, ct, cr_, cb = _CROP.get(path, (0, 0, 0, 0))
+    if any((cl, ct, cr_, cb)):
+        src = src.crop((int(src.width * cl), int(src.height * ct), int(src.width * (1 - cr_)), int(src.height * (1 - cb))))
+    bw, bh = int(W * 1.12), int(H * 1.12)
+    r = max(bw / src.width, bh / src.height)
+    big = src.resize((int(src.width * r) + 1, int(src.height * r) + 1), Image.LANCZOS)
+    fx = _FOCUS.get(path, 0.5); x0 = int(min(max(0, big.width * fx - bw / 2), big.width - bw))
+    big = big.crop((x0, (big.height - bh) // 2, x0 + bw, (big.height - bh) // 2 + bh))
+    blur = Image.blend(big.filter(ImageFilter.GaussianBlur(28)), Image.new("RGB", big.size, (8, 6, 16)), 0.5)
+    # card: the whole still, rounded, white sticker border, drop shadow
+    cw = 940; ch = int(src.height * cw / src.width)
+    card = src.resize((cw, ch), Image.LANCZOS).convert("RGBA")
+    m = Image.new("L", (cw, ch), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, cw - 1, ch - 1), 30, fill=255); card.putalpha(m)
+    b = 9; out = Image.new("RGBA", (cw + 2 * b + 24, ch + 2 * b + 30), (0, 0, 0, 0)); d = ImageDraw.Draw(out)
+    d.rounded_rectangle((12, 18, 12 + cw + 2 * b, 18 + ch + 2 * b), 38, fill=(0, 0, 0, 150))
+    out = out.filter(ImageFilter.GaussianBlur(9)); d = ImageDraw.Draw(out)
+    d.rounded_rectangle((12, 10, 12 + cw + 2 * b, 10 + ch + 2 * b), 38, fill=WHITE + (255,))
+    out.alpha_composite(card, (12 + b, 10 + b))
+    _ART[path] = (big, blur, out)
+    return _ART[path]
+
+
+def art_frame(bg, t, dt):
+    """Background for a scene with official art. mode 'full': the still fills the frame (dimmed, drifting);
+    mode 'card' (default): blurred still behind, the whole still as a card at card_y."""
+    big, blur, card = _art(bg["path"])
+    mode = bg.get("mode", "card")
+    ox = int((big.width - W) / 2 + 40 * math.sin(t * 0.35)); oy = int((big.height - H) / 2 + 30 * math.cos(t * 0.27))
+    if mode == "full":
+        z = 1.0 + 0.06 * min(1.0, dt / 6.0)
+        base = big.resize((int(big.width * z), int(big.height * z)), Image.BILINEAR)
+        ox += (base.width - big.width) // 2; oy += (base.height - big.height) // 2
+        fr = base.crop((ox, oy, ox + W, oy + H))
+        fr = Image.blend(fr, Image.new("RGB", (W, H), (8, 6, 16)), bg.get("dim", 0.45)).convert("RGBA")
+    else:
+        fr = blur.crop((ox, oy, ox + W, oy + H)).convert("RGBA")
+        z = 1.0 + 0.035 * min(1.0, dt / 5.0)
+        cd = card.resize((int(card.width * z), int(card.height * z)), Image.BILINEAR)
+        put(fr, cd, bg.get("x", CX), bg.get("card_y", 1170) - (cd.height - card.height) / 2, anim_state("rise", dt, 11))
+    return fr
+
+
+def art_credit(fr, bg, dt):
+    cr = pill(bg.get("credit", "IMAGE: EPIC GAMES"), 24, bg=WHITE)
+    if bg.get("mode", "card") == "full":
+        fr.alpha_composite(cr, (940 - cr.width, 336))
+    else:
+        big, blur, card = _art(bg["path"])
+        x = int(bg.get("x", CX) - card.width / 2 + 40); y = int(bg.get("card_y", 1170) + 34)
+        if dt > 0.25: fr.alpha_composite(cr, (x, y))
+
+
 def render(spec, out):
     vo_path = spec["vo"]
     vo = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", vo_path, "-af", "pan=mono|c0=c0", "-ar", str(SR), "-f", "f32le", "-"],
@@ -352,22 +416,35 @@ def render(spec, out):
     nfr = int(math.ceil(total * FPS))
     bg = glow_bg(spec.get("seed", 7)); ebg = end_bg()
     merch = Image.open(os.path.join(ASSETS, spec.get("merch_card", "endcards/mgf-merch-endcard-blackfriday.png"))).convert("RGBA")
-    # pre-build sprites
+    # pre-build sprites; fail on anything that would run off the frame
+    bad = []
     for sc in spec["scenes"]:
+        if sc.get("bg"):
+            _FOCUS[sc["bg"]["path"]] = sc["bg"].get("focus_x", 0.5)
+            if sc["bg"].get("crop"): _CROP[sc["bg"]["path"]] = tuple(sc["bg"]["crop"])
         for it in sc.get("items", []):
             if it["type"] not in ("tv", "headset", "battery", "dock", "beat", "box"):
                 it["_s"] = build_sprite(it)
+                if it["_s"] is not None and it.get("align") != "left":
+                    cx_ = it.get("x", CX); hw = it["_s"].width / 2
+                    if cx_ - hw < 10 or cx_ + hw > W - 10: bad.append((it.get("text", it.get("path")), int(it["_s"].width)))
+    if spec.get("cover", {}).get("bg"): _FOCUS.setdefault(spec["cover"]["bg"]["path"], spec["cover"]["bg"].get("focus_x", 0.5))
+    if bad: sys.exit("OVERFLOW (shorten or shrink): %s" % bad)
     thumbs = mascot(os.path.join(ASSETS, "mascot_ref_thumbs.png"), 420)
     # cover
     cv = spec["cover"]
-    cover = bg.crop((0, 0, W, H)).convert("RGBA").filter(ImageFilter.GaussianBlur(2))
+    if cv.get("bg"):
+        cover = art_frame(dict(cv["bg"], mode="full"), 0, 0)
+    else:
+        cover = bg.crop((0, 0, W, H)).convert("RGBA").filter(ImageFilter.GaussianBlur(2))
     topbar(cover, spec.get("tag"))
     l1 = outlined_text(cv["l1"], 120, WHITE); l2 = outlined_text(cv["l2"], 120, YEL)
     place(cover, l1, CX, 380, 1); place(cover, l2, CX, 380 + l1.height + 4, 1)
     st = sticker(cv["stamp"], 66, COLORS[cv.get("stamp_color", "yellow")], -5)
     place(cover, st, CX, 380 + l1.height + l2.height + 40, 1)
     pose = mascot(os.path.join(ASSETS, "poses", "mgf_pose_%s_cutout.png" % cv.get("pose", "laughing_a")), 620)
-    cover.alpha_composite(pose, (int(CX - pose.width / 2), 1480 - pose.height))
+    cover.alpha_composite(pose, (int(CX - pose.width / 2), H + 12 - pose.height))  # cropped bottom edge sits off-frame
+    if cv.get("bg"): art_credit(cover, dict(cv["bg"], mode="full"), 1)
     os.makedirs("frames_tmp", exist_ok=True)
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                             "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "video_tmp.mp4"], stdin=subprocess.PIPE)
@@ -413,8 +490,11 @@ def render(spec, out):
                 sp = pill(sc["next"], 40, bg=WHITE); put(fr, sp, CX, 1400, anim_state("slide_r", dt - 0.3, 6))
         else:
             ox = int((bg.width - W) / 2 + 60 * math.sin(t * 0.35)); oy = int((bg.height - H) / 2 + 45 * math.cos(t * 0.27))
-            fr = bg.crop((ox, oy, ox + W, oy + H)).convert("RGBA")
-            particles(fr, t)
+            if sc.get("bg"):
+                fr = art_frame(sc["bg"], t, t - st0)
+            else:
+                fr = bg.crop((ox, oy, ox + W, oy + H)).convert("RGBA")
+                particles(fr, t)
             for it in sc["items"]:
                 if t < it["t"] or t >= it.get("until", 1e9) or it["type"] == "beat": continue
                 dt = t - it["t"]; kind = it.get("anim", {"num": "spin", "sticker": "slam", "pill": "slide_l", "check": "slide_l", "sd": "rise", "img": "rise", "tv": "rise", "headset": "rise", "battery": "rise", "dock": "rise"}.get(it["type"], "pop"))
@@ -434,6 +514,7 @@ def render(spec, out):
                     put(fr, it["_s"], it.get("x", 110) + it["_s"].width / 2, it["y"], st)
                 else:
                     put(fr, it["_s"], it.get("x", CX), it["y"], st)
+        if sc["kind"] == "text" and sc.get("bg"): art_credit(fr, sc["bg"], t - st0)
         # camera punch on every new element, bigger zoom-flash on scene changes
         z = 1.0
         for te in events:

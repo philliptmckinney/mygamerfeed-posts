@@ -10,7 +10,17 @@
   "l2": "GETTING DELETED",
   "stamp": "CHAPTERS ARE",
   "stamp_color": "red",
-  "pose": "shocked_a"
+  "pose": "shocked_b",
+  "bg": {
+   "path": "press/fortnite/epic_out_of_time_0.jpg",
+   "focus_x": 0.72,
+   "crop": [
+    0,
+    0.11,
+    0,
+    0
+   ]
+  }
  },
  "scenes": [
   {
@@ -23,42 +33,55 @@
      "type": "white",
      "text": "FORTNITE ISN'T",
      "size": 120,
-     "y": 440,
-     "anim": "pop"
+     "y": 380,
+     "anim": "hold"
     },
     {
      "t": 0.2,
      "type": "yellow",
      "text": "GETTING DELETED",
      "size": 120,
-     "y": 590,
-     "anim": "pop"
+     "y": 496,
+     "anim": "hold"
     },
     {
-     "t": 2.5,
+     "t": 0.2,
      "type": "sticker",
      "text": "CHAPTERS ARE",
-     "size": 64,
+     "size": 66,
      "color": "red",
-     "angle": -4,
-     "y": 780
+     "angle": -5,
+     "y": 633,
+     "anim": "hold"
     },
     {
      "t": 3.9,
      "type": "pill",
-     "text": "WHAT YOU KEEP AND WHAT YOU LOSE",
+     "text": "WHAT STAYS AND WHAT GOES",
      "size": 46,
-     "y": 930
+     "y": 763
     },
     {
-     "t": 0.3,
+     "t": 0.2,
      "type": "img",
      "path": "poses/mgf_pose_shocked_b_cutout.png",
-     "h": 420,
-     "y": 1040,
-     "anim": "rise"
+     "h": 640,
+     "y": 1290,
+     "anim": "hold"
     }
-   ]
+   ],
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_0.jpg",
+    "mode": "full",
+    "dim": 0.4,
+    "focus_x": 0.72,
+    "crop": [
+     0,
+     0.11,
+     0,
+     0
+    ]
+   }
   },
   {
    "t0": 5.9,
@@ -104,7 +127,17 @@
      "y": 1090,
      "color": "yellow"
     }
-   ]
+   ],
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_0.jpg",
+    "card_y": 1190,
+    "crop": [
+     0,
+     0.11,
+     0,
+     0
+    ]
+   }
   },
   {
    "t0": 13.4,
@@ -136,7 +169,10 @@
      "angle": 4,
      "y": 880
     }
-   ]
+   ],
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_5.jpg"
+   }
   },
   {
    "t0": 17.6,
@@ -165,7 +201,10 @@
      "size": 64,
      "y": 800
     }
-   ]
+   ],
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_2.jpg"
+   }
   },
   {
    "t0": 20.1,
@@ -191,7 +230,7 @@
     {
      "t": 24.4,
      "type": "pill",
-     "text": "AUTOMATICALLY, NEXT TIME YOU LOG IN",
+     "text": "ADDED NEXT TIME YOU LOG IN",
      "size": 42,
      "y": 800
     },
@@ -204,7 +243,10 @@
      "angle": -3,
      "y": 930
     }
-   ]
+   ],
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_6.jpg"
+   }
   },
   {
    "t0": 26.8,
@@ -244,7 +286,19 @@
      "y": 960,
      "color": "yellow"
     }
-   ]
+   ],
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_0.jpg",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.72,
+    "crop": [
+     0,
+     0.11,
+     0,
+     0
+    ]
+   }
   },
   {
    "t0": 31.7,
@@ -262,7 +316,7 @@
     {
      "t": 31.8,
      "type": "white",
-     "text": "WATCH A TWITCH",
+     "text": "WATCH ANY FORTNITE",
      "size": 110,
      "y": 480,
      "anim": "slam"
@@ -270,7 +324,7 @@
     {
      "t": 32.2,
      "type": "white",
-     "text": "STREAM THAT WEEKEND",
+     "text": "STREAM ON TWITCH",
      "size": 96,
      "y": 620,
      "anim": "slam"
@@ -286,11 +340,15 @@
     {
      "t": 36.0,
      "type": "pill",
-     "text": "THROUGH TWITCH DROPS",
+     "text": "DEC 5 TO DEC 7",
      "size": 50,
      "y": 980
     }
-   ]
+   ],
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_7.jpg",
+    "card_y": 1150
+   }
   }
  ]
 }

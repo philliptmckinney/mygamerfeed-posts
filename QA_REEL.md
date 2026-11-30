@@ -81,6 +81,12 @@ Every reel opens with a 0.2 s cover frame built for the profile grid (`tools/cov
 8. Safe zones: no text or pills in the top 260 px (Instagram back arrow and + button, TikTok top bar) or the bottom 420 px and right 140 px (captions and action buttons).
    One source credit only.
 
+9. Visuals and the mascot (Tyler, Nov 30: "You need to be pulling any content that would be helpful... game footage or whatever would be helpful for retention." and "you cut the hat off of the avatar again"):
+   a. Every reel shows the actual game. Before building, pull official media from the publisher (press site, the official news post, the store page) into ~/mygamerfeed/press/<game>/ and the repo's assets/press/<game>/, and put it on screen in every scene that talks about the game (scene "bg", mode "full" for the hook, "card" under text). A reel built only on the glow background fails QA.
+   b. Every still or clip carries an on-screen credit for its owner ("IMAGE: EPIC GAMES", "FOOTAGE: NINTENDO"). Editorial use only. Never YouTube rips or other creators' footage. If the publisher only has a trailer on YouTube, use the stills from its press page.
+   c. The mascot's hat is never cut. Use only the poses in assets/poses (crowns rebuilt Nov 30 by tools/poses/fix_hat_crown.py; the cropped originals are in assets/poses/orig and are never used). The reviewer checks the top of the cap on the cover and on every frame the mascot appears: a flat top edge or a cap touching the frame edge or another element fails.
+   d. The builder stops with OVERFLOW if a text or pill sprite runs off the frame; shorten the line, never ship it.
+
 ## Output
 
 PASS, or a numbered list of fixes with timestamps. Fix, re-render, and re-run the check before scheduling.
