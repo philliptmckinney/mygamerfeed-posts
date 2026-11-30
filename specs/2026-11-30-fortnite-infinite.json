@@ -1,0 +1,296 @@
+{
+ "vo": "~/mygamerfeed/Audio/Post/2026.11.30 - 1.wav (left channel, pieces 9.98-42.52 and 77.33-83.33, pauses tightened)",
+ "music": "~/mygamerfeed/Music/Matt_Wigton_Good_Times_instrumental_4_00.mp3",
+ "music_offset": 40.0,
+ "tag": "FORTNITE",
+ "tail": 1.1,
+ "seed": 44,
+ "cover": {
+  "l1": "FORTNITE ISN'T",
+  "l2": "GETTING DELETED",
+  "stamp": "CHAPTERS ARE",
+  "stamp_color": "red",
+  "pose": "shocked_a"
+ },
+ "scenes": [
+  {
+   "t0": 0.0,
+   "t1": 5.9,
+   "kind": "text",
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "FORTNITE ISN'T",
+     "size": 120,
+     "y": 440,
+     "anim": "pop"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "text": "GETTING DELETED",
+     "size": 120,
+     "y": 590,
+     "anim": "pop"
+    },
+    {
+     "t": 2.5,
+     "type": "sticker",
+     "text": "CHAPTERS ARE",
+     "size": 64,
+     "color": "red",
+     "angle": -4,
+     "y": 780
+    },
+    {
+     "t": 3.9,
+     "type": "pill",
+     "text": "WHAT YOU KEEP AND WHAT YOU LOSE",
+     "size": 46,
+     "y": 930
+    },
+    {
+     "t": 0.3,
+     "type": "img",
+     "path": "poses/mgf_pose_shocked_b_cutout.png",
+     "h": 420,
+     "y": 1040,
+     "anim": "rise"
+    }
+   ]
+  },
+  {
+   "t0": 5.9,
+   "t1": 13.4,
+   "kind": "text",
+   "items": [
+    {
+     "t": 5.95,
+     "type": "white",
+     "text": "FORTNITE INFINITE",
+     "size": 110,
+     "y": 430,
+     "anim": "slam"
+    },
+    {
+     "t": 6.4,
+     "type": "yellow",
+     "text": "SEASON 1",
+     "size": 150,
+     "y": 570,
+     "anim": "slam"
+    },
+    {
+     "t": 7.0,
+     "type": "pill",
+     "text": "REPLACES CHAPTER 8",
+     "size": 54,
+     "y": 790
+    },
+    {
+     "t": 8.9,
+     "type": "white",
+     "text": "SATURDAY, DEC 5",
+     "size": 110,
+     "y": 920,
+     "anim": "slam"
+    },
+    {
+     "t": 11.6,
+     "type": "pill",
+     "text": "1 PM CENTRAL / 2 PM EASTERN",
+     "size": 50,
+     "y": 1090,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "t0": 13.4,
+   "t1": 17.6,
+   "kind": "text",
+   "items": [
+    {
+     "t": 13.45,
+     "type": "white",
+     "text": "DOORS OPEN",
+     "size": 150,
+     "y": 460,
+     "anim": "slam"
+    },
+    {
+     "t": 14.3,
+     "type": "yellow",
+     "text": "40 MIN EARLY",
+     "size": 130,
+     "y": 650,
+     "anim": "slide_r"
+    },
+    {
+     "t": 15.7,
+     "type": "sticker",
+     "text": "ONE TIME ONLY",
+     "size": 64,
+     "color": "red",
+     "angle": 4,
+     "y": 880
+    }
+   ]
+  },
+  {
+   "t0": 17.6,
+   "t1": 20.1,
+   "kind": "text",
+   "items": [
+    {
+     "t": 17.65,
+     "type": "white",
+     "text": "YOU KEEP",
+     "size": 160,
+     "y": 460,
+     "anim": "slam"
+    },
+    {
+     "t": 18.1,
+     "type": "check",
+     "text": "YOUR SKINS",
+     "size": 64,
+     "y": 690
+    },
+    {
+     "t": 19.0,
+     "type": "check",
+     "text": "YOUR V-BUCKS",
+     "size": 64,
+     "y": 800
+    }
+   ]
+  },
+  {
+   "t0": 20.1,
+   "t1": 26.8,
+   "kind": "text",
+   "items": [
+    {
+     "t": 20.15,
+     "type": "white",
+     "text": "EARNED, NOT CLAIMED?",
+     "size": 96,
+     "y": 450,
+     "anim": "slam"
+    },
+    {
+     "t": 23.2,
+     "type": "yellow",
+     "text": "YOU STILL GET THEM",
+     "size": 100,
+     "y": 610,
+     "anim": "slam"
+    },
+    {
+     "t": 24.4,
+     "type": "pill",
+     "text": "AUTOMATICALLY, NEXT TIME YOU LOG IN",
+     "size": 42,
+     "y": 800
+    },
+    {
+     "t": 25.3,
+     "type": "sticker",
+     "text": "PER EPIC",
+     "size": 56,
+     "color": "green",
+     "angle": -3,
+     "y": 930
+    }
+   ]
+  },
+  {
+   "t0": 26.8,
+   "t1": 31.7,
+   "kind": "text",
+   "items": [
+    {
+     "t": 26.85,
+     "type": "white",
+     "text": "LEVELS YOU",
+     "size": 130,
+     "y": 440,
+     "anim": "slam"
+    },
+    {
+     "t": 27.3,
+     "type": "white",
+     "text": "HAVEN'T REACHED",
+     "size": 110,
+     "y": 590,
+     "anim": "slam"
+    },
+    {
+     "t": 28.2,
+     "type": "sticker",
+     "text": "GONE",
+     "size": 90,
+     "color": "red",
+     "angle": -5,
+     "y": 770
+    },
+    {
+     "t": 29.3,
+     "type": "pill",
+     "text": "GRIND IT OUT THIS WEEK",
+     "size": 54,
+     "y": 960,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "t0": 31.7,
+   "t1": 99,
+   "kind": "text",
+   "items": [
+    {
+     "t": 31.75,
+     "type": "pill",
+     "text": "BONUS",
+     "size": 50,
+     "y": 380,
+     "color": "yellow"
+    },
+    {
+     "t": 31.8,
+     "type": "white",
+     "text": "WATCH A TWITCH",
+     "size": 110,
+     "y": 480,
+     "anim": "slam"
+    },
+    {
+     "t": 32.2,
+     "type": "white",
+     "text": "STREAM THAT WEEKEND",
+     "size": 96,
+     "y": 620,
+     "anim": "slam"
+    },
+    {
+     "t": 34.9,
+     "type": "yellow",
+     "text": "FREE GOLD JONESY",
+     "size": 110,
+     "y": 800,
+     "anim": "slam"
+    },
+    {
+     "t": 36.0,
+     "type": "pill",
+     "text": "THROUGH TWITCH DROPS",
+     "size": 50,
+     "y": 980
+    }
+   ]
+  }
+ ]
+}
