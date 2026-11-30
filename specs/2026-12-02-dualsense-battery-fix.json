@@ -1,0 +1,278 @@
+{
+ "vo": "assets/silent-0.3s.wav",
+ "music": "~/mygamerfeed/Music/TBD (upbeat, over 100 BPM, not on the claimed list)",
+ "music_offset": 0.0,
+ "tag": "PS5",
+ "tail": 23.6,
+ "seed": 32,
+ "cover": {
+  "l1": "PS5 CONTROLLER",
+  "l2": "DYING FAST?",
+  "stamp": "DO THIS",
+  "stamp_color": "red",
+  "pose": "shocked_a"
+ },
+ "scenes": [
+  {
+   "t0": 0.0,
+   "t1": 3.4,
+   "kind": "text",
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "PS5 CONTROLLER",
+     "size": 110,
+     "y": 400,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "text": "DYING FAST?",
+     "size": 150,
+     "y": 540,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "text": "DO THIS",
+     "size": 66,
+     "color": "red",
+     "angle": -5,
+     "y": 700,
+     "anim": "hold"
+    },
+    {
+     "t": 1.2,
+     "type": "pill",
+     "text": "4 SETTINGS TO CHANGE",
+     "size": 60,
+     "y": 840
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "path": "poses/mgf_pose_shocked_a_cutout.png",
+     "h": 640,
+     "y": 1290,
+     "anim": "hold"
+    }
+   ]
+  },
+  {
+   "t0": 3.4,
+   "t1": 8.6,
+   "kind": "text",
+   "items": [
+    {
+     "t": 3.45,
+     "type": "num",
+     "text": "1",
+     "y": 360
+    },
+    {
+     "t": 3.5,
+     "type": "white",
+     "text": "VIBRATION",
+     "size": 150,
+     "y": 530,
+     "anim": "slam"
+    },
+    {
+     "t": 4.1,
+     "type": "pill",
+     "text": "SETTINGS > ACCESSORIES",
+     "size": 50,
+     "y": 720,
+     "anim": "slide_l"
+    },
+    {
+     "t": 4.8,
+     "type": "pill",
+     "text": "CONTROLLER (GENERAL)",
+     "size": 50,
+     "y": 840,
+     "anim": "slide_l",
+     "color": "yellow"
+    },
+    {
+     "t": 5.7,
+     "type": "pill",
+     "text": "VIBRATION INTENSITY",
+     "size": 50,
+     "y": 960,
+     "anim": "slide_l",
+     "color": "yellow"
+    },
+    {
+     "t": 6.6,
+     "type": "sticker",
+     "text": "WEAK OR OFF",
+     "size": 60,
+     "color": "green",
+     "angle": -4,
+     "y": 1130
+    }
+   ]
+  },
+  {
+   "t0": 8.6,
+   "t1": 12.6,
+   "kind": "text",
+   "items": [
+    {
+     "t": 8.65,
+     "type": "num",
+     "text": "2",
+     "y": 360
+    },
+    {
+     "t": 8.7,
+     "type": "white",
+     "text": "TRIGGERS",
+     "size": 160,
+     "y": 530,
+     "anim": "slam"
+    },
+    {
+     "t": 9.4,
+     "type": "pill",
+     "text": "TRIGGER EFFECT INTENSITY",
+     "size": 50,
+     "y": 740,
+     "anim": "slide_l",
+     "color": "yellow"
+    },
+    {
+     "t": 10.2,
+     "type": "sticker",
+     "text": "WEAK OR OFF",
+     "size": 60,
+     "color": "green",
+     "angle": 3,
+     "y": 900
+    },
+    {
+     "t": 11.0,
+     "type": "pill",
+     "text": "SAME MENU",
+     "size": 54,
+     "y": 1050
+    }
+   ]
+  },
+  {
+   "t0": 12.6,
+   "t1": 16.8,
+   "kind": "text",
+   "items": [
+    {
+     "t": 12.65,
+     "type": "num",
+     "text": "3",
+     "y": 360
+    },
+    {
+     "t": 12.7,
+     "type": "white",
+     "text": "LIGHTS",
+     "size": 170,
+     "y": 530,
+     "anim": "slam"
+    },
+    {
+     "t": 13.4,
+     "type": "pill",
+     "text": "BRIGHTNESS OF",
+     "size": 50,
+     "y": 740,
+     "anim": "slide_l",
+     "color": "yellow"
+    },
+    {
+     "t": 13.6,
+     "type": "pill",
+     "text": "CONTROLLER INDICATORS",
+     "size": 50,
+     "y": 850,
+     "anim": "slide_l",
+     "color": "yellow"
+    },
+    {
+     "t": 14.5,
+     "type": "sticker",
+     "text": "SET TO DIM",
+     "size": 60,
+     "color": "green",
+     "angle": -4,
+     "y": 1020
+    }
+   ]
+  },
+  {
+   "t0": 16.8,
+   "t1": 99,
+   "kind": "text",
+   "items": [
+    {
+     "t": 16.85,
+     "type": "pill",
+     "text": "THE ONE PEOPLE MISS",
+     "size": 46,
+     "y": 380,
+     "color": "yellow"
+    },
+    {
+     "t": 17.0,
+     "type": "white",
+     "text": "AUTO OFF",
+     "size": 170,
+     "y": 520,
+     "anim": "slam"
+    },
+    {
+     "t": 17.5,
+     "type": "yellow",
+     "text": "AFTER 10 MINUTES",
+     "size": 100,
+     "y": 700,
+     "anim": "slam"
+    },
+    {
+     "t": 18.6,
+     "type": "pill",
+     "text": "SYSTEM > POWER SAVING",
+     "size": 50,
+     "y": 880
+    },
+    {
+     "t": 19.6,
+     "type": "pill",
+     "text": "SET TIME UNTIL",
+     "size": 52,
+     "y": 990,
+     "color": "yellow"
+    },
+    {
+     "t": 19.8,
+     "type": "pill",
+     "text": "CONTROLLERS TURN OFF",
+     "size": 52,
+     "y": 1090,
+     "color": "yellow"
+    },
+    {
+     "t": 21.0,
+     "type": "sticker",
+     "text": "10 MINUTES IS THE SHORTEST",
+     "size": 58,
+     "color": "green",
+     "angle": -4,
+     "y": 1240
+    }
+   ]
+  }
+ ]
+}
