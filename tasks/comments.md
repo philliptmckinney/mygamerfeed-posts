@@ -21,3 +21,9 @@ HARD RULE: NEVER post a reply to a comment that already has a reply from mygamer
 5. If there are no new comments and nothing was approved, end quietly with a one-line note and do not message Tyler. If you posted approved replies, add one `info` document (source "Comments") listing what posted.
 
 TIKTOK REPLY BOX (Nov 13): if typing does not show up in the reply box, do not type again. Text can be held in the box and pasted twice on the next click, producing a jumbled 150-character reply. Instead, reload the comment page, click Reply, click the box by its ref ("Reply to comment"), type once, screenshot to confirm the exact text, then click send. After posting, re-fetch the thread with the reply API and confirm exactly one clean reply.
+
+DUPLICATE DRAFTS (Nov 30): Tyler approved the same comment twice because two sweeps drafted it in two different HQ docs (ewbwibrgiwb4gib "san andreas" was in both the Nov 28 and Nov 29 docs). Rules:
+- Before drafting, query ALL open comments docs (done false) and match on platform + user + comment text. If the comment is already in any open doc, do not draft it again; mention it in the body as "still waiting in the <date> doc".
+- When a new reply from the same person supersedes an older draft, set the older item's status to "skipped" in its own doc (pinned with its version) instead of leaving it pending.
+- Before posting any approved item, check every other doc for an item on the same comment that is already "posted"; if so, mark this one "skipped". Then re-check the live thread as always.
+- When every item in a doc is posted or skipped, set that doc's done to true so it leaves Tyler's approval list.
