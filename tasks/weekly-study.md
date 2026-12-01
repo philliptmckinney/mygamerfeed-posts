@@ -13,3 +13,5 @@ No carousels (Tyler, Nov 11): never suggest news carousels.
 8. Write one `action` document to Gamer Feed HQ (source "Weekly study", see tasks/INBOX.md), phone-short: best post and why, how the format tests did, one thing to do more of, one to stop, the 2 or 3 new ideas (one line each), and any platform change that matters. Title it "Pick which ideas to test this week" and end the body by asking which ideas he wants to run. Then send the short notification. Proper capitalization, full sentences, no em dashes.
 
 PLATFORM LANES (Nov 30): read tasks/PLATFORM_LANES.md first and follow it. Tag each script or idea with its lead platform.
+
+GAME CALENDAR (Dec 1): read tasks/GAME_CALENDAR.md. Each week, about half the scripts are GTA and the rest go to the game with the biggest dated moment that week. Re-verify every date on the official source before writing.

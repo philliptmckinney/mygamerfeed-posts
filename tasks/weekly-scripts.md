@@ -18,3 +18,5 @@ WHAT TIKTOK REWARDS (Nov 12): TikTok boosted the "GTA 6 physical copy: no disc i
 "NOT INCLUDED" CLAIMS (Nov 12): the Ocarina reel said Master Quest is not included, and four TikTok commenters pointed out it was datamined as likely DLC. Whenever a script says a feature, mode or extra is missing, search for datamines, leaks and DLC rumors about it first, so the script never says anything false. It does NOT have to mention them (Tyler, Nov 12: leaving the Master Quest DLC rumor out started real conversations in the comments). Keep the video accurate, and have a ready, sourced reply for when commenters bring it up.
 
 PLATFORM LANES (Nov 30): read tasks/PLATFORM_LANES.md first and follow it. Tag each script or idea with its lead platform.
+
+GAME CALENDAR (Dec 1): read tasks/GAME_CALENDAR.md. Each week, about half the scripts are GTA and the rest go to the game with the biggest dated moment that week. Re-verify every date on the official source before writing.
