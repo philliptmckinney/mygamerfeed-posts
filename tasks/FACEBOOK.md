@@ -13,7 +13,8 @@ Page: My Gamer Feed, id 61596810372939, asset_id 1419055811298798. Not linked to
 6. Wait for the "Reel scheduled" box. Confirm the copyright check said "safe to publish".
 
 ## Rules
-- Same times as the Instagram post for new reels. Back catalog: 2 to 3 evergreen reels a day. Never time-stamped ones (countdowns, launch-day, Black Friday, review-date news). Listen to the VO, not just the caption: the PS5 settings reel says "before GTA 6 drops", so it's out.
+- CONTENT MONETIZATION CHALLENGE (Tyler joined Nov 30, 10:33 PM CT): 1,000,000 views on new posts in 30 days, ends about Dec 30. Every new reel goes to Facebook, plus 3 evergreen back-catalog reels a day while the catalog lasts. Report total Facebook views vs. the pace needed (about 33K/day) in the morning report.
+- Same times as the Instagram post for new reels. Back catalog: 3 evergreen reels a day, spaced out (e.g. 9 AM, 3 PM, 9 PM CT). Never time-stamped ones (countdowns, launch-day, Black Friday, review-date news). Listen to the VO, not just the caption: the PS5 settings reel says "before GTA 6 drops", so it's out.
 - Log each scheduled reel in the morning report's Facebook line.
 
 ## Scheduled
