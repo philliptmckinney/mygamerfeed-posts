@@ -20,3 +20,8 @@ Page: My Gamer Feed, id 61596810372939, asset_id 1419055811298798. Not linked to
 ## Scheduled
 - Dec 1 12:30 PM CT: GTA 6 how to lose the cops
 - Dec 1 6:30 PM CT: Ocarina 5 things
+- Dec 1 ~4:35 PM CT: Fortnite Infinite, posted now (still current until the Dec 5 event)
+- Dec 1 8:00 PM CT: 3 GTA 6 settings you missed
+- Dec 1 9:30 PM CT: Switch 2 storage fix
+- Dec 1 lesson: I only scheduled 2 on day one. Daily target from Dec 2: every new reel + 3 back-catalog = 4 to 5 a day. Fill tomorrow's slots by 8 AM.
+- Upload fallback: if Claude in Chrome is offline, the built-in browser can't upload (no file_upload, CSP blocks fetch). Wait for Chrome.
