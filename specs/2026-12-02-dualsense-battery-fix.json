@@ -1,6 +1,6 @@
 {
  "vo": "assets/silent-0.3s.wav",
- "music": "~/mygamerfeed/Music/TBD (upbeat, over 100 BPM, not on the claimed list)",
+ "music": "/mnt/user-data/uploads/Music/Nu_Alkemi_t_East_London_instrumental_3_05.mp3",
  "music_offset": 0.0,
  "tag": "PS5",
  "tail": 23.6,
@@ -10,7 +10,12 @@
   "l2": "DYING FAST?",
   "stamp": "DO THIS",
   "stamp_color": "red",
-  "pose": "shocked_a"
+  "pose": "merch_shocked",
+  "bg": {
+   "path": "press/playstation/prism-collection-controllers-xf-background-desktop-01-en-12oct26.jpg",
+   "focus_x": 0.78,
+   "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT"
+  }
  },
  "scenes": [
   {
@@ -54,12 +59,19 @@
     {
      "t": 0.2,
      "type": "img",
-     "path": "poses/mgf_pose_shocked_a_cutout.png",
+     "path": "poses/mgf_pose_merch_shocked_cutout.png",
      "h": 640,
      "y": 1290,
      "anim": "hold"
     }
-   ]
+   ],
+   "bg": {
+    "path": "press/playstation/prism-collection-controllers-xf-background-desktop-01-en-12oct26.jpg",
+    "mode": "full",
+    "dim": 0.35,
+    "focus_x": 0.78,
+    "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT"
+   }
   },
   {
    "t0": 3.4,
@@ -115,7 +127,12 @@
      "angle": -4,
      "y": 1130
     }
-   ]
+   ],
+   "bg": {
+    "path": "press/playstation/dualsense-haptic-feedback-image-block-01-en-30aug23.jpg",
+    "card_y": 1265,
+    "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT"
+   }
   },
   {
    "t0": 8.6,
@@ -161,7 +178,18 @@
      "size": 54,
      "y": 1050
     }
-   ]
+   ],
+   "bg": {
+    "path": "press/playstation/dualsense-adaptive-triggers-image-block-01-en-30aug23.jpg",
+    "card_y": 1190,
+    "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
+    "crop": [
+     0,
+     0.1,
+     0,
+     0.15
+    ]
+   }
   },
   {
    "t0": 12.6,
@@ -209,7 +237,12 @@
      "angle": -4,
      "y": 1020
     }
-   ]
+   ],
+   "bg": {
+    "path": "press/playstation/Prism-Collection-video-homepage-hero-desktop-thumb-01-en-09oct26.jpg",
+    "card_y": 1200,
+    "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT"
+   }
   },
   {
    "t0": 16.8,
@@ -272,7 +305,14 @@
      "angle": -4,
      "y": 1240
     }
-   ]
+   ],
+   "bg": {
+    "path": "press/playstation/prism-collection-controllers-xf-background-desktop-01-en-12oct26.jpg",
+    "mode": "full",
+    "dim": 0.6,
+    "focus_x": 0.78,
+    "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT"
+   }
   }
  ]
 }
