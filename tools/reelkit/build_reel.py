@@ -430,6 +430,11 @@ def render(spec, out):
                     if cx_ - hw < 10 or cx_ + hw > W - 10: bad.append((it.get("text", it.get("path")), int(it["_s"].width)))
     if spec.get("cover", {}).get("bg"): _FOCUS.setdefault(spec["cover"]["bg"]["path"], spec["cover"]["bg"].get("focus_x", 0.5))
     if bad: sys.exit("OVERFLOW (shorten or shrink): %s" % bad)
+    # Tyler, Nov 30: covers without the actual game behind them underperform (100-150 views vs 1K+). Hard stop.
+    if not spec.get("cover", {}).get("bg") and not spec.get("allow_no_art"):
+        sys.exit("NO GAME ART ON COVER: add cover.bg with an official still (QA_REEL rule 9). allow_no_art only with Tyler's OK.")
+    if not any(sc.get("bg") for sc in spec["scenes"]) and not spec.get("allow_no_art"):
+        sys.exit("NO GAME ART IN ANY SCENE: add scene bg stills (QA_REEL rule 9).")
     thumbs = mascot(os.path.join(ASSETS, "mascot_ref_thumbs.png"), 420)
     # cover
     cv = spec["cover"]
