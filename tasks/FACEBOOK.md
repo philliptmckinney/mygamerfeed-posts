@@ -13,6 +13,7 @@ Page: My Gamer Feed, id 61596810372939, asset_id 1419055811298798. Not linked to
 6. Wait for the "Reel scheduled" box. Confirm the copyright check said "safe to publish".
 
 ## Rules
+- QA GATE (Tyler, Dec 1: "Why do they not have any game assets? ... How did they pass QA without it?"): every reel that goes to Facebook passes the full QA_REEL.md check AND the independent reviewer first, back catalog included. Being approved on another platform is not a pass. Anything built before Nov 30 (glow-only, old poses, Black Friday end card) gets rebuilt with official art before it goes up. Use the latest version (v2 etc.), never an older render.
 - CONTENT MONETIZATION CHALLENGE (Tyler joined Nov 30, 10:33 PM CT): 1,000,000 views on new posts in 30 days, ends about Dec 30. Every new reel goes to Facebook, plus 3 evergreen back-catalog reels a day while the catalog lasts. Report total Facebook views vs. the pace needed (about 33K/day) in the morning report.
 - Same times as the Instagram post for new reels. Back catalog: 3 evergreen reels a day, spaced out (e.g. 9 AM, 3 PM, 9 PM CT). Never time-stamped ones (countdowns, launch-day, Black Friday, review-date news). Listen to the VO, not just the caption: the PS5 settings reel says "before GTA 6 drops", so it's out.
 - Log each scheduled reel in the morning report's Facebook line.
@@ -21,7 +22,8 @@ Page: My Gamer Feed, id 61596810372939, asset_id 1419055811298798. Not linked to
 - Dec 1 12:30 PM CT: GTA 6 how to lose the cops
 - Dec 1 6:30 PM CT: Ocarina 5 things
 - Dec 1 ~4:45 PM CT: Fortnite Infinite, posted now (still current until the Dec 5 event). First try was lost: I left the page while "Reel processing" showed. For Share now, stay on the composer about 60s before navigating.
-- Dec 1 8:00 PM CT: 3 GTA 6 settings you missed
-- Dec 1 9:30 PM CT: Switch 2 storage fix
+- Dec 1 8:00 PM CT: 3 GTA 6 settings you missed (v2, Rockstar art, reviewer PASS). The glow v1 was pulled to Drafts.
+- Switch 2 storage fix: pulled to Drafts. v2 is held because the only Nintendo art on hand is the Zelda-edition Switch 2 (it reads as a Triforce). It needs real Switch 2 hardware press shots first.
+- Fortnite: v1 (glow) was moved to trash at 5:15 PM; v2 (Epic art) went live about 5:16 PM.
 - Dec 1 lesson: I only scheduled 2 on day one. Daily target from Dec 2: every new reel + 3 back-catalog = 4 to 5 a day. Fill tomorrow's slots by 8 AM.
 - Upload fallback: if Claude in Chrome is offline, the built-in browser can't upload (no file_upload, CSP blocks fetch). Wait for Chrome.
