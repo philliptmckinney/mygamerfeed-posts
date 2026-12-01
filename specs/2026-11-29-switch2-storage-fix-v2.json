@@ -1,0 +1,305 @@
+{
+ "vo": "assets/silent-0.3s.wav",
+ "music": "/mnt/user-data/uploads/Music/Matt_Wigton_Good_Times_instrumental_4_00.mp3",
+ "music_offset": 8.0,
+ "tag": "SWITCH 2",
+ "tail": 23.4,
+ "seed": 21,
+ "cover": {
+  "l1": "SWITCH 2",
+  "l2": "STORAGE FULL?",
+  "stamp": "DO THIS",
+  "stamp_color": "yellow",
+  "pose": "merch_shocked",
+  "bg": {
+   "path": "press/switch2/ns2_device.png",
+   "credit": "IMAGE: NINTENDO",
+   "focus_x": 0.5
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0.0,
+   "t1": 3.2,
+   "kind": "text",
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "SWITCH 2",
+     "size": 220,
+     "y": 440,
+     "anim": "pop"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "text": "STORAGE FULL?",
+     "size": 130,
+     "y": 680,
+     "anim": "pop"
+    },
+    {
+     "t": 0.6,
+     "type": "pill",
+     "text": "256 GB GOES FAST",
+     "size": 54,
+     "y": 880
+    },
+    {
+     "t": 0.3,
+     "type": "img",
+     "path": "poses/mgf_pose_merch_shocked_cutout.png",
+     "h": 640,
+     "y": 1290,
+     "anim": "hold"
+    }
+   ],
+   "bg": {
+    "path": "press/switch2/ns2_device.png",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.4,
+    "focus_x": 0.5
+   }
+  },
+  {
+   "t0": 3.2,
+   "t1": 8.4,
+   "kind": "text",
+   "items": [
+    {
+     "t": 3.25,
+     "type": "num",
+     "text": "1",
+     "y": 360
+    },
+    {
+     "t": 3.3,
+     "type": "white",
+     "text": "microSD EXPRESS ONLY",
+     "size": 86,
+     "y": 530,
+     "anim": "slam"
+    },
+    {
+     "t": 3.8,
+     "type": "sd",
+     "x": 300,
+     "y": 680,
+     "color": "yellow",
+     "anim": "slide_l"
+    },
+    {
+     "t": 4.3,
+     "type": "sticker",
+     "text": "WORKS",
+     "size": 48,
+     "color": "green",
+     "angle": -5,
+     "x": 285,
+     "y": 1130
+    },
+    {
+     "t": 5.2,
+     "type": "sd",
+     "x": 740,
+     "y": 680,
+     "color": "white",
+     "top": "OLD",
+     "bot": "microSD",
+     "cross": true,
+     "anim": "slide_r"
+    },
+    {
+     "t": 5.7,
+     "type": "sticker",
+     "text": "WON'T LOAD GAMES",
+     "size": 44,
+     "color": "red",
+     "angle": 4,
+     "x": 740,
+     "y": 1130
+    }
+   ],
+   "bg": {
+    "path": "press/zelda_oot/screenshot_01.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   }
+  },
+  {
+   "t0": 8.4,
+   "t1": 12.6,
+   "kind": "text",
+   "items": [
+    {
+     "t": 8.45,
+     "type": "num",
+     "text": "2",
+     "y": 360
+    },
+    {
+     "t": 8.5,
+     "type": "white",
+     "text": "UP TO 2 TB",
+     "size": 180,
+     "y": 540,
+     "anim": "slam"
+    },
+    {
+     "t": 9.3,
+     "type": "yellow",
+     "text": "ON TOP OF THE 256 GB",
+     "size": 80,
+     "y": 800,
+     "anim": "slide_r"
+    },
+    {
+     "t": 10.2,
+     "type": "sticker",
+     "text": "ANY microSD EXPRESS CARD",
+     "size": 48,
+     "color": "pink",
+     "angle": -3,
+     "y": 1000
+    }
+   ],
+   "bg": {
+    "path": "press/switch2/ns2_device.png",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   }
+  },
+  {
+   "t0": 12.6,
+   "t1": 18.6,
+   "kind": "text",
+   "items": [
+    {
+     "t": 12.65,
+     "type": "num",
+     "text": "3",
+     "y": 360
+    },
+    {
+     "t": 12.7,
+     "type": "white",
+     "text": "MOVE YOUR GAMES",
+     "size": 110,
+     "y": 530,
+     "anim": "slam"
+    },
+    {
+     "t": 13.5,
+     "type": "pill",
+     "text": "SYSTEM SETTINGS",
+     "size": 54,
+     "y": 720,
+     "anim": "slide_l"
+    },
+    {
+     "t": 14.3,
+     "type": "pill",
+     "text": "DATA MANAGEMENT",
+     "size": 54,
+     "y": 840,
+     "anim": "slide_l"
+    },
+    {
+     "t": 15.1,
+     "type": "pill",
+     "text": "MOVE SYSTEM /",
+     "size": 54,
+     "y": 960,
+     "anim": "slide_l",
+     "color": "yellow"
+    },
+    {
+     "t": 16.4,
+     "type": "sticker",
+     "text": "PICK GAMES, HIT OK",
+     "size": 50,
+     "color": "green",
+     "angle": -4,
+     "y": 1200
+    },
+    {
+     "t": 15.4,
+     "type": "pill",
+     "text": "microSD EXPRESS CARD DATA",
+     "size": 54,
+     "y": 1060,
+     "anim": "slide_l",
+     "color": "yellow"
+    }
+   ],
+   "bg": {
+    "path": "press/zelda_oot/screenshot_03.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   }
+  },
+  {
+   "t0": 18.6,
+   "t1": 99,
+   "kind": "text",
+   "items": [
+    {
+     "t": 18.65,
+     "type": "pill",
+     "text": "THE PART PEOPLE MISS",
+     "size": 46,
+     "y": 380,
+     "color": "yellow"
+    },
+    {
+     "t": 18.8,
+     "type": "white",
+     "text": "YOUR SAVES",
+     "size": 150,
+     "y": 500,
+     "anim": "slam"
+    },
+    {
+     "t": 19.3,
+     "type": "yellow",
+     "text": "NEVER MOVE",
+     "size": 150,
+     "y": 690,
+     "anim": "slam"
+    },
+    {
+     "t": 20.4,
+     "type": "pill",
+     "text": "SAVES STAY ON THE CONSOLE",
+     "size": 54,
+     "y": 900
+    },
+    {
+     "t": 21.4,
+     "type": "sticker",
+     "text": "YOUR PROGRESS IS SAFE",
+     "size": 52,
+     "color": "green",
+     "angle": -4,
+     "y": 1060
+    }
+   ],
+   "bg": {
+    "path": "press/zelda_oot/section_overview__game-keyart-large-up.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   }
+  }
+ ],
+ "merch_card": "endcards/mgf-merch-endcard.png"
+}

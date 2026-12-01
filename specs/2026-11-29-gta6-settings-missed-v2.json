@@ -1,0 +1,296 @@
+{
+ "vo": "assets/silent-0.3s.wav",
+ "music": "/mnt/user-data/uploads/Music/Falls_Endless_Adventures_instrumental_2_56.mp3",
+ "music_offset": 20.0,
+ "tag": "GTA 6",
+ "tail": 24.4,
+ "seed": 33,
+ "cover": {
+  "l1": "3 GTA 6 SETTINGS",
+  "l2": "YOU MISSED",
+  "stamp": "CHANGE THESE",
+  "stamp_color": "red",
+  "pose": "merch_thinking",
+  "bg": {
+   "path": "press/gta6/Vice_City_10.jpg",
+   "credit": "IMAGE: ROCKSTAR GAMES",
+   "focus_x": 0.5
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0.0,
+   "t1": 3.2,
+   "kind": "text",
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "3 GTA 6 SETTINGS",
+     "y": 380,
+     "size": 110,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "text": "YOU MISSED",
+     "y": 496,
+     "size": 130,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "text": "CHANGE THESE",
+     "y": 633,
+     "size": 66,
+     "color": "red",
+     "angle": -5,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_thinking_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    }
+   ],
+   "bg": {
+    "path": "press/gta6/Vice_City_10.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.4,
+    "focus_x": 0.5
+   }
+  },
+  {
+   "t0": 3.2,
+   "t1": 8.0,
+   "kind": "text",
+   "items": [
+    {
+     "t": 3.25,
+     "type": "num",
+     "text": "1",
+     "y": 390
+    },
+    {
+     "t": 3.3,
+     "type": "white",
+     "text": "MINIMAP",
+     "size": 170,
+     "y": 540,
+     "anim": "slam"
+    },
+    {
+     "t": 4.0,
+     "type": "yellow",
+     "text": "SET IT TO ON",
+     "size": 100,
+     "y": 760,
+     "anim": "slide_r"
+    },
+    {
+     "t": 4.9,
+     "type": "pill",
+     "text": "DYNAMIC KEEPS HIDING IT",
+     "size": 54,
+     "y": 940
+    },
+    {
+     "t": 5.8,
+     "type": "sticker",
+     "text": "UI > NAVIGATION",
+     "size": 50,
+     "color": "pink",
+     "angle": -3,
+     "y": 1090
+    }
+   ],
+   "bg": {
+    "path": "press/gta6/Vice_City_03.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   }
+  },
+  {
+   "t0": 8.0,
+   "t1": 12.4,
+   "kind": "text",
+   "items": [
+    {
+     "t": 8.05,
+     "type": "num",
+     "text": "2",
+     "y": 390
+    },
+    {
+     "t": 8.1,
+     "type": "white",
+     "text": "STREET NAMES",
+     "size": 130,
+     "y": 540,
+     "anim": "slam"
+    },
+    {
+     "t": 8.8,
+     "type": "yellow",
+     "text": "TURN THEM ON",
+     "size": 100,
+     "y": 740,
+     "anim": "slide_r"
+    },
+    {
+     "t": 9.7,
+     "type": "pill",
+     "text": "THEY'RE OFF BY DEFAULT",
+     "size": 54,
+     "y": 920
+    },
+    {
+     "t": 10.6,
+     "type": "sticker",
+     "text": "UI TAB",
+     "size": 50,
+     "color": "pink",
+     "angle": 3,
+     "y": 1070
+    }
+   ],
+   "bg": {
+    "path": "press/gta6/Leonida_Keys_06.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   }
+  },
+  {
+   "t0": 12.4,
+   "t1": 17.6,
+   "kind": "text",
+   "items": [
+    {
+     "t": 12.45,
+     "type": "num",
+     "text": "3",
+     "y": 390
+    },
+    {
+     "t": 12.5,
+     "type": "white",
+     "text": "STICK DEADZONE",
+     "size": 120,
+     "y": 540,
+     "anim": "slam"
+    },
+    {
+     "t": 13.2,
+     "type": "yellow",
+     "text": "LOWER IT FROM 4",
+     "size": 100,
+     "y": 740,
+     "anim": "slide_r"
+    },
+    {
+     "t": 14.1,
+     "type": "pill",
+     "text": "SNAPPIER AIM",
+     "size": 54,
+     "y": 920
+    },
+    {
+     "t": 15.4,
+     "type": "sticker",
+     "text": "CONTROLLER TAB",
+     "size": 50,
+     "color": "pink",
+     "angle": -3,
+     "y": 1170
+    },
+    {
+     "t": 14.6,
+     "type": "pill",
+     "text": "RAISE IT IF YOUR STICK DRIFTS",
+     "size": 46,
+     "y": 1030
+    }
+   ],
+   "bg": {
+    "path": "press/gta6/Jason_Duval_09.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.4
+   }
+  },
+  {
+   "t0": 17.6,
+   "t1": 99,
+   "kind": "text",
+   "items": [
+    {
+     "t": 17.65,
+     "type": "pill",
+     "text": "BONUS ON PS5",
+     "size": 46,
+     "y": 425,
+     "color": "yellow"
+    },
+    {
+     "t": 17.8,
+     "type": "white",
+     "text": "HOLD R2 TO THE",
+     "size": 110,
+     "y": 545,
+     "anim": "slam"
+    },
+    {
+     "t": 18.2,
+     "type": "yellow",
+     "text": "RESISTANCE POINT",
+     "size": 110,
+     "y": 685,
+     "anim": "slam"
+    },
+    {
+     "t": 19.2,
+     "type": "pill",
+     "text": "STEADY ROAD SPEED",
+     "size": 54,
+     "y": 885
+    },
+    {
+     "t": 20.2,
+     "type": "pill",
+     "text": "ADAPTIVE SPEED LIMITER",
+     "size": 50,
+     "y": 995,
+     "color": "white"
+    },
+    {
+     "t": 21.2,
+     "type": "sticker",
+     "text": "EASIER TO LAY LOW",
+     "size": 54,
+     "color": "green",
+     "angle": -4,
+     "y": 1135
+    }
+   ],
+   "bg": {
+    "path": "press/gta6/Jason_and_Lucia_04.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   }
+  }
+ ],
+ "merch_card": "endcards/mgf-merch-endcard.png"
+}
