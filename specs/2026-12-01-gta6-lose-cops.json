@@ -1,0 +1,412 @@
+{
+ "vo": "/home/claude/vo85/s1tt.wav",
+ "music": "/mnt/user-data/uploads/Music/Tony_Sopiano_Sour_Peachez_instrumental_2_36.mp3",
+ "music_offset": 20.0,
+ "tag": "GTA 6",
+ "tail": 1.1,
+ "seed": 45,
+ "cover": {
+  "l1": "CAN'T LOSE",
+  "l2": "THE COPS?",
+  "stamp": "DO THIS",
+  "stamp_color": "red",
+  "pose": "merch_shocked",
+  "bg": {
+   "path": "press/gta6/Jason_and_Lucia_09.jpg",
+   "credit": "IMAGE: ROCKSTAR GAMES",
+   "focus_x": 0.3
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 2.4,
+   "kind": "text",
+   "bg": {
+    "path": "press/gta6/Jason_and_Lucia_09.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.4,
+    "focus_x": 0.3
+   },
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "CAN'T LOSE",
+     "y": 380,
+     "size": 120,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "text": "THE COPS?",
+     "y": 496,
+     "size": 130,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "text": "DO THIS",
+     "y": 633,
+     "size": 66,
+     "color": "red",
+     "angle": -5,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_shocked_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    }
+   ]
+  },
+  {
+   "t0": 2.4,
+   "t1": 6.0,
+   "kind": "text",
+   "bg": {
+    "path": "press/gta6/Jason_Duval_07.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "card_y": 1190
+   },
+   "items": [
+    {
+     "t": 2.45,
+     "type": "white",
+     "text": "READ THE ICONS",
+     "y": 430,
+     "size": 120,
+     "anim": "slam"
+    },
+    {
+     "t": 3.1,
+     "type": "pill",
+     "text": "NEXT TO YOUR WANTED LEVEL",
+     "y": 600,
+     "size": 46
+    },
+    {
+     "t": 4.4,
+     "type": "yellow",
+     "text": "WHAT COPS KNOW",
+     "y": 760,
+     "size": 100,
+     "anim": "slam"
+    }
+   ]
+  },
+  {
+   "t0": 6.0,
+   "t1": 8.7,
+   "kind": "text",
+   "bg": {
+    "path": "press/gta6/Lucia_Caminos_07.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "card_y": 1150
+   },
+   "items": [
+    {
+     "t": 6.05,
+     "type": "white",
+     "text": "CLOTHES ICON?",
+     "y": 450,
+     "size": 120,
+     "anim": "slam"
+    },
+    {
+     "t": 7.4,
+     "type": "pill",
+     "text": "CHANGE YOUR OUTFIT",
+     "y": 640,
+     "size": 54,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "t0": 8.7,
+   "t1": 11.3,
+   "kind": "text",
+   "bg": {
+    "path": "press/gta6/Jason_Duval_02.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "card_y": 1150
+   },
+   "items": [
+    {
+     "t": 8.75,
+     "type": "white",
+     "text": "DESCRIPTION ICON?",
+     "y": 450,
+     "size": 96,
+     "anim": "slam"
+    },
+    {
+     "t": 9.8,
+     "type": "pill",
+     "text": "SWAP YOUR HAT OR HAIR",
+     "y": 640,
+     "size": 52,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "t0": 11.3,
+   "t1": 13.2,
+   "kind": "text",
+   "bg": {
+    "path": "press/gta6/Jason_Duval_09.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "card_y": 1150
+   },
+   "items": [
+    {
+     "t": 11.35,
+     "type": "white",
+     "text": "WEAPON ICON?",
+     "y": 450,
+     "size": 120,
+     "anim": "slam"
+    },
+    {
+     "t": 12.2,
+     "type": "pill",
+     "text": "PUT THE GUN AWAY",
+     "y": 640,
+     "size": 54,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "t0": 13.2,
+   "t1": 16.3,
+   "kind": "text",
+   "bg": {
+    "path": "press/gta6/Jason_and_Lucia_11.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "card_y": 1150
+   },
+   "items": [
+    {
+     "t": 13.25,
+     "type": "white",
+     "text": "VEHICLE ICON?",
+     "y": 450,
+     "size": 120,
+     "anim": "slam"
+    },
+    {
+     "t": 14.3,
+     "type": "pill",
+     "text": "DITCH THE CAR",
+     "y": 620,
+     "size": 54,
+     "color": "yellow"
+    },
+    {
+     "t": 15.2,
+     "type": "pill",
+     "text": "OR GET IT RESPRAYED",
+     "y": 740,
+     "size": 50
+    }
+   ]
+  },
+  {
+   "t0": 16.3,
+   "t1": 19.7,
+   "kind": "text",
+   "bg": {
+    "path": "press/gta6/Jason_and_Lucia_01.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "card_y": 1150
+   },
+   "items": [
+    {
+     "t": 16.35,
+     "type": "white",
+     "text": "LOOKING FOR",
+     "y": 430,
+     "size": 120,
+     "anim": "slam"
+    },
+    {
+     "t": 17.0,
+     "type": "yellow",
+     "text": "A COUPLE?",
+     "y": 570,
+     "size": 130,
+     "anim": "slam"
+    },
+    {
+     "t": 17.9,
+     "type": "pill",
+     "text": "SPLIT JASON AND LUCIA UP",
+     "y": 760,
+     "size": 48
+    }
+   ]
+  },
+  {
+   "t0": 19.7,
+   "t1": 22.6,
+   "kind": "text",
+   "bg": {
+    "path": "press/gta6/Jason_Duval_07.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.45
+   },
+   "items": [
+    {
+     "t": 19.75,
+     "type": "white",
+     "text": "BREAK",
+     "y": 450,
+     "size": 150,
+     "anim": "slam"
+    },
+    {
+     "t": 20.2,
+     "type": "yellow",
+     "text": "LINE OF SIGHT",
+     "y": 600,
+     "size": 120,
+     "anim": "slam"
+    },
+    {
+     "t": 21.2,
+     "type": "pill",
+     "text": "STAY OUT OF HOT AREAS",
+     "y": 780,
+     "size": 52
+    }
+   ]
+  },
+  {
+   "t0": 22.6,
+   "t1": 26.2,
+   "kind": "text",
+   "bg": {
+    "path": "press/gta6/Jason_Duval_02.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.4
+   },
+   "items": [
+    {
+     "t": 22.65,
+     "type": "white",
+     "text": "KEEP A SPARE",
+     "y": 450,
+     "size": 120,
+     "anim": "slam"
+    },
+    {
+     "t": 23.4,
+     "type": "yellow",
+     "text": "OUTFIT + HAT",
+     "y": 600,
+     "size": 120,
+     "anim": "slam"
+    },
+    {
+     "t": 25.0,
+     "type": "sticker",
+     "text": "FASTEST FIX",
+     "y": 780,
+     "size": 66,
+     "color": "green",
+     "angle": -4
+    }
+   ]
+  },
+  {
+   "t0": 26.2,
+   "t1": 32.3,
+   "kind": "text",
+   "bg": {
+    "path": "press/gta6/Lucia_Caminos_07.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.85
+   },
+   "items": [
+    {
+     "t": 26.25,
+     "type": "white",
+     "text": "COPS WOULDN'T",
+     "y": 440,
+     "size": 116,
+     "anim": "slam"
+    },
+    {
+     "t": 26.9,
+     "type": "white",
+     "text": "DROP YOU?",
+     "y": 580,
+     "size": 130,
+     "anim": "slam"
+    },
+    {
+     "t": 28.9,
+     "type": "sticker",
+     "text": "THAT WAS A BUG",
+     "y": 760,
+     "size": 66,
+     "color": "red",
+     "angle": -4
+    },
+    {
+     "t": 30.0,
+     "type": "pill",
+     "text": "FIXED IN THE NOV 23 PATCH",
+     "y": 920,
+     "size": 48,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "t0": 32.3,
+   "t1": 99,
+   "kind": "text",
+   "bg": {
+    "path": "press/gta6/Jason_and_Lucia_09.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.3
+   },
+   "items": [
+    {
+     "t": 32.35,
+     "type": "white",
+     "text": "FOLLOW",
+     "y": 450,
+     "size": 130,
+     "anim": "slam"
+    },
+    {
+     "t": 32.8,
+     "type": "yellow",
+     "text": "FOR MORE GTA 6 FIXES",
+     "y": 600,
+     "size": 90,
+     "anim": "slam"
+    }
+   ]
+  }
+ ]
+}

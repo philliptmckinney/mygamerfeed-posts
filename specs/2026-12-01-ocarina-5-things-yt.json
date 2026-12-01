@@ -1,0 +1,354 @@
+{
+ "vo": "/home/claude/vo85/s2yt.wav",
+ "music": "/mnt/user-data/uploads/Music/Falls_Endless_Adventures_instrumental_2_56.mp3",
+ "music_offset": 20.0,
+ "tag": "ZELDA",
+ "tail": 1.1,
+ "seed": 45,
+ "cover": {
+  "l1": "OCARINA REMAKE",
+  "l2": "5 THINGS TO KNOW",
+  "stamp": "BEFORE YOU PLAY",
+  "stamp_color": "red",
+  "pose": "merch_point",
+  "bg": {
+   "path": "press/zelda_oot/screenshot_01.jpg",
+   "credit": "IMAGE: NINTENDO"
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 4.0,
+   "kind": "text",
+   "bg": {
+    "path": "press/zelda_oot/screenshot_01.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.4
+   },
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "OCARINA REMAKE",
+     "y": 380,
+     "size": 110,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "text": "5 THINGS TO KNOW",
+     "y": 496,
+     "size": 110,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "text": "BEFORE YOU PLAY",
+     "y": 633,
+     "size": 62,
+     "color": "red",
+     "angle": -5,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_point_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    }
+   ]
+  },
+  {
+   "t0": 4.0,
+   "t1": 10.9,
+   "kind": "text",
+   "bg": {
+    "path": "press/zelda_oot/screenshot_03.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "card_y": 1190
+   },
+   "items": [
+    {
+     "t": 4.05,
+     "type": "num",
+     "text": "1",
+     "y": 330,
+     "size": 90
+    },
+    {
+     "t": 4.3,
+     "type": "white",
+     "text": "ONE MANUAL SAVE",
+     "y": 460,
+     "size": 110,
+     "anim": "slam"
+    },
+    {
+     "t": 5.6,
+     "type": "pill",
+     "text": "PLUS AUTOSAVES",
+     "y": 620,
+     "size": 52
+    },
+    {
+     "t": 7.7,
+     "type": "pill",
+     "text": "GIVE OTHERS THEIR OWN PROFILE",
+     "y": 740,
+     "size": 42,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "t0": 10.9,
+   "t1": 16.3,
+   "kind": "text",
+   "bg": {
+    "path": "press/zelda_oot/section_key-upgrades__Ocarina-Adult_FB.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "card_y": 1150
+   },
+   "items": [
+    {
+     "t": 10.95,
+     "type": "num",
+     "text": "2",
+     "y": 330,
+     "size": 90
+    },
+    {
+     "t": 11.2,
+     "type": "white",
+     "text": "D-PAD IT",
+     "y": 460,
+     "size": 140,
+     "anim": "slam"
+    },
+    {
+     "t": 12.0,
+     "type": "pill",
+     "text": "OCARINA, MASKS, IRON BOOTS",
+     "y": 620,
+     "size": 46
+    },
+    {
+     "t": 15.2,
+     "type": "sticker",
+     "text": "WATER TEMPLE",
+     "y": 780,
+     "size": 62,
+     "color": "cyan",
+     "angle": -4
+    }
+   ]
+  },
+  {
+   "t0": 16.3,
+   "t1": 22.8,
+   "kind": "text",
+   "bg": {
+    "path": "press/zelda_oot/section_lore__lore-threads-of-time.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "card_y": 1150
+   },
+   "items": [
+    {
+     "t": 16.35,
+     "type": "num",
+     "text": "3",
+     "y": 330,
+     "size": 90
+    },
+    {
+     "t": 16.6,
+     "type": "white",
+     "text": "LOST?",
+     "y": 460,
+     "size": 150,
+     "anim": "slam"
+    },
+    {
+     "t": 17.6,
+     "type": "yellow",
+     "text": "THREADS OF TIME",
+     "y": 620,
+     "size": 110,
+     "anim": "slam"
+    },
+    {
+     "t": 19.0,
+     "type": "pill",
+     "text": "PAUSE MENU HINTS",
+     "y": 790,
+     "size": 52
+    }
+   ]
+  },
+  {
+   "t0": 22.8,
+   "t1": 28.2,
+   "kind": "text",
+   "bg": {
+    "path": "press/zelda_oot/section_key-upgrades__Ocarina-Humming_FB.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "card_y": 1150
+   },
+   "items": [
+    {
+     "t": 22.85,
+     "type": "num",
+     "text": "4",
+     "y": 330,
+     "size": 90
+    },
+    {
+     "t": 23.1,
+     "type": "white",
+     "text": "PLAY SONGS",
+     "y": 460,
+     "size": 130,
+     "anim": "slam"
+    },
+    {
+     "t": 24.6,
+     "type": "pill",
+     "text": "WITH THE BUTTONS",
+     "y": 620,
+     "size": 52
+    },
+    {
+     "t": 25.9,
+     "type": "yellow",
+     "text": "OR HUM THEM",
+     "y": 760,
+     "size": 110,
+     "anim": "slam"
+    }
+   ]
+  },
+  {
+   "t0": 28.2,
+   "t1": 34.7,
+   "kind": "text",
+   "bg": {
+    "path": "press/zelda_oot/section_lore__OOT_Lore_2.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "card_y": 1150
+   },
+   "items": [
+    {
+     "t": 28.25,
+     "type": "num",
+     "text": "5",
+     "y": 330,
+     "size": 90
+    },
+    {
+     "t": 28.5,
+     "type": "white",
+     "text": "STONE OF AGONY",
+     "y": 460,
+     "size": 110,
+     "anim": "slam"
+    },
+    {
+     "t": 30.2,
+     "type": "sticker",
+     "text": "GONE",
+     "y": 620,
+     "size": 90,
+     "color": "red",
+     "angle": -5
+    },
+    {
+     "t": 31.2,
+     "type": "pill",
+     "text": "ECHO GEM FINDS GOLD SKULLTULAS",
+     "y": 780,
+     "size": 40,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "t0": 34.7,
+   "t1": 41.5,
+   "kind": "text",
+   "bg": {
+    "path": "press/zelda_oot/map-section__tloz-map-lon-lon-ranch.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "card_y": 1150
+   },
+   "items": [
+    {
+     "t": 34.75,
+     "type": "white",
+     "text": "MALON'S FRIEND",
+     "y": 440,
+     "size": 110,
+     "anim": "slam"
+    },
+    {
+     "t": 35.6,
+     "type": "white",
+     "text": "WON'T FINISH?",
+     "y": 580,
+     "size": 116,
+     "anim": "slam"
+    },
+    {
+     "t": 37.0,
+     "type": "yellow",
+     "text": "UPDATE TO 1.1.2",
+     "y": 740,
+     "size": 110,
+     "anim": "slam"
+    },
+    {
+     "t": 39.2,
+     "type": "pill",
+     "text": "YOUR SAVE PICKS BACK UP",
+     "y": 900,
+     "size": 48
+    }
+   ]
+  },
+  {
+   "t0": 41.5,
+   "t1": 99,
+   "kind": "text",
+   "bg": {
+    "path": "press/zelda_oot/screenshot_01.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.3
+   },
+   "items": [
+    {
+     "t": 41.55,
+     "type": "white",
+     "text": "SUBSCRIBE",
+     "y": 450,
+     "size": 130,
+     "anim": "slam"
+    },
+    {
+     "t": 42.0,
+     "type": "yellow",
+     "text": "FOR MORE ZELDA",
+     "y": 600,
+     "size": 110,
+     "anim": "slam"
+    }
+   ]
+  }
+ ]
+}
