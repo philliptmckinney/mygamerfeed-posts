@@ -35,3 +35,5 @@ DUPLICATE DRAFTS (Nov 30): Tyler approved the same comment twice because two swe
 - When every item in a doc is posted or skipped, set that doc's done to true so it leaves Tyler's approval list.
 
 TIKTOK SEND (Nov 30, 9:30 PM double reply): ONE send attempt per reply, ever. Press Return in the reply box to send (it works); do not also click the arrow button or run a JS click. A send can take a minute to show up anywhere (box, "View N replies", reply API). If it looks like it failed, wait 60 seconds, reload, and re-check the reply API AND the Studio "View N replies" count before even thinking about sending again. Never retype a reply after any send attempt in the same sweep; if still unconfirmed, list it in the HQ doc as "unconfirmed" and let the next sweep check.
+
+REPLY TO THE RIGHT MESSAGE (Nov 30, Tyler): when the newest message in a TikTok thread is a follow-up reply (not the top-level comment), answer THAT reply: click "View N replies", then Reply under the commenter's latest message. Clicking Reply on the top-level comment drops ours above their latest reply and reads out of order.
