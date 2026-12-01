@@ -38,3 +38,5 @@ NO CAROUSELS (Tyler, Nov 11): carousels are stopped on TikTok. Do not recommend 
 ONE-TIME CHECK (Nov 13 report only): the GTA 6 Day 7 tower Short (YouTube id zZFMWNyhmdk, posted Nov 12 12:30) had 1 view after 2 hours while typical was about 200, with no claims and public visibility. Report its views and traffic sources. If it is still under 100 views, say so in the headline and suggest next steps; do not delete or re-upload it.
 
 "NOT INCLUDED" CLAIMS (Nov 12): the Ocarina reel said Master Quest is not included, and four TikTok commenters pointed out it was datamined as likely DLC. Whenever a script says a feature, mode or extra is missing, search for datamines, leaks and DLC rumors about it first, so the script never says anything false. It does NOT have to mention them (Tyler, Nov 12: leaving the Master Quest DLC rumor out started real conversations in the comments). Keep the video accurate, and have a ready, sourced reply for when commenters bring it up.
+
+FACEBOOK (Nov 30): read tasks/FACEBOOK.md. Each morning schedule today's new reels on the Facebook Page at the Instagram times, plus 2 evergreen back-catalog reels, and list them in the report.

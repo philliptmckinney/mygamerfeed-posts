@@ -1,0 +1,21 @@
+# Facebook Page (facebook.com/mygamerfeed), set up Nov 30
+
+Page: My Gamer Feed, id 61596810372939, asset_id 1419055811298798. Not linked to Instagram (no auto-share). Tyler approved posting here himself ("Go for it", Nov 30; chat set to auto-approve).
+
+## How to post a reel (Claude in Chrome, signed in as Tyler, acting as the Page)
+1. Shrink the reel under 3.5 MB (Chrome upload cap is 3.8 MB): tools/fbenc.sh in.mp4 out.mp4 (2-pass x264, SSIM ~0.98+).
+2. Put it on the Mac: device_commit_files to ~/mygamerfeed/facebook/<name>.mp4, then device_stage_files that Mac path. Only the staged /mnt/user-data/uploads/mygamerfeed/facebook/<name>.mp4 path is accepted by file_upload.
+3. Open https://business.facebook.com/latest/reels_composer?asset_id=1419055811298798. Run this in the page first so Add Video doesn't open a native picker:
+   HTMLInputElement.prototype.click hook that appends the file input to document.body instead of clicking it.
+   Click Add Video, find "file input", file_upload the staged path.
+4. Caption = the IG caption with "at the link in our bio" changed to "at mygamerfeed.com". Press Escape / click away to close the hashtag menu.
+5. Next, Next, Schedule. Date picker: click date, ">" for next month, pick day. Time: click the hour segment and type, then click the minute segment and type (typing straight through does not advance).
+6. Wait for the "Reel scheduled" box. Confirm the copyright check said "safe to publish".
+
+## Rules
+- Same times as the Instagram post for new reels. Back catalog: 2 to 3 evergreen reels a day. Never time-stamped ones (countdowns, launch-day, Black Friday, review-date news). Listen to the VO, not just the caption: the PS5 settings reel says "before GTA 6 drops", so it's out.
+- Log each scheduled reel in the morning report's Facebook line.
+
+## Scheduled
+- Dec 1 12:30 PM CT: GTA 6 how to lose the cops
+- Dec 1 6:30 PM CT: Ocarina 5 things
