@@ -72,8 +72,9 @@ Every reel opens with a 0.2 s cover frame built for the profile grid (`tools/cov
         TikTok viewers leave at 0:01 to 0:02 on every reel, before a slammed headline finishes landing.
      b. Hook straight into point 1 with no reset or re-title. YouTube loses 25 to 35% at seconds 4 to 8 on news-style
         reels; the reels that went straight into the first point (patch, Switch 2 settings) lost about 10%.
-     c. End on the payoff and cut. No "Subscribe"/"Follow" line, no merch card and no end card inside the video, so it
-        loops. About half the remaining viewers left the moment "Subscribe for..." appeared, and the Black Friday merch
+     c. End on the payoff, then a short spoken subscribe prompt (Tyler, Nov 30: "Yes prompt at the end"). Keep it to one
+        line under 2 seconds right after the payoff ("Subscribe" on YouTube, "Follow" on TikTok and Instagram). Still no
+        merch card or end card. Watch completion on the first few and report it. Earlier finding: About half the remaining viewers left the moment "Subscribe for..." appeared, and the Black Friday merch
         card took retention from 37% to 9% in 3 seconds. Save one tip or fact for the last line as the payoff.
      d. The follow ask, gear line and store link live in the caption and a pinned comment only.
      This replaces the Nov 26 in-video merch CTA rule and the combined question/follow card. The Cyber Monday reel
