@@ -254,7 +254,7 @@
      "type": "pill",
      "text": "THE ONE PEOPLE MISS",
      "size": 46,
-     "y": 380,
+     "y": 450,
      "color": "yellow"
     },
     {
@@ -262,7 +262,7 @@
      "type": "white",
      "text": "AUTO OFF",
      "size": 170,
-     "y": 520,
+     "y": 590,
      "anim": "slam"
     },
     {
@@ -270,7 +270,7 @@
      "type": "yellow",
      "text": "AFTER 10 MINUTES",
      "size": 100,
-     "y": 700,
+     "y": 765,
      "anim": "slam"
     },
     {
@@ -278,14 +278,14 @@
      "type": "pill",
      "text": "SYSTEM > POWER SAVING",
      "size": 50,
-     "y": 880
+     "y": 940
     },
     {
      "t": 19.6,
      "type": "pill",
      "text": "SET TIME UNTIL",
      "size": 52,
-     "y": 990,
+     "y": 1045,
      "color": "yellow"
     },
     {
@@ -293,7 +293,7 @@
      "type": "pill",
      "text": "CONTROLLERS TURN OFF",
      "size": 52,
-     "y": 1090,
+     "y": 1145,
      "color": "yellow"
     },
     {
@@ -303,7 +303,7 @@
      "size": 58,
      "color": "green",
      "angle": -4,
-     "y": 1240
+     "y": 1290
     }
    ],
    "bg": {
