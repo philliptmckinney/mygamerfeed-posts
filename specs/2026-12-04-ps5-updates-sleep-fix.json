@@ -1,0 +1,365 @@
+{
+ "vo": "assets/silent-0.3s.wav",
+ "music": "/tmp/claude-0/-home-claude-mygamerfeed-posts/1b13bea1-5585-5843-ad61-7537c6d25e75/scratchpad/music/2026-11-29-switch2-storage-fix-v2.wav",
+ "music_offset": 0.0,
+ "tag": "PS5",
+ "tail": 23.2,
+ "seed": 43,
+ "cover": {
+  "l1": "PS5 UPDATES",
+  "l2": "TAKING FOREVER?",
+  "stamp": "DO THIS",
+  "stamp_color": "red",
+  "pose": "merch_shocked",
+  "bg": {
+   "path": "press/gta6/Vice_City_10.jpg",
+   "credit": "IMAGE: ROCKSTAR GAMES"
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0.0,
+   "t1": 3.4,
+   "kind": "text",
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "PS5 UPDATES",
+     "size": 110,
+     "y": 400,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "text": "TAKING FOREVER?",
+     "size": 120,
+     "y": 540,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "text": "DO THIS",
+     "size": 66,
+     "color": "red",
+     "angle": -5,
+     "y": 700,
+     "anim": "hold"
+    },
+    {
+     "t": 1.2,
+     "type": "pill",
+     "text": "LET IT UPDATE WHILE YOU SLEEP",
+     "size": 56,
+     "y": 840
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "path": "poses/mgf_pose_merch_shocked_cutout.png",
+     "h": 640,
+     "y": 1290,
+     "anim": "hold"
+    }
+   ],
+   "bg": {
+    "path": "press/gta6/Vice_City_10.jpg",
+    "mode": "full",
+    "dim": 0.35,
+    "credit": "IMAGE: ROCKSTAR GAMES"
+   }
+  },
+  {
+   "t0": 3.4,
+   "t1": 8.8,
+   "kind": "text",
+   "items": [
+    {
+     "t": 3.45,
+     "type": "num",
+     "text": "1",
+     "y": 360
+    },
+    {
+     "t": 3.5,
+     "type": "white",
+     "text": "REST MODE",
+     "size": 160,
+     "y": 530,
+     "anim": "slam"
+    },
+    {
+     "t": 4.1,
+     "type": "pill",
+     "text": "SETTINGS > SYSTEM",
+     "size": 52,
+     "y": 700,
+     "anim": "slide_l"
+    },
+    {
+     "t": 4.6,
+     "type": "pill",
+     "text": "POWER SAVING",
+     "size": 52,
+     "y": 800,
+     "anim": "slide_l"
+    },
+    {
+     "t": 5.1,
+     "type": "pill",
+     "text": "FEATURES AVAILABLE",
+     "size": 52,
+     "y": 900,
+     "anim": "slide_l",
+     "color": "yellow"
+    },
+    {
+     "t": 5.3,
+     "type": "pill",
+     "text": "IN REST MODE",
+     "size": 52,
+     "y": 1000,
+     "anim": "slide_l",
+     "color": "yellow"
+    },
+    {
+     "t": 6.3,
+     "type": "sticker",
+     "text": "STAY CONNECTED: ON",
+     "size": 62,
+     "color": "green",
+     "angle": -4,
+     "y": 1130
+    }
+   ],
+   "bg": {
+    "path": "press/playstation/dualsense-haptic-feedback-image-block-01-en-30aug23.jpg",
+    "card_y": 1300,
+    "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT"
+   }
+  },
+  {
+   "t0": 8.8,
+   "t1": 13.6,
+   "kind": "text",
+   "items": [
+    {
+     "t": 8.85,
+     "type": "num",
+     "text": "2",
+     "y": 360
+    },
+    {
+     "t": 8.9,
+     "type": "white",
+     "text": "GAME UPDATES",
+     "size": 130,
+     "y": 530,
+     "anim": "slam"
+    },
+    {
+     "t": 9.5,
+     "type": "pill",
+     "text": "SAVED DATA AND",
+     "size": 52,
+     "y": 700,
+     "anim": "slide_l"
+    },
+    {
+     "t": 9.7,
+     "type": "pill",
+     "text": "GAME/APP SETTINGS",
+     "size": 52,
+     "y": 800,
+     "anim": "slide_l"
+    },
+    {
+     "t": 10.2,
+     "type": "pill",
+     "text": "AUTOMATIC UPDATES",
+     "size": 52,
+     "y": 900,
+     "anim": "slide_l",
+     "color": "yellow"
+    },
+    {
+     "t": 11.0,
+     "type": "sticker",
+     "text": "AUTO-DOWNLOAD: ON",
+     "size": 60,
+     "color": "green",
+     "angle": -4,
+     "y": 1030
+    },
+    {
+     "t": 11.8,
+     "type": "sticker",
+     "text": "AUTO-INSTALL: ON",
+     "size": 60,
+     "color": "green",
+     "angle": 3,
+     "y": 1140
+    }
+   ],
+   "bg": {
+    "path": "press/playstation/prism-collection-controllers-xf-background-desktop-01-en-12oct26.jpg",
+    "card_y": 1320,
+    "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT"
+   }
+  },
+  {
+   "t0": 13.6,
+   "t1": 18.0,
+   "kind": "text",
+   "items": [
+    {
+     "t": 13.65,
+     "type": "num",
+     "text": "3",
+     "y": 360
+    },
+    {
+     "t": 13.7,
+     "type": "white",
+     "text": "SYSTEM UPDATES",
+     "size": 120,
+     "y": 530,
+     "anim": "slam"
+    },
+    {
+     "t": 14.3,
+     "type": "pill",
+     "text": "SETTINGS > SYSTEM",
+     "size": 52,
+     "y": 700,
+     "anim": "slide_l"
+    },
+    {
+     "t": 14.7,
+     "type": "pill",
+     "text": "SYSTEM SOFTWARE",
+     "size": 52,
+     "y": 800,
+     "anim": "slide_l"
+    },
+    {
+     "t": 15.1,
+     "type": "pill",
+     "text": "SYSTEM SOFTWARE UPDATE",
+     "size": 52,
+     "y": 900,
+     "anim": "slide_l",
+     "color": "yellow"
+    },
+    {
+     "t": 15.3,
+     "type": "pill",
+     "text": "AND SETTINGS",
+     "size": 52,
+     "y": 1000,
+     "anim": "slide_l",
+     "color": "yellow"
+    },
+    {
+     "t": 16.1,
+     "type": "sticker",
+     "text": "DOWNLOAD: AUTO",
+     "size": 60,
+     "color": "green",
+     "angle": -4,
+     "y": 1100
+    },
+    {
+     "t": 16.6,
+     "type": "sticker",
+     "text": "INSTALL: AUTO",
+     "size": 60,
+     "color": "green",
+     "angle": 3,
+     "y": 1205
+    }
+   ],
+   "bg": {
+    "path": "press/playstation/Prism-Collection-video-homepage-hero-desktop-thumb-01-en-09oct26.jpg",
+    "card_y": 1345,
+    "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT"
+   }
+  },
+  {
+   "t0": 18.0,
+   "t1": 99,
+   "kind": "text",
+   "items": [
+    {
+     "t": 18.05,
+     "type": "pill",
+     "text": "THE ONE PEOPLE MISS",
+     "size": 46,
+     "y": 450,
+     "anim": "pop",
+     "color": "yellow"
+    },
+    {
+     "t": 18.2,
+     "type": "white",
+     "text": "GAME PAUSED?",
+     "size": 150,
+     "y": 590,
+     "anim": "slam"
+    },
+    {
+     "t": 18.7,
+     "type": "yellow",
+     "text": "AUTO-DOWNLOAD ONLY",
+     "size": 100,
+     "y": 765,
+     "anim": "slam"
+    },
+    {
+     "t": 19.8,
+     "type": "pill",
+     "text": "LEAVE AUTO-INSTALL OFF",
+     "size": 52,
+     "y": 940,
+     "anim": "slide_l"
+    },
+    {
+     "t": 20.6,
+     "type": "pill",
+     "text": "SO YOUR SUSPENDED GAME",
+     "size": 50,
+     "y": 1050,
+     "anim": "slide_l",
+     "color": "yellow"
+    },
+    {
+     "t": 20.8,
+     "type": "pill",
+     "text": "STAYS OPEN",
+     "size": 50,
+     "y": 1150,
+     "anim": "slide_l",
+     "color": "yellow"
+    },
+    {
+     "t": 21.8,
+     "type": "sticker",
+     "text": "STILL DOWNLOADS OVERNIGHT",
+     "size": 60,
+     "color": "green",
+     "angle": -4,
+     "y": 1300
+    }
+   ],
+   "bg": {
+    "path": "press/gta6/Jason_and_Lucia_04.jpg",
+    "mode": "full",
+    "dim": 0.6,
+    "credit": "IMAGE: ROCKSTAR GAMES"
+   }
+  }
+ ],
+ "music_note": "Streak guard Dec 2: the Mac's Music folder was not reachable, so the bed is the audio track of reels/2026-11-29-switch2-storage-fix-v2.mp4 (Matt Wigton, Good Times (instrumental), voiceless reel, already used on the channel). To rebuild: ffmpeg -i reels/2026-11-29-switch2-storage-fix-v2.mp4 -vn -ac 2 -ar 48000 bed.wav and point music at it. Swap for a fresh library track if wanted."
+}

@@ -1,0 +1,296 @@
+{
+ "vo": "assets/silent-0.3s.wav",
+ "music": "/tmp/claude-0/-home-claude-mygamerfeed-posts/1b13bea1-5585-5843-ad61-7537c6d25e75/scratchpad/music/2026-11-29-gta6-settings-missed-v2.wav",
+ "music_offset": 0.6,
+ "tag": "PS5",
+ "tail": 23.6,
+ "seed": 41,
+ "cover": {
+  "l1": "PS5 STORAGE",
+  "l2": "FULL?",
+  "stamp": "DO THIS",
+  "stamp_color": "red",
+  "pose": "merch_shocked",
+  "bg": {
+   "path": "press/gta6/Vice_City_03.jpg",
+   "credit": "IMAGE: ROCKSTAR GAMES"
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0.0,
+   "t1": 3.4,
+   "kind": "text",
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "PS5 STORAGE",
+     "size": 110,
+     "y": 400,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "text": "FULL?",
+     "size": 190,
+     "y": 540,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "text": "DO THIS",
+     "size": 66,
+     "color": "red",
+     "angle": -5,
+     "y": 700,
+     "anim": "hold"
+    },
+    {
+     "t": 1.2,
+     "type": "pill",
+     "text": "MAKE ROOM WITHOUT DELETING",
+     "size": 56,
+     "y": 840
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "path": "poses/mgf_pose_merch_shocked_cutout.png",
+     "h": 640,
+     "y": 1290,
+     "anim": "hold"
+    }
+   ],
+   "bg": {
+    "path": "press/gta6/Vice_City_03.jpg",
+    "mode": "full",
+    "dim": 0.35,
+    "credit": "IMAGE: ROCKSTAR GAMES"
+   }
+  },
+  {
+   "t0": 3.4,
+   "t1": 8.8,
+   "kind": "text",
+   "items": [
+    {
+     "t": 3.45,
+     "type": "num",
+     "text": "1",
+     "y": 360
+    },
+    {
+     "t": 3.5,
+     "type": "white",
+     "text": "ADD AN M.2 SSD",
+     "size": 110,
+     "y": 530,
+     "anim": "slam"
+    },
+    {
+     "t": 4.2,
+     "type": "pill",
+     "text": "250 GB TO 8 TB",
+     "size": 56,
+     "y": 720,
+     "anim": "slide_l"
+    },
+    {
+     "t": 4.9,
+     "type": "pill",
+     "text": "PCIe GEN4 NVMe ONLY",
+     "size": 50,
+     "y": 840,
+     "anim": "slide_l",
+     "color": "yellow"
+    },
+    {
+     "t": 6.2,
+     "type": "sticker",
+     "text": "NEEDS A HEATSINK",
+     "size": 60,
+     "color": "red",
+     "angle": -4,
+     "y": 1010
+    }
+   ],
+   "bg": {
+    "path": "press/playstation/dualsense-haptic-feedback-image-block-01-en-30aug23.jpg",
+    "card_y": 1265,
+    "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT"
+   }
+  },
+  {
+   "t0": 8.8,
+   "t1": 13.2,
+   "kind": "text",
+   "items": [
+    {
+     "t": 8.85,
+     "type": "num",
+     "text": "2",
+     "y": 360
+    },
+    {
+     "t": 8.9,
+     "type": "white",
+     "text": "USB DRIVE",
+     "size": 160,
+     "y": 530,
+     "anim": "slam"
+    },
+    {
+     "t": 9.6,
+     "type": "pill",
+     "text": "PS4 GAMES PLAY FROM USB",
+     "size": 50,
+     "y": 740,
+     "anim": "slide_l",
+     "color": "yellow"
+    },
+    {
+     "t": 10.6,
+     "type": "sticker",
+     "text": "PLUG IN DIRECT, NO HUBS",
+     "size": 54,
+     "color": "green",
+     "angle": 3,
+     "y": 900
+    }
+   ],
+   "bg": {
+    "path": "press/playstation/prism-collection-controllers-xf-background-desktop-01-en-12oct26.jpg",
+    "card_y": 1150,
+    "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT"
+   }
+  },
+  {
+   "t0": 13.2,
+   "t1": 17.8,
+   "kind": "text",
+   "items": [
+    {
+     "t": 13.25,
+     "type": "num",
+     "text": "3",
+     "y": 360
+    },
+    {
+     "t": 13.3,
+     "type": "white",
+     "text": "MOVE GAMES",
+     "size": 150,
+     "y": 530,
+     "anim": "slam"
+    },
+    {
+     "t": 14.0,
+     "type": "pill",
+     "text": "GAME LIBRARY",
+     "size": 54,
+     "y": 720,
+     "anim": "slide_l"
+    },
+    {
+     "t": 14.7,
+     "type": "pill",
+     "text": "PRESS OPTIONS",
+     "size": 54,
+     "y": 840,
+     "anim": "slide_l"
+    },
+    {
+     "t": 15.4,
+     "type": "pill",
+     "text": "MOVE GAMES AND APPS",
+     "size": 54,
+     "y": 960,
+     "anim": "slide_l",
+     "color": "yellow"
+    },
+    {
+     "t": 16.4,
+     "type": "sticker",
+     "text": "PICK GAMES, HIT MOVE",
+     "size": 56,
+     "color": "green",
+     "angle": -4,
+     "y": 1120
+    }
+   ],
+   "bg": {
+    "path": "press/playstation/Prism-Collection-video-homepage-hero-desktop-thumb-01-en-09oct26.jpg",
+    "card_y": 1270,
+    "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT"
+   }
+  },
+  {
+   "t0": 17.8,
+   "t1": 99,
+   "kind": "text",
+   "items": [
+    {
+     "t": 17.85,
+     "type": "pill",
+     "text": "THE PART PEOPLE MISS",
+     "size": 46,
+     "y": 450,
+     "anim": "pop",
+     "color": "yellow"
+    },
+    {
+     "t": 18.0,
+     "type": "white",
+     "text": "PS5 GAMES",
+     "size": 170,
+     "y": 590,
+     "anim": "slam"
+    },
+    {
+     "t": 18.5,
+     "type": "yellow",
+     "text": "WON'T RUN FROM USB",
+     "size": 96,
+     "y": 765,
+     "anim": "slam"
+    },
+    {
+     "t": 19.6,
+     "type": "pill",
+     "text": "STORE THEM THERE",
+     "size": 52,
+     "y": 940,
+     "anim": "slide_l"
+    },
+    {
+     "t": 20.4,
+     "type": "pill",
+     "text": "COPY BACK TO PLAY",
+     "size": 52,
+     "y": 1050,
+     "anim": "slide_l",
+     "color": "yellow"
+    },
+    {
+     "t": 21.4,
+     "type": "sticker",
+     "text": "NO REDOWNLOAD NEEDED",
+     "size": 58,
+     "color": "green",
+     "angle": -4,
+     "y": 1220
+    }
+   ],
+   "bg": {
+    "path": "press/gta6/Leonida_Keys_06.jpg",
+    "mode": "full",
+    "dim": 0.6,
+    "credit": "IMAGE: ROCKSTAR GAMES"
+   }
+  }
+ ],
+ "music_note": "Streak guard Dec 2: the Mac's Music folder was not reachable, so the bed is the audio track of reels/2026-11-29-gta6-settings-missed-v2.mp4 (Falls, Endless Adventures (instrumental), voiceless reel, already used on the channel). To rebuild: ffmpeg -i reels/2026-11-29-gta6-settings-missed-v2.mp4 -vn -ac 2 -ar 48000 bed.wav and point music at it. Swap for a fresh library track if wanted."
+}
