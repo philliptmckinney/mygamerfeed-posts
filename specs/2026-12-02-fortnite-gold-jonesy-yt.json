@@ -1,0 +1,294 @@
+{
+ "vo": "reels/vo/2026-12-02-jonesy-vo-subscribe.wav",
+ "music": "/mnt/user-data/uploads/Music/Matt_Wigton_Good_Times_instrumental_4_00.mp3",
+ "music_offset": 40.0,
+ "tag": "FORTNITE",
+ "tail": 1.1,
+ "seed": 52,
+ "merch_card": "endcards/mgf-merch-endcard.png",
+ "cover": {
+  "l1": "FREE SOLID GOLD",
+  "l2": "JONESY",
+  "stamp": "SET THIS UP FIRST",
+  "stamp_color": "red",
+  "pose": "merch_shocked",
+  "bg": {
+   "path": "press/fortnite/epic_out_of_time_7.jpg",
+   "credit": "IMAGE: EPIC GAMES",
+   "focus_x": 0.5
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0.0,
+   "t1": 5.0,
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_7.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.45,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "FREE SOLID GOLD",
+     "y": 380,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "text": "JONESY",
+     "y": 500,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "text": "SET THIS UP FIRST",
+     "y": 640,
+     "color": "red",
+     "angle": -5,
+     "anim": "hold"
+    },
+    {
+     "t": 2.6,
+     "type": "pill",
+     "text": "THIS WEEKEND",
+     "y": 770
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_shocked_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    }
+   ],
+   "kind": "text"
+  },
+  {
+   "t0": 5.0,
+   "t1": 9.91,
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_7.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "card_y": 1150
+   },
+   "items": [
+    {
+     "t": 5.05,
+     "type": "white",
+     "text": "STEP 1",
+     "y": 430
+    },
+    {
+     "t": 5.9,
+     "type": "yellow",
+     "text": "LINK EPIC TO TWITCH",
+     "y": 570
+    },
+    {
+     "t": 8.1,
+     "type": "sticker",
+     "text": "DO IT NOW",
+     "y": 780,
+     "color": "red",
+     "angle": -4
+    }
+   ],
+   "kind": "text"
+  },
+  {
+   "t0": 9.91,
+   "t1": 14.01,
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_0.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.72,
+    "crop": [
+     0,
+     0.11,
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "t": 9.96,
+     "type": "white",
+     "text": "NEVER GOT A DROP?",
+     "y": 450
+    },
+    {
+     "t": 11.12,
+     "type": "pill",
+     "text": "YOU LINKED TOO LATE",
+     "y": 640
+    },
+    {
+     "t": 12.31,
+     "type": "pill",
+     "text": "OR THE WRONG ACCOUNT",
+     "y": 780
+    }
+   ],
+   "kind": "text"
+  },
+  {
+   "t0": 14.01,
+   "t1": 23.21,
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_7.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "card_y": 1150
+   },
+   "items": [
+    {
+     "t": 14.06,
+     "type": "white",
+     "text": "STEP 2",
+     "y": 430
+    },
+    {
+     "t": 15.92,
+     "type": "yellow",
+     "text": "SAT 8 AM CENTRAL",
+     "y": 560
+    },
+    {
+     "t": 17.21,
+     "type": "pill",
+     "text": "ANY FORTNITE STREAM",
+     "y": 710
+    },
+    {
+     "t": 19.21,
+     "type": "sticker",
+     "text": "DROPS ENABLED",
+     "y": 840,
+     "color": "red",
+     "angle": -4
+    },
+    {
+     "t": 21.02,
+     "type": "pill",
+     "text": "UNTIL MON 8 AM CENTRAL",
+     "y": 970
+    }
+   ],
+   "kind": "text"
+  },
+  {
+   "t0": 23.21,
+   "t1": 28.92,
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_5.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "card_y": 1150
+   },
+   "items": [
+    {
+     "t": 23.27,
+     "type": "white",
+     "text": "STEP 3",
+     "y": 430
+    },
+    {
+     "t": 24.12,
+     "type": "yellow",
+     "text": "DROPS INVENTORY",
+     "y": 570
+    },
+    {
+     "t": 26.02,
+     "type": "sticker",
+     "text": "HIT CLAIM",
+     "y": 760,
+     "color": "red",
+     "angle": -4
+    },
+    {
+     "t": 27.21,
+     "type": "pill",
+     "text": "IT DOESN'T ALWAYS SEND",
+     "y": 900
+    }
+   ],
+   "kind": "text"
+  },
+  {
+   "t0": 28.92,
+   "t1": 33.61,
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_0.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.72,
+    "crop": [
+     0,
+     0.11,
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "t": 28.96,
+     "type": "white",
+     "text": "HOW LONG TO WATCH?",
+     "y": 450
+    },
+    {
+     "t": 29.62,
+     "type": "pill",
+     "text": "EPIC HASN'T SAID",
+     "y": 620
+    },
+    {
+     "t": 31.52,
+     "type": "yellow",
+     "text": "LEAVE A STREAM ON",
+     "y": 780
+    }
+   ],
+   "kind": "text"
+  },
+  {
+   "t0": 33.61,
+   "t1": 99,
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_7.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "card_y": 1150
+   },
+   "items": [
+    {
+     "t": 33.66,
+     "type": "white",
+     "text": "SEND THIS TO",
+     "y": 450
+    },
+    {
+     "t": 34.61,
+     "type": "yellow",
+     "text": "THAT ONE FRIEND",
+     "y": 590
+    },
+    {
+     "t": 35.11,
+     "type": "pill",
+     "text": "WHO MISSES THE FREE STUFF",
+     "y": 760
+    }
+   ],
+   "kind": "text"
+  }
+ ]
+}
