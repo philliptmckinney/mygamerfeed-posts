@@ -445,8 +445,8 @@ def render(spec, out):
     topbar(cover, spec.get("tag"))
     l1 = outlined_text(cv["l1"], 120, WHITE); l2 = outlined_text(cv["l2"], 120, YEL)
     place(cover, l1, CX, 380, 1); place(cover, l2, CX, 380 + l1.height + 4, 1)
-    st = sticker(cv["stamp"], 66, COLORS[cv.get("stamp_color", "yellow")], -5)
-    place(cover, st, CX, 380 + l1.height + l2.height + 40, 1)
+    st = sticker(cv["stamp"], cv.get("stamp_size", 66), COLORS[cv.get("stamp_color", "yellow")], -5)
+    place(cover, st, cv.get("stamp_x", CX), cv.get("stamp_y", 380 + l1.height + l2.height + 40), 1)
     pose = mascot(os.path.join(ASSETS, "poses", "mgf_pose_%s_cutout.png" % cv.get("pose", "laughing_a")), 620)
     cover.alpha_composite(pose, (int(CX - pose.width / 2), H + 12 - pose.height))  # cropped bottom edge sits off-frame
     if cv.get("bg"): art_credit(cover, dict(cv["bg"], mode="full"), 1)
