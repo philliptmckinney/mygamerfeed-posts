@@ -1,0 +1,253 @@
+{
+ "music": "/mnt/user-data/uploads/Music/Matt_Wigton_Good_Times_instrumental_4_00.mp3",
+ "music_offset": 40.0,
+ "tag": "FORTNITE",
+ "tail": 1.1,
+ "seed": 61,
+ "cover": {
+  "l1": "FORTNITE CHANGES",
+  "l2": "SATURDAY",
+  "stamp": "DO THESE 3 FIRST",
+  "stamp_color": "red",
+  "pose": "merch_point",
+  "bg": {
+   "path": "press/fortnite/epic_out_of_time_0.jpg",
+   "credit": "IMAGE: EPIC GAMES",
+   "focus_x": 0.72,
+   "crop": [
+    0,
+    0.11,
+    0,
+    0
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 5.7,
+   "kind": "text",
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_0.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.45,
+    "focus_x": 0.72,
+    "crop": [
+     0,
+     0.11,
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "FORTNITE CHANGES",
+     "y": 380,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "text": "SATURDAY",
+     "y": 500,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "text": "DO THESE 3 FIRST",
+     "y": 640,
+     "color": "red",
+     "angle": -5,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_point_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    }
+   ]
+  },
+  {
+   "t0": 5.7,
+   "t1": 15.5,
+   "kind": "text",
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_2.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "card_y": 1150
+   },
+   "items": [
+    {
+     "t": 5.8,
+     "type": "num",
+     "text": "1",
+     "y": 390
+    },
+    {
+     "t": 6.3,
+     "type": "white",
+     "text": "CHAPTER 7 PASS",
+     "y": 550
+    },
+    {
+     "t": 8.8,
+     "type": "pill",
+     "text": "UNLOCKED? IT'S YOURS",
+     "y": 700
+    },
+    {
+     "t": 10.5,
+     "type": "pill",
+     "text": "UNCLAIMED? ON NEXT LOGIN",
+     "y": 830
+    },
+    {
+     "t": 13.2,
+     "type": "sticker",
+     "text": "UNREACHED LEVELS: GONE",
+     "y": 970,
+     "color": "red",
+     "angle": -3
+    }
+   ]
+  },
+  {
+   "t0": 15.5,
+   "t1": 21.6,
+   "kind": "text",
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_6.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "card_y": 1150
+   },
+   "items": [
+    {
+     "t": 15.6,
+     "type": "num",
+     "text": "2",
+     "y": 390
+    },
+    {
+     "t": 16.2,
+     "type": "white",
+     "text": "OG PASS TOO",
+     "y": 550
+    },
+    {
+     "t": 18.6,
+     "type": "pill",
+     "text": "ENDS DECEMBER 5",
+     "y": 720
+    }
+   ]
+  },
+  {
+   "t0": 21.6,
+   "t1": 26.5,
+   "kind": "text",
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_7.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "card_y": 1150
+   },
+   "items": [
+    {
+     "t": 21.7,
+     "type": "num",
+     "text": "3",
+     "y": 390
+    },
+    {
+     "t": 22.4,
+     "type": "white",
+     "text": "LINK EPIC TO TWITCH",
+     "y": 550
+    },
+    {
+     "t": 24.6,
+     "type": "yellow",
+     "text": "FREE GOLD JONESY",
+     "y": 720
+    }
+   ]
+  },
+  {
+   "t0": 26.5,
+   "t1": 34.1,
+   "kind": "text",
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_0.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.72,
+    "crop": [
+     0,
+     0.11,
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "t": 26.6,
+     "type": "white",
+     "text": "SATURDAY",
+     "y": 430
+    },
+    {
+     "t": 27.5,
+     "type": "pill",
+     "text": "DOORS OPEN 12:20 CENTRAL",
+     "y": 580
+    },
+    {
+     "t": 29.4,
+     "type": "pill",
+     "text": "SHOW STARTS AT 1",
+     "y": 710
+    },
+    {
+     "t": 31.7,
+     "type": "sticker",
+     "text": "FREE SOLID GOLD SKIN",
+     "y": 860,
+     "color": "red",
+     "angle": -4
+    }
+   ]
+  },
+  {
+   "t0": 34.1,
+   "t1": 99,
+   "kind": "text",
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_5.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "card_y": 1150
+   },
+   "items": [
+    {
+     "t": 34.2,
+     "type": "white",
+     "text": "THEN IT'S",
+     "y": 450
+    },
+    {
+     "t": 34.9,
+     "type": "yellow",
+     "text": "FORTNITE INFINITE",
+     "y": 590
+    }
+   ]
+  }
+ ],
+ "vo": "reels/vo/2026-12-02-script2-f.wav"
+}

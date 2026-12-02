@@ -1,0 +1,271 @@
+{
+ "music": "/mnt/user-data/uploads/Music/Matt_Wigton_Good_Times_instrumental_4_00.mp3",
+ "music_offset": 40.0,
+ "tag": "FORTNITE",
+ "tail": 1.1,
+ "seed": 62,
+ "cover": {
+  "l1": "FORTNITE CREW",
+  "l2": "CHANGES SATURDAY",
+  "stamp": "MORE V-BUCKS",
+  "stamp_color": "red",
+  "pose": "merch_shocked",
+  "bg": {
+   "path": "press/fortnite/epic_out_of_time_0.jpg",
+   "credit": "IMAGE: EPIC GAMES",
+   "focus_x": 0.72,
+   "crop": [
+    0,
+    0.11,
+    0,
+    0
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 4.0,
+   "kind": "text",
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_0.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.45,
+    "focus_x": 0.72,
+    "crop": [
+     0,
+     0.11,
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "FORTNITE CREW",
+     "y": 380,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "text": "CHANGES SATURDAY",
+     "y": 500,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "text": "MORE V-BUCKS",
+     "y": 640,
+     "color": "red",
+     "angle": -5,
+     "anim": "hold"
+    },
+    {
+     "t": 2.3,
+     "type": "pill",
+     "text": "MOST PLAYERS DON'T KNOW",
+     "y": 770
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_shocked_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    }
+   ]
+  },
+  {
+   "t0": 4.0,
+   "t1": 16.3,
+   "kind": "text",
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_2.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "card_y": 1150
+   },
+   "items": [
+    {
+     "t": 4.1,
+     "type": "num",
+     "text": "1",
+     "y": 390
+    },
+    {
+     "t": 4.5,
+     "type": "white",
+     "text": "MORE V-BUCKS",
+     "y": 550
+    },
+    {
+     "t": 6.7,
+     "type": "pill",
+     "text": "1,000 A MONTH MINIMUM",
+     "y": 700
+    },
+    {
+     "t": 10.8,
+     "type": "pill",
+     "text": "3 MONTHS: 1,200",
+     "y": 810
+    },
+    {
+     "t": 12.7,
+     "type": "pill",
+     "text": "6 MONTHS: 1,400",
+     "y": 910
+    },
+    {
+     "t": 14.3,
+     "type": "yellow",
+     "text": "1 YEAR: 1,600",
+     "y": 1020
+    }
+   ]
+  },
+  {
+   "t0": 16.3,
+   "t1": 23.1,
+   "kind": "text",
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_5.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "card_y": 1150
+   },
+   "items": [
+    {
+     "t": 16.4,
+     "type": "num",
+     "text": "2",
+     "y": 390
+    },
+    {
+     "t": 17.2,
+     "type": "white",
+     "text": "+20% XP",
+     "y": 550
+    },
+    {
+     "t": 18.9,
+     "type": "pill",
+     "text": "PARTY WITH CREW: +10%",
+     "y": 720
+    },
+    {
+     "t": 22.1,
+     "type": "sticker",
+     "text": "EVEN IF YOU DON'T PAY",
+     "y": 860,
+     "color": "red",
+     "angle": -4
+    }
+   ]
+  },
+  {
+   "t0": 23.1,
+   "t1": 27.3,
+   "kind": "text",
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_6.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "card_y": 1150
+   },
+   "items": [
+    {
+     "t": 23.2,
+     "type": "num",
+     "text": "3",
+     "y": 390
+    },
+    {
+     "t": 23.4,
+     "type": "white",
+     "text": "CREW SKINS",
+     "y": 550
+    },
+    {
+     "t": 24.8,
+     "type": "sticker",
+     "text": "ENDING",
+     "y": 700,
+     "color": "red",
+     "angle": -4
+    },
+    {
+     "t": 25.3,
+     "type": "pill",
+     "text": "DECEMBER'S PACK IS THE LAST",
+     "y": 840
+    }
+   ]
+  },
+  {
+   "t0": 27.3,
+   "t1": 33.5,
+   "kind": "text",
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_0.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.72,
+    "crop": [
+     0,
+     0.11,
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "t": 27.4,
+     "type": "white",
+     "text": "CANCELED?",
+     "y": 450
+    },
+    {
+     "t": 28.5,
+     "type": "yellow",
+     "text": "RESUB BY DEC 31",
+     "y": 600
+    },
+    {
+     "t": 30.5,
+     "type": "pill",
+     "text": "OR START BACK AT THE BOTTOM",
+     "y": 760
+    }
+   ]
+  },
+  {
+   "t0": 33.5,
+   "t1": 99,
+   "kind": "text",
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_7.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "card_y": 1150
+   },
+   "items": [
+    {
+     "t": 33.6,
+     "type": "white",
+     "text": "STILL $11.99",
+     "y": 450
+    },
+    {
+     "t": 35.9,
+     "type": "yellow",
+     "text": "SAVE THIS",
+     "y": 600
+    }
+   ]
+  }
+ ],
+ "vo": "reels/vo/2026-12-02-script3-s.wav"
+}
