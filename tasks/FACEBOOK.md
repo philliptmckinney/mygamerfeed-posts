@@ -34,3 +34,4 @@ Page: My Gamer Feed, id 61596810372939, asset_id 1419055811298798. Not linked to
 - Dec 2 7:00 PM CT: Switch 2 battery fix v2 (Nintendo art, reviewer PASS after 4 rounds)
 - Dec 2 back-catalog note: the Nov reels (Ocarina 1998 vs 2026, boss rematch, GOTY, 52 million, BYP ep03) all fail the current rules (no cover/mascot, blurred art, NEXT teasers, Subscribe end cards). They need a rebuild before Facebook.
 - Dec 1 to 2 result: Fortnite Infinite v2 hit 20.8K views, 41 follows, 49 saves in under a day. Fortnite is the focus (Tyler, Dec 2).
+- Dec 2 5:38 PM CT: Fortnite Gold Jonesy (Tyler VO, Epic art, reviewer PASS on YT cut; FB/TT/IG cut ends on Follow pickup whose soft F onset is in the raw recording). Shared now, Story on. Also live on YouTube, Instagram, TikTok via Buffer.
