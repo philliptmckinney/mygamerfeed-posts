@@ -30,3 +30,7 @@ Page: My Gamer Feed, id 61596810372939, asset_id 1419055811298798. Not linked to
 - Fortnite: v1 (glow) was moved to trash at 5:15 PM; v2 (Epic art) went live about 5:16 PM.
 - Dec 1 lesson: I only scheduled 2 on day one. Daily target from Dec 2: every new reel + 3 back-catalog = 4 to 5 a day. Fill tomorrow's slots by 8 AM.
 - Upload fallback: if Claude in Chrome is offline, the built-in browser can't upload (no file_upload, CSP blocks fetch). Wait for Chrome.
+- Dec 2 3:00 PM CT: PS5 controller battery fix (Sony art, reviewer PASS)
+- Dec 2 7:00 PM CT: Switch 2 battery fix v2 (Nintendo art, reviewer PASS after 4 rounds)
+- Dec 2 back-catalog note: the Nov reels (Ocarina 1998 vs 2026, boss rematch, GOTY, 52 million, BYP ep03) all fail the current rules (no cover/mascot, blurred art, NEXT teasers, Subscribe end cards). They need a rebuild before Facebook.
+- Dec 1 to 2 result: Fortnite Infinite v2 hit 20.8K views, 41 follows, 49 saves in under a day. Fortnite is the focus (Tyler, Dec 2).
