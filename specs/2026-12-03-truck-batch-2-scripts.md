@@ -11,7 +11,7 @@ Which one gets your vote? Tell us in the comments.
 ## 5. Game Awards how to watch (post Thu Dec 10 morning)
 The Game Awards are tonight, and you don't need to pay a thing to watch.
 The show starts at 7:30 Eastern, 6:30 Central.
-It streams free on YouTube, Twitch, and even right here on Facebook.
+It streams free on YouTube, Twitch, TikTok, and Facebook.
 Expect Game of the Year, plus a pile of new trailers and surprise reveals.
 Save this so you don't miss it.
 
