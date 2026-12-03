@@ -1,0 +1,209 @@
+{
+ "music": "/mnt/user-data/uploads/Music/Matt_Wigton_Good_Times_instrumental_4_00.mp3",
+ "music_offset": 40.0,
+ "tag": "FORTNITE",
+ "tail": 1.1,
+ "seed": 71,
+ "cover": {
+  "l1": "FREE GOLD JONESY",
+  "l2": "WATCH THESE 3",
+  "stamp": "SUPPORT SMALL STREAMERS",
+  "stamp_color": "red",
+  "pose": "merch_point",
+  "bg": {
+   "path": "press/fortnite/epic_out_of_time_7.jpg",
+   "credit": "IMAGE: EPIC GAMES",
+   "focus_x": 0.5
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 7.4,
+   "kind": "text",
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_7.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.45,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "FREE GOLD JONESY",
+     "y": 380,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "text": "WATCH THESE 3",
+     "y": 500,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "text": "ANY STREAM COUNTS",
+     "y": 640,
+     "color": "red",
+     "angle": -5,
+     "anim": "hold"
+    },
+    {
+     "t": 4.8,
+     "type": "pill",
+     "text": "SKIP THE GIANT CHANNELS",
+     "y": 770
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_point_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    }
+   ]
+  },
+  {
+   "t0": 7.4,
+   "t1": 11.4,
+   "kind": "text",
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_7.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "card_y": 1150
+   },
+   "items": [
+    {
+     "t": 7.45,
+     "type": "num",
+     "text": "1",
+     "y": 390
+    },
+    {
+     "t": 8.1,
+     "type": "white",
+     "text": "KEERUHHPLAYS",
+     "y": 550
+    },
+    {
+     "t": 9.1,
+     "type": "pill",
+     "text": "ABOUT 22K ON TWITCH",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "t0": 11.4,
+   "t1": 14.2,
+   "kind": "text",
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_2.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "card_y": 1150
+   },
+   "items": [
+    {
+     "t": 11.45,
+     "type": "num",
+     "text": "2",
+     "y": 390
+    },
+    {
+     "t": 11.8,
+     "type": "white",
+     "text": "MISSMEOWTV",
+     "y": 550
+    },
+    {
+     "t": 12.8,
+     "type": "pill",
+     "text": "ABOUT 25K ON TWITCH",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "t0": 14.2,
+   "t1": 18.3,
+   "kind": "text",
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_5.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "card_y": 1150
+   },
+   "items": [
+    {
+     "t": 14.25,
+     "type": "num",
+     "text": "3",
+     "y": 390
+    },
+    {
+     "t": 14.5,
+     "type": "white",
+     "text": "KROWS6",
+     "y": 550
+    },
+    {
+     "t": 15.4,
+     "type": "pill",
+     "text": "UNDER 2K ON TWITCH",
+     "y": 700
+    },
+    {
+     "t": 16.3,
+     "type": "sticker",
+     "text": "THEY'LL NOTICE YOU",
+     "y": 850,
+     "color": "red",
+     "angle": -4
+    }
+   ]
+  },
+  {
+   "t0": 18.3,
+   "t1": 99,
+   "kind": "text",
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_0.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.72,
+    "crop": [
+     0,
+     0.11,
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "t": 18.4,
+     "type": "white",
+     "text": "LINKS IN THE CAPTION",
+     "y": 450
+    },
+    {
+     "t": 21.0,
+     "type": "yellow",
+     "text": "DROP YOUR FAVORITE",
+     "y": 600
+    },
+    {
+     "t": 21.8,
+     "type": "pill",
+     "text": "SMALL STREAMER BELOW",
+     "y": 750
+    }
+   ]
+  }
+ ],
+ "vo": "reels/vo/2026-12-02-script4-s.wav"
+}

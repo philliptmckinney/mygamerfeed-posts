@@ -1,0 +1,253 @@
+{
+ "music": "/mnt/user-data/uploads/Music/Matt_Wigton_Good_Times_instrumental_4_00.mp3",
+ "music_offset": 40.0,
+ "tag": "FORTNITE",
+ "tail": 1.1,
+ "seed": 72,
+ "cover": {
+  "l1": "3 FREE FORTNITE ITEMS",
+  "l2": "TODAY",
+  "stamp": "TIME IT RIGHT",
+  "stamp_color": "red",
+  "pose": "merch_shocked",
+  "bg": {
+   "path": "press/fortnite/epic_out_of_time_6.jpg",
+   "credit": "IMAGE: EPIC GAMES",
+   "focus_x": 0.5
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 4.1,
+   "kind": "text",
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_6.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.45,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "3 FREE FORTNITE ITEMS",
+     "y": 380,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "text": "TODAY",
+     "y": 500,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "text": "TIME IT RIGHT",
+     "y": 640,
+     "color": "red",
+     "angle": -5,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_shocked_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    }
+   ]
+  },
+  {
+   "t0": 4.1,
+   "t1": 11.4,
+   "kind": "text",
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_6.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "card_y": 1150
+   },
+   "items": [
+    {
+     "t": 4.15,
+     "type": "num",
+     "text": "1",
+     "y": 390
+    },
+    {
+     "t": 4.8,
+     "type": "white",
+     "text": "LOG IN 8 AM TO 2 PM CT",
+     "y": 550
+    },
+    {
+     "t": 7.2,
+     "type": "pill",
+     "text": "GOLDEN COMMUNITY 'BRELLA",
+     "y": 700
+    },
+    {
+     "t": 9.1,
+     "type": "pill",
+     "text": "GOLD STREAK WRAP",
+     "y": 810
+    },
+    {
+     "t": 10.3,
+     "type": "pill",
+     "text": "HOPE'S RUCKSACK",
+     "y": 920
+    }
+   ]
+  },
+  {
+   "t0": 11.4,
+   "t1": 17.2,
+   "kind": "text",
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_0.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.72,
+    "crop": [
+     0,
+     0.11,
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "t": 11.45,
+     "type": "num",
+     "text": "2",
+     "y": 390
+    },
+    {
+     "t": 12.3,
+     "type": "white",
+     "text": "FINISH MATCHES BY 12:20",
+     "y": 550
+    },
+    {
+     "t": 14.3,
+     "type": "pill",
+     "text": "DOORS OPEN, PLAYLISTS SHUT OFF",
+     "y": 700
+    }
+   ]
+  },
+  {
+   "t0": 17.2,
+   "t1": 24.0,
+   "kind": "text",
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_5.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "card_y": 1150
+   },
+   "items": [
+    {
+     "t": 17.3,
+     "type": "white",
+     "text": "SHOW AT 1 PM CENTRAL",
+     "y": 450
+    },
+    {
+     "t": 19.1,
+     "type": "pill",
+     "text": "2 PM EASTERN",
+     "y": 600
+    },
+    {
+     "t": 20.6,
+     "type": "sticker",
+     "text": "FREE SOLID GOLD SKIN",
+     "y": 750,
+     "color": "red",
+     "angle": -4
+    }
+   ]
+  },
+  {
+   "t0": 24.0,
+   "t1": 30.5,
+   "kind": "text",
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_7.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "card_y": 1150
+   },
+   "items": [
+    {
+     "t": 24.05,
+     "type": "num",
+     "text": "3",
+     "y": 390
+    },
+    {
+     "t": 24.7,
+     "type": "white",
+     "text": "LINK EPIC TO TWITCH",
+     "y": 550
+    },
+    {
+     "t": 26.9,
+     "type": "pill",
+     "text": "ANY STREAM UNTIL MONDAY",
+     "y": 700
+    },
+    {
+     "t": 29.1,
+     "type": "yellow",
+     "text": "SOLID GOLD JONESY",
+     "y": 840
+    }
+   ]
+  },
+  {
+   "t0": 30.5,
+   "t1": 99,
+   "kind": "text",
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_0.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.72,
+    "crop": [
+     0,
+     0.11,
+     0,
+     0
+    ]
+   },
+   "items": [
+    {
+     "t": 30.6,
+     "type": "white",
+     "text": "CAPTAIN X UNMASKED",
+     "y": 450
+    },
+    {
+     "t": 31.5,
+     "type": "yellow",
+     "text": "TODAY",
+     "y": 590
+    },
+    {
+     "t": 33.6,
+     "type": "pill",
+     "text": "DROP YOUR GUESS BELOW",
+     "y": 740
+    }
+   ]
+  }
+ ],
+ "vo": "reels/vo/2026-12-02-script5-f.wav"
+}
