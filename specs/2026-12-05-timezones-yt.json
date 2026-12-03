@@ -1,0 +1,191 @@
+{
+ "music": "/mnt/user-data/uploads/Music/Matt_Wigton_Good_Times_instrumental_4_00.mp3",
+ "music_offset": 40.0,
+ "tag": "FORTNITE",
+ "tail": 1.1,
+ "seed": 73,
+ "cover": {
+  "l1": "FORTNITE EVENT",
+  "l2": "TODAY",
+  "stamp": "YOUR TIME ZONE",
+  "stamp_color": "red",
+  "pose": "merch_point",
+  "bg": {
+   "path": "press/fortnite/epic_out_of_time_0.jpg",
+   "credit": "IMAGE: EPIC GAMES",
+   "focus_x": 0.72,
+   "crop": [
+    0,
+    0.11,
+    0,
+    0
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 4.03,
+   "kind": "text",
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "FORTNITE EVENT",
+     "y": 380,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "text": "TODAY",
+     "y": 500,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "text": "YOUR TIME ZONE",
+     "y": 640,
+     "color": "red",
+     "angle": -5,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_point_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    }
+   ],
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_0.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.45,
+    "focus_x": 0.72,
+    "crop": [
+     0,
+     0.11,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t0": 4.03,
+   "t1": 11.36,
+   "kind": "text",
+   "items": [
+    {
+     "t": 4.12,
+     "type": "pill",
+     "text": "EASTERN: 2 PM",
+     "y": 380
+    },
+    {
+     "t": 6.22,
+     "type": "pill",
+     "text": "CENTRAL: 1 PM",
+     "y": 480
+    },
+    {
+     "t": 7.12,
+     "type": "pill",
+     "text": "MOUNTAIN: NOON",
+     "y": 580
+    },
+    {
+     "t": 7.8,
+     "type": "pill",
+     "text": "PACIFIC: 11 AM",
+     "y": 680
+    },
+    {
+     "t": 9.54,
+     "type": "yellow",
+     "text": "UK: 7 PM",
+     "y": 800
+    }
+   ],
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_7.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "card_y": 1150
+   }
+  },
+  {
+   "t0": 11.36,
+   "t1": 15.38,
+   "kind": "text",
+   "items": [
+    {
+     "t": 11.4,
+     "type": "white",
+     "text": "DOORS OPEN",
+     "y": 390
+    },
+    {
+     "t": 12.06,
+     "type": "yellow",
+     "text": "40 MIN EARLY",
+     "y": 540
+    },
+    {
+     "t": 13.22,
+     "type": "sticker",
+     "text": "OTHER PLAYLISTS SHUT OFF",
+     "y": 700,
+     "color": "red",
+     "angle": -4
+    }
+   ],
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_6.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "card_y": 1150
+   }
+  },
+  {
+   "t0": 15.38,
+   "t1": 99,
+   "kind": "text",
+   "items": [
+    {
+     "t": 15.45,
+     "type": "white",
+     "text": "FINISH YOUR MATCH",
+     "y": 450
+    },
+    {
+     "t": 17.37,
+     "type": "yellow",
+     "text": "SAVE THIS",
+     "y": 600
+    },
+    {
+     "t": 18.25,
+     "type": "pill",
+     "text": "TAG THE FRIEND WHO'S LATE",
+     "y": 760
+    }
+   ],
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_0.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.72,
+    "crop": [
+     0,
+     0.11,
+     0,
+     0
+    ]
+   }
+  }
+ ],
+ "vo": "reels/vo/2026-12-05-timezones-s.wav"
+}

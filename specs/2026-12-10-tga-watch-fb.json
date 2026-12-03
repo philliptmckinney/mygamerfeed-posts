@@ -1,0 +1,180 @@
+{
+ "music": "/mnt/user-data/uploads/Music/Matt_Wigton_Good_Times_instrumental_4_00.mp3",
+ "music_offset": 40.0,
+ "tag": "GAME AWARDS",
+ "tail": 1.1,
+ "seed": 76,
+ "cover": {
+  "l1": "THE GAME AWARDS",
+  "l2": "TONIGHT",
+  "stamp": "FREE TO WATCH",
+  "stamp_color": "red",
+  "pose": "merch_laughing",
+  "bg": {
+   "path": "press/zelda_oot/section_lore__OOT_Lore_2.jpg",
+   "credit": "IMAGE: NINTENDO",
+   "focus_x": 0.5
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 4.16,
+   "kind": "text",
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "THE GAME AWARDS",
+     "y": 380,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "text": "TONIGHT",
+     "y": 500,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "text": "FREE TO WATCH",
+     "y": 640,
+     "color": "red",
+     "angle": -5,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_laughing_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    }
+   ],
+   "bg": {
+    "path": "press/zelda_oot/section_lore__OOT_Lore_2.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   }
+  },
+  {
+   "t0": 4.16,
+   "t1": 7.13,
+   "kind": "text",
+   "items": [
+    {
+     "t": 4.2,
+     "type": "white",
+     "text": "STARTS AT",
+     "y": 400
+    },
+    {
+     "t": 5.05,
+     "type": "yellow",
+     "text": "7:30 ET",
+     "y": 530
+    },
+    {
+     "t": 6.07,
+     "type": "yellow",
+     "text": "6:30 CT",
+     "y": 660
+    }
+   ]
+  },
+  {
+   "t0": 7.13,
+   "t1": 10.99,
+   "kind": "text",
+   "items": [
+    {
+     "t": 7.2,
+     "type": "white",
+     "text": "STREAMS FREE ON",
+     "y": 380
+    },
+    {
+     "t": 8.3,
+     "type": "pill",
+     "text": "YOUTUBE",
+     "y": 500
+    },
+    {
+     "t": 8.84,
+     "type": "pill",
+     "text": "TWITCH",
+     "y": 600
+    },
+    {
+     "t": 9.28,
+     "type": "pill",
+     "text": "TIKTOK",
+     "y": 700
+    },
+    {
+     "t": 10.22,
+     "type": "pill",
+     "text": "FACEBOOK",
+     "y": 800
+    }
+   ]
+  },
+  {
+   "t0": 10.99,
+   "t1": 15.35,
+   "kind": "text",
+   "items": [
+    {
+     "t": 11.05,
+     "type": "white",
+     "text": "GAME OF THE YEAR",
+     "y": 390
+    },
+    {
+     "t": 13.39,
+     "type": "pill",
+     "text": "NEW TRAILERS",
+     "y": 540
+    },
+    {
+     "t": 14.19,
+     "type": "sticker",
+     "text": "SURPRISE REVEALS",
+     "y": 680,
+     "color": "red",
+     "angle": -4
+    }
+   ],
+   "bg": {
+    "path": "press/gta6/Jason_and_Lucia_04.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "card_y": 1150
+   }
+  },
+  {
+   "t0": 15.35,
+   "t1": 99,
+   "kind": "text",
+   "items": [
+    {
+     "t": 15.4,
+     "type": "white",
+     "text": "SAVE THIS",
+     "y": 450
+    },
+    {
+     "t": 16.5,
+     "type": "yellow",
+     "text": "SO YOU DON'T MISS IT",
+     "y": 580
+    }
+   ]
+  }
+ ],
+ "vo": "reels/vo/2026-12-10-tga-watch-f.wav"
+}

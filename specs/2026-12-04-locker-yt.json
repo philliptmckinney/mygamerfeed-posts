@@ -1,0 +1,197 @@
+{
+ "music": "/mnt/user-data/uploads/Music/Matt_Wigton_Good_Times_instrumental_4_00.mp3",
+ "music_offset": 40.0,
+ "tag": "FORTNITE",
+ "tail": 1.1,
+ "seed": 71,
+ "cover": {
+  "l1": "FORTNITE ISN'T",
+  "l2": "WIPING YOUR LOCKER",
+  "stamp": "SATURDAY",
+  "stamp_color": "red",
+  "pose": "merch_shocked",
+  "bg": {
+   "path": "press/fortnite/epic_out_of_time_0.jpg",
+   "credit": "IMAGE: EPIC GAMES",
+   "focus_x": 0.72,
+   "crop": [
+    0,
+    0.11,
+    0,
+    0
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 8.76,
+   "kind": "text",
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "FORTNITE ISN'T",
+     "y": 380,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "text": "WIPING YOUR LOCKER",
+     "y": 500,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "text": "SATURDAY",
+     "y": 640,
+     "color": "red",
+     "angle": -5,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_shocked_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    },
+    {
+     "t": 3.84,
+     "type": "pill",
+     "text": "CHAPTER 7 ENDS SATURDAY",
+     "y": 770
+    },
+    {
+     "t": 7.98,
+     "type": "pill",
+     "text": "IT DOESN'T",
+     "y": 860
+    }
+   ],
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_0.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.45,
+    "focus_x": 0.72,
+    "crop": [
+     0,
+     0.11,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "t0": 8.76,
+   "t1": 16.45,
+   "kind": "text",
+   "items": [
+    {
+     "t": 8.8,
+     "type": "white",
+     "text": "WHAT STAYS",
+     "y": 390
+    },
+    {
+     "t": 8.97,
+     "type": "pill",
+     "text": "SKINS STAY",
+     "y": 550
+    },
+    {
+     "t": 9.99,
+     "type": "pill",
+     "text": "EMOTES STAY",
+     "y": 650
+    },
+    {
+     "t": 11.13,
+     "type": "pill",
+     "text": "V-BUCKS STAY",
+     "y": 750
+    },
+    {
+     "t": 12.57,
+     "type": "yellow",
+     "text": "UNLOCKED REWARDS: YOURS",
+     "y": 880
+    }
+   ],
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_6.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "card_y": 1150
+   }
+  },
+  {
+   "t0": 16.45,
+   "t1": 23.4,
+   "kind": "text",
+   "items": [
+    {
+     "t": 16.5,
+     "type": "white",
+     "text": "YOU ONLY LOSE",
+     "y": 390
+    },
+    {
+     "t": 18.56,
+     "type": "yellow",
+     "text": "LEVELS YOU NEVER REACHED",
+     "y": 540
+    },
+    {
+     "t": 21.92,
+     "type": "sticker",
+     "text": "FINISH BEFORE SATURDAY",
+     "y": 700,
+     "color": "red",
+     "angle": -4
+    }
+   ],
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_2.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "card_y": 1150
+   }
+  },
+  {
+   "t0": 23.4,
+   "t1": 99,
+   "kind": "text",
+   "items": [
+    {
+     "t": 23.45,
+     "type": "white",
+     "text": "SEND THIS TO",
+     "y": 450
+    },
+    {
+     "t": 24.2,
+     "type": "yellow",
+     "text": "A FRIEND WHO ASKS",
+     "y": 600
+    }
+   ],
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_0.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.72,
+    "crop": [
+     0,
+     0.11,
+     0,
+     0
+    ]
+   }
+  }
+ ],
+ "vo": "reels/vo/2026-12-04-locker-s.wav"
+}

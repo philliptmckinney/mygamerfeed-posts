@@ -39,3 +39,9 @@ Page: My Gamer Feed, id 61596810372939, asset_id 1419055811298798. Not linked to
 - Date field: click it, then JS document.activeElement.select() before typing (cmd/ctrl+a doesn't select). AM/PM: click it and press Up.
 - Dec 3 10:00 AM CT: Fortnite Before Saturday (scheduled, caption verified). Dec 4 10:00 AM CT: Fortnite Crew changes (scheduled, caption verified). Scheduled reels can't auto-share to Story.
 - PENDING Dec 3 evening (~5:30 PM CT): Tyler approved deleting the Dec 2 Gold Jonesy FB reel (49 views, caption missing first 20 min) and reposting the NEW render reels/fb/2026-12-03-fortnite-gold-jonesy-v2-fb.mp4 (new cover/hook, different file hash) with the Jonesy caption. Verify caption in Published list after.
+
+## Thu Dec 3 (afternoon)
+- 12:45 PM: Gold skin poll graphic published (photo post, caption verified).
+- Locker graphic scheduled Thu Dec 3 3:00 PM (caption verified in Scheduled).
+- Gold Jonesy v2 reel scheduled Thu Dec 3 5:30 PM. Caption dropped again on scheduling ("Your reel"); fixed via Edit reel, verified.
+- Dec 2 5:38 PM Jonesy reel moved to trash (recoverable 30 days). 5:15 PM reminder task disabled (work done early).
