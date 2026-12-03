@@ -1,0 +1,19 @@
+[
+ {"out":"graphics/2026-12-03-gold-captain-poll.jpg","bg":"press/fortnite/epic_out_of_time_0.jpg","dim":0.6,"blur":6,"items":[
+  {"type":"white","text":"FREE GOLD SKIN SATURDAY","y":130,"size":84},
+  {"type":"yellow","text":"WHICH ONE DO YOU WANT?","y":240,"size":84},
+  {"type":"img","path":"press/fortnite/crop_2.jpg","h":560,"x":300,"y":380,"frame":true},
+  {"type":"img","path":"press/fortnite/crop_5.jpg","h":560,"x":780,"y":380,"frame":true},
+  {"type":"pill","text":"KASANE TETO","y":960,"x":300,"size":40},
+  {"type":"pill","text":"CAPTAIN X","y":960,"x":780,"size":40},
+  {"type":"pill","text":"ALSO: MIKU, A$AP ROCKY, LIL UZI VERT","y":1060,"size":40},
+  {"type":"sticker","text":"COMMENT YOUR PICK","y":1150,"color":"red","size":58}]},
+ {"out":"graphics/2026-12-03-locker-safe.jpg","bg":"press/fortnite/epic_out_of_time_6.jpg","dim":0.6,"items":[
+  {"type":"white","text":"FORTNITE ISN'T","y":200,"size":110},
+  {"type":"yellow","text":"WIPING YOUR LOCKER","y":330,"size":96},
+  {"type":"pill","text":"SKINS STAY","y":560,"size":56},
+  {"type":"pill","text":"EMOTES STAY","y":670,"size":56},
+  {"type":"pill","text":"V-BUCKS STAY","y":780,"size":56},
+  {"type":"sticker","text":"ONLY THE CHAPTERS END","y":930,"color":"red","size":64},
+  {"type":"pill","text":"FORTNITE INFINITE STARTS SATURDAY","y":1100,"size":40}]}
+]
