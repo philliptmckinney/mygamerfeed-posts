@@ -5,5 +5,5 @@ Graphics are extra views between reels, never instead of reels. Build with tools
 - One red sticker CTA at the bottom: "DROP YOUR NUMBER", "COMMENT BELOW", "TAG A FRIEND WHO...".
 - Formats that earn comments: rate it 1 to 10, this or that, which did you get, myth or fact, tag the friend who.
 - Time them to the moment people have an answer (e.g. "which gold skin did you get" right after the event).
-- Caption: the question first, one line of context, the gear line, 3 to 5 hashtags. No engagement bait ("comment YES to"), which Facebook demotes.
+- Caption: the question first, one line of context, the UTM gift guide link line (see QA_REEL.md step 5), 3 to 5 hashtags. No engagement bait ("comment YES to"), which Facebook demotes.
 - Schedule inside Business Suite (Create post > Set date and time), then verify the caption in Scheduled.

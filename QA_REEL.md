@@ -57,9 +57,15 @@ Every reel opens with a 0.2 s cover frame built for the profile grid (`tools/cov
    preview-visit claims are "Rockstar told preview visitors."
 5. Text rules: no em dashes anywhere, proper capitalization, at most 5 hashtags, YouTube title under 60 characters,
    TikTok caption opens with the search phrase.
-   Gear CTA (Nov 24): every caption carries a gear line before the follow line, written to the gamer (they are
-   the buyer, not parents). Instagram and TikTok: "Black Friday gamer gear worth grabbing is at the link in our
-   bio." YouTube: "...is linked on our channel page." After the holidays, switch to a general gear line.
+   Link CTA (Dec 3, replaces the Nov 24 gear line): one specific offer, not "gear worth grabbing".
+   Current offer: the free gamer gift guide, https://mygamerfeed.com/pages/gamer-gift-guide
+   - Facebook: clickable UTM link in the caption:
+     "Free gamer gift guide: https://mygamerfeed.com/pages/gamer-gift-guide?utm_source=facebook&utm_medium=social&utm_campaign=<reel-slug>"
+   - Instagram: "Our free gamer gift guide is at the link in our bio." (bio link carries utm_source=instagram&utm_campaign=bio)
+   - YouTube: "Our free gamer gift guide is linked on our channel page." (Shorts description links are not clickable)
+   - TikTok: no link line at all. TikTok won't allow a bio link on this account yet, and a bare domain gets no clicks.
+     Add the Instagram-style line back once TikTok allows a bio link.
+   Facebook graphics carry the same UTM line, with the graphic's slug as the campaign.
 6. Countdown episodes: day number is correct for the posting date, and the tease line matches the next episode.
 7. Retention (from the Nov 3 Instagram insights on the Zelda lengths reel: half of viewers gone by 6 seconds, flat middle, drop at the end card):
    - The payoff number or headline is on screen in the first second, not after an intro.
