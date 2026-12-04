@@ -4,15 +4,15 @@ os.environ.setdefault('MGF_ASSETS',os.path.abspath('assets'))
 import build_reel as B
 from PIL import Image,ImageFilter,ImageEnhance
 W,H=1080,1350
-def cover_bg(path,dim=0.55,blur=0):
+def cover_bg(path,dim=0.55,blur=0,fx=0.5):
     im=Image.open(os.path.join(B.ASSETS,path)).convert('RGB')
     s=max(W/im.width,H/im.height); im=im.resize((int(im.width*s),int(im.height*s)))
-    x=(im.width-W)//2; y=(im.height-H)//2; im=im.crop((x,y,x+W,y+H))
+    x=int((im.width-W)*fx); y=(im.height-H)//2; im=im.crop((x,y,x+W,y+H))
     if blur: im=im.filter(ImageFilter.GaussianBlur(blur))
     return ImageEnhance.Brightness(im).enhance(1-dim).convert('RGBA')
 def P(fr,sp,cx,y): fr.alpha_composite(sp,(int(cx-sp.width/2),int(y)))
 def card(spec,out):
-    fr=cover_bg(spec['bg'],spec.get('dim',0.55),spec.get('blur',0))
+    fr=cover_bg(spec['bg'],spec.get('dim',0.55),spec.get('blur',0),spec.get('fx',0.5))
     for it in spec['items']:
         t=it['type']
         if t=='white': sp=B.outlined_text(it['text'],it.get('size',96),B.WHITE,maxw=980)

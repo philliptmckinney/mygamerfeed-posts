@@ -1,0 +1,11 @@
+[
+ {"out":"graphics/2026-12-04-rate-chapter7.jpg","bg":"press/fortnite/epic_out_of_time_0.jpg","dim":0.3,"fx":0.95,"items":[
+  {"type":"white","text":"CHAPTER 7 ENDS SATURDAY","y":120,"size":64},
+  {"type":"yellow","text":"RATE IT 1 TO 10","y":210,"size":140},
+  {"type":"sticker","text":"DROP YOUR NUMBER","y":1110,"color":"red","size":70}]},
+ {"out":"graphics/2026-12-05-which-gold-skin.jpg","bg":"press/fortnite/epic_out_of_time_5.jpg","dim":0.25,"items":[
+  {"type":"yellow","text":"WHICH GOLD SKIN","y":120,"size":130},
+  {"type":"yellow","text":"DID YOU GET?","y":270,"size":130},
+  {"type":"pill","text":"MIKU  /  TETO  /  A$AP ROCKY  /  LIL UZI  /  CAPTAIN X","y":1000,"size":34},
+  {"type":"sticker","text":"COMMENT BELOW","y":1110,"color":"red","size":70}]}
+]
