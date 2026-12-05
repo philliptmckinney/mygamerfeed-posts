@@ -43,3 +43,11 @@ DUPLICATE DRAFTS (Nov 30): Tyler approved the same comment twice because two swe
 TIKTOK SEND (Nov 30, 9:30 PM double reply): ONE send attempt per reply, ever. Press Return in the reply box to send (it works); do not also click the arrow button or run a JS click. A send can take a minute to show up anywhere (box, "View N replies", reply API). If it looks like it failed, wait 60 seconds, reload, and re-check the reply API AND the Studio "View N replies" count before even thinking about sending again. Never retype a reply after any send attempt in the same sweep; if still unconfirmed, list it in the HQ doc as "unconfirmed" and let the next sweep check.
 
 REPLY TO THE RIGHT MESSAGE (Nov 30, Tyler): when the newest message in a TikTok thread is a follow-up reply (not the top-level comment), answer THAT reply: click "View N replies", then Reply under the commenter's latest message. Clicking Reply on the top-level comment drops ours above their latest reply and reads out of order.
+
+STANDARD ANSWER: LINKING TWITCH FOR FORTNITE DROPS (Dec 4, Tyler: "People are asking how to link their twitch accounts in the comments a lot today."). Source: Epic help, "How do I link my Twitch profile to my Epic Games account?" and "Why haven't I received my Twitch drops?". Reply to every one of these, adapting the wording a little each time so it doesn't read like a bot:
+- Full version (YouTube, Facebook, Instagram): "Go to epicgames.com in a browser, sign in, open your account's Linked Accounts page, hit Link next to Twitch and sign in to Twitch. Then watch any Fortnite stream with drops on before Monday 8 AM Central."
+- TikTok version (under 150 characters): "Sign in at epicgames.com, go to Linked Accounts, hit Link on Twitch and sign in. Then watch a Fortnite stream with drops on."
+- Linked but no drop: "Check it's linked to the same Epic account you play on, and claim it on Twitch if it asks. It can take a bit to show in your Locker."
+- Already linked a different Twitch: point them to Epic's help article on linking a different platform account; do not guess the steps.
+- Younger players: Epic says cabined accounts can't earn Twitch drops until a parent finishes account setup. Say it plainly and kindly if they mention it won't let them link.
+- After Monday Dec 7 8 AM Central the Jonesy drop has ended; say so and don't promise it.
