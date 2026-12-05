@@ -30,7 +30,7 @@
      "t": 0.2,
      "type": "white",
      "text": "SWITCH 2",
-     "y": 410,
+     "y": 395,
      "size": 150,
      "anim": "hold"
     },
@@ -38,7 +38,7 @@
      "t": 0.2,
      "type": "yellow",
      "text": "BATTERY DYING?",
-     "y": 560,
+     "y": 540,
      "size": 120,
      "anim": "hold"
     },
@@ -46,7 +46,7 @@
      "t": 0.2,
      "type": "sticker",
      "text": "DO THIS",
-     "y": 615,
+     "y": 625,
      "size": 56,
      "color": "red",
      "angle": -5,
