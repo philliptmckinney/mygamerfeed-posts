@@ -26,21 +26,21 @@
      "t": 0.2,
      "type": "white",
      "text": "GAME OF THE YEAR",
-     "y": 380,
+     "y": 420,
      "anim": "hold"
     },
     {
      "t": 0.2,
      "type": "yellow",
      "text": "VOTE CLOSES SOON",
-     "y": 500,
+     "y": 540,
      "anim": "hold"
     },
     {
      "t": 0.2,
      "type": "sticker",
      "text": "DEC 9",
-     "y": 640,
+     "y": 680,
      "color": "red",
      "angle": -5,
      "anim": "hold"
@@ -64,6 +64,216 @@
   },
   {
    "t0": 3.19,
+   "t1": 4.33,
+   "kind": "text",
+   "items": [
+    {
+     "t": 3.25,
+     "type": "white",
+     "text": "THE 6 NOMINEES",
+     "y": 400
+    }
+   ],
+   "bg": {
+    "path": "press/tga2026/tga_statue.jpg",
+    "credit": "IMAGE: THE GAME AWARDS",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   }
+  },
+  {
+   "t0": 4.33,
+   "t1": 5.97,
+   "kind": "text",
+   "items": [
+    {
+     "t": 3.25,
+     "type": "white",
+     "text": "THE 6 NOMINEES",
+     "y": 400
+    },
+    {
+     "t": 4.33,
+     "type": "pill",
+     "text": "007 FIRST LIGHT",
+     "y": 520
+    }
+   ],
+   "bg": {
+    "path": "press/tga2026/007_first_light.jpg",
+    "credit": "IMAGE: IO INTERACTIVE",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   }
+  },
+  {
+   "t0": 5.97,
+   "t1": 7.03,
+   "kind": "text",
+   "items": [
+    {
+     "t": 3.25,
+     "type": "white",
+     "text": "THE 6 NOMINEES",
+     "y": 400
+    },
+    {
+     "t": 4.33,
+     "type": "pill",
+     "text": "007 FIRST LIGHT",
+     "y": 520
+    },
+    {
+     "t": 5.97,
+     "type": "pill",
+     "text": "CONTROL RESONANT",
+     "y": 615
+    }
+   ],
+   "bg": {
+    "path": "press/tga2026/control_resonant.jpg",
+    "credit": "IMAGE: REMEDY ENTERTAINMENT",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   }
+  },
+  {
+   "t0": 7.03,
+   "t1": 8.21,
+   "kind": "text",
+   "items": [
+    {
+     "t": 3.25,
+     "type": "white",
+     "text": "THE 6 NOMINEES",
+     "y": 400
+    },
+    {
+     "t": 4.33,
+     "type": "pill",
+     "text": "007 FIRST LIGHT",
+     "y": 520
+    },
+    {
+     "t": 5.97,
+     "type": "pill",
+     "text": "CONTROL RESONANT",
+     "y": 615
+    },
+    {
+     "t": 7.03,
+     "type": "pill",
+     "text": "GTA 6",
+     "y": 710
+    }
+   ],
+   "bg": {
+    "path": "press/gta6/Jason_and_Lucia_04.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   }
+  },
+  {
+   "t0": 8.21,
+   "t1": 9.65,
+   "kind": "text",
+   "items": [
+    {
+     "t": 3.25,
+     "type": "white",
+     "text": "THE 6 NOMINEES",
+     "y": 400
+    },
+    {
+     "t": 4.33,
+     "type": "pill",
+     "text": "007 FIRST LIGHT",
+     "y": 520
+    },
+    {
+     "t": 5.97,
+     "type": "pill",
+     "text": "CONTROL RESONANT",
+     "y": 615
+    },
+    {
+     "t": 7.03,
+     "type": "pill",
+     "text": "GTA 6",
+     "y": 710
+    },
+    {
+     "t": 8.21,
+     "type": "pill",
+     "text": "PHANTOM BLADE ZERO",
+     "y": 805
+    }
+   ],
+   "bg": {
+    "path": "press/tga2026/phantom_blade_zero.jpg",
+    "credit": "IMAGE: S-GAME",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   }
+  },
+  {
+   "t0": 9.65,
+   "t1": 11.47,
+   "kind": "text",
+   "items": [
+    {
+     "t": 3.25,
+     "type": "white",
+     "text": "THE 6 NOMINEES",
+     "y": 400
+    },
+    {
+     "t": 4.33,
+     "type": "pill",
+     "text": "007 FIRST LIGHT",
+     "y": 520
+    },
+    {
+     "t": 5.97,
+     "type": "pill",
+     "text": "CONTROL RESONANT",
+     "y": 615
+    },
+    {
+     "t": 7.03,
+     "type": "pill",
+     "text": "GTA 6",
+     "y": 710
+    },
+    {
+     "t": 8.21,
+     "type": "pill",
+     "text": "PHANTOM BLADE ZERO",
+     "y": 805
+    },
+    {
+     "t": 9.65,
+     "type": "pill",
+     "text": "RESIDENT EVIL REQUIEM",
+     "y": 900
+    }
+   ],
+   "bg": {
+    "path": "press/tga2026/re_requiem.jpg",
+    "credit": "IMAGE: CAPCOM",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   }
+  },
+  {
+   "t0": 11.47,
    "t1": 13.07,
    "kind": "text",
    "items": [
@@ -71,45 +281,52 @@
      "t": 3.25,
      "type": "white",
      "text": "THE 6 NOMINEES",
-     "y": 330
+     "y": 400
     },
     {
      "t": 4.33,
      "type": "pill",
      "text": "007 FIRST LIGHT",
-     "y": 450
+     "y": 520
     },
     {
      "t": 5.97,
      "type": "pill",
      "text": "CONTROL RESONANT",
-     "y": 550
+     "y": 615
     },
     {
      "t": 7.03,
      "type": "pill",
      "text": "GTA 6",
-     "y": 650
+     "y": 710
     },
     {
      "t": 8.21,
      "type": "pill",
      "text": "PHANTOM BLADE ZERO",
-     "y": 750
+     "y": 805
     },
     {
      "t": 9.65,
      "type": "pill",
      "text": "RESIDENT EVIL REQUIEM",
-     "y": 850
+     "y": 900
     },
     {
      "t": 11.47,
      "type": "yellow",
      "text": "ZELDA: OCARINA OF TIME",
-     "y": 970
+     "y": 1010
     }
-   ]
+   ],
+   "bg": {
+    "path": "press/zelda_oot/section_overview__game-keyart-large-up.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   }
   },
   {
    "t0": 13.07,
@@ -120,19 +337,19 @@
      "t": 13.1,
      "type": "white",
      "text": "FAN VOTING CLOSES",
-     "y": 390
+     "y": 430
     },
     {
      "t": 14.66,
      "type": "yellow",
      "text": "WED, DEC 9",
-     "y": 540
+     "y": 580
     },
     {
      "t": 15.6,
      "type": "pill",
      "text": "THEGAMEAWARDS.COM",
-     "y": 680
+     "y": 720
     }
    ],
    "bg": {
@@ -150,25 +367,25 @@
      "t": 16.95,
      "type": "white",
      "text": "FAN VOTE",
-     "y": 390
+     "y": 430
     },
     {
      "t": 18.44,
      "type": "yellow",
      "text": "COUNTS 10%",
-     "y": 540
+     "y": 580
     },
     {
      "t": 19.68,
      "type": "pill",
      "text": "JURY DECIDES THE REST",
-     "y": 680
+     "y": 720
     },
     {
      "t": 21.36,
      "type": "sticker",
      "text": "IT STILL COUNTS",
-     "y": 820,
+     "y": 860,
      "color": "red",
      "angle": -4
     }
@@ -204,7 +421,14 @@
      "color": "red",
      "angle": -4
     }
-   ]
+   ],
+   "bg": {
+    "path": "press/tga2026/tga_statue.jpg",
+    "credit": "IMAGE: THE GAME AWARDS",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   }
   }
  ],
  "vo": "reels/vo/2026-12-07-goty-vote-s.wav"

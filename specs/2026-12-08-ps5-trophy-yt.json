@@ -26,21 +26,21 @@
      "t": 0.2,
      "type": "white",
      "text": "PS5 STORAGE",
-     "y": 380,
+     "y": 420,
      "anim": "hold"
     },
     {
      "t": 0.2,
      "type": "yellow",
      "text": "FILLING UP?",
-     "y": 500,
+     "y": 540,
      "anim": "hold"
     },
     {
      "t": 0.2,
      "type": "sticker",
      "text": "TROPHY VIDEOS",
-     "y": 640,
+     "y": 680,
      "color": "red",
      "angle": -5,
      "anim": "hold"
@@ -71,25 +71,25 @@
      "t": 4.2,
      "type": "white",
      "text": "EVERY TROPHY",
-     "y": 390
+     "y": 430
     },
     {
      "t": 5.23,
      "type": "pill",
      "text": "SAVES A VIDEO CLIP",
-     "y": 540
+     "y": 580
     },
     {
      "t": 6.21,
      "type": "pill",
      "text": "+ A SCREENSHOT",
-     "y": 640
+     "y": 680
     },
     {
      "t": 9.13,
      "type": "yellow",
      "text": "ADDS UP TO GIGS",
-     "y": 780
+     "y": 820
     }
    ],
    "bg": {
@@ -100,88 +100,96 @@
   },
   {
    "t0": 10.41,
-   "t1": 18.12,
+   "t1": 17.222,
    "kind": "text",
    "items": [
     {
      "t": 10.9,
      "type": "pill",
      "text": "SETTINGS",
-     "y": 330
+     "y": 410
     },
     {
      "t": 11.52,
      "type": "pill",
      "text": "CAPTURES AND BROADCASTS",
-     "y": 430
+     "y": 520
     },
     {
-     "t": 13.32,
-     "type": "pill",
-     "text": "CAPTURES",
-     "y": 530
-    },
-    {
-     "t": 14.26,
+     "t": 13.362,
      "type": "pill",
      "text": "AUTO-CAPTURES",
      "y": 630
     },
     {
-     "t": 15.34,
+     "t": 14.442,
      "type": "pill",
      "text": "TROPHIES",
-     "y": 730
+     "y": 740
     },
     {
-     "t": 16.52,
+     "t": 15.622,
      "type": "yellow",
      "text": "TROPHY VIDEOS: NONE",
-     "y": 860
+     "y": 870
     }
-   ]
+   ],
+   "bg": {
+    "path": "press/playstation/prism-collection-controllers-xf-background-desktop-01-en-12oct26.jpg",
+    "credit": "IMAGE: SONY",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   }
   },
   {
-   "t0": 18.12,
-   "t1": 20.69,
+   "t0": 17.222,
+   "t1": 19.792,
    "kind": "text",
    "items": [
     {
-     "t": 18.15,
+     "t": 17.252,
      "type": "white",
      "text": "KEEP SCREENSHOTS",
      "y": 450
     },
     {
-     "t": 19.53,
+     "t": 18.632,
      "type": "pill",
      "text": "FOR YOUR PLATINUMS",
      "y": 600
     }
-   ]
+   ],
+   "bg": {
+    "path": "press/playstation/dualsense-adaptive-triggers-image-block-01-en-30aug23.jpg",
+    "credit": "IMAGE: SONY",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   }
   },
   {
-   "t0": 20.69,
-   "t1": 24.48,
+   "t0": 19.792,
+   "t1": 23.582,
    "kind": "text",
    "items": [
     {
-     "t": 20.75,
+     "t": 19.852,
      "type": "white",
      "text": "DELETE OLD CLIPS",
-     "y": 390
+     "y": 430
     },
     {
-     "t": 22.38,
+     "t": 21.482,
      "type": "pill",
      "text": "MEDIA GALLERY",
-     "y": 540
+     "y": 580
     },
     {
-     "t": 23.62,
+     "t": 22.722,
      "type": "yellow",
      "text": "GET THE SPACE BACK",
-     "y": 680
+     "y": 720
     }
    ],
    "bg": {
@@ -191,23 +199,30 @@
    }
   },
   {
-   "t0": 24.48,
+   "t0": 23.582,
    "t1": 99,
    "kind": "text",
    "items": [
     {
-     "t": 24.5,
+     "t": 23.602,
      "type": "white",
      "text": "SEND THIS TO",
      "y": 450
     },
     {
-     "t": 25.11,
+     "t": 24.212,
      "type": "yellow",
      "text": "A FRIEND OUT OF STORAGE",
      "y": 600
     }
-   ]
+   ],
+   "bg": {
+    "path": "press/playstation/Prism-Collection-video-homepage-hero-desktop-thumb-01-en-09oct26.jpg",
+    "credit": "IMAGE: SONY",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   }
   }
  ],
  "vo": "reels/vo/2026-12-08-ps5-trophy-s.wav"
