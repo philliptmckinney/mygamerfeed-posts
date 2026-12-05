@@ -2,7 +2,7 @@ Prepare Tyler's weekly voiceover batch for @mygamerfeed (TikTok, Instagram, YouT
 
 Context and sources:
 - Repo: github.com/philliptmckinney/mygamerfeed-posts (clone it). Read QA_REEL.md first: recording rhythm, script voice rules, retention rules, safe zones, fact rules.
-- Scripts live in the "@mygamerfeed Social Scripts" Claude doc (https://claude.ai/artifact/B6LaKxAhra5U5DWPLukkHi) and long-form in "@mygamerfeed YouTube Scripts" (https://claude.ai/artifact/2fYoZeQUiPx5zDPUzJwh7W). Read both, and Buffer (list_posts) for what's already posted or scheduled, so nothing repeats.
+- Scripts live in the "@mygamerfeed Social Scripts" Claude doc (https://claude.ai/artifact/B6LaKxAhra5U5DWPLukkHi) and long-form in "@mygamerfeed YouTube Scripts" (https://claude.ai/artifact/2fYoZeQUiPx5zDPUzJwh7W). Read both, and Buffer (list_posts) for what's already posted or scheduled, so nothing repeats. Follow the Game mix rule in tasks/PLATFORM_LANES.md: no single game in more than 2 of every 5 scripts in a week.
 - Daily structure: Reel A at 12:30 (GTA 6 countdown until launch Nov 19, 2026; after launch, the GTA 6 or top-trending game series), Reel B at 6:30 (Zelda/Nintendo or other trending game), plus up to one 9:30am bonus Short on days with a strong topic. Countdown day numbers must match the real date (days until Nov 19).
 
 Steps:

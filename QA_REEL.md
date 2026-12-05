@@ -116,3 +116,9 @@ TikTok Studio's comment list doesn't always show 'View 1 reply' under comments w
 
 - Comment sweeps: also check YouTube Studio's comment inbox (Unresponded). Buffer Community can lag and missed YouTube comments on Nov 24.
 - VO cuts: check each cut end for a word tail (a consonant release up to ~0.25s after the dip). On Nov 24 "performance" and "remake" were clipped at a mid-word dip. Every cut end needs silence after it, not just at it.
+
+## Game mix (Dec 4, Tyler: "Every post has been Fortnite for days. We just look like a Fortnite channel right now.")
+- In any rolling 7 days, no single game or franchise in more than 2 of every 5 posts (count Buffer reels and Facebook posts together).
+- Never 2 days in a row where every post is the same game. One big event day (a live event, a launch, a showcase) may break this for that day only.
+- When a game is driving growth, keep it to its best 1 post a day and fill the rest with other games, industry news (The Game Awards, sales, console updates) and evergreen settings tips.
+- Before scheduling anything, check the last 7 days in Buffer and the Facebook Scheduled list against this rule. If a post would break it, swap in a different topic and say so in the report.
