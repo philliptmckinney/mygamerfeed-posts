@@ -1,0 +1,282 @@
+{
+ "vo": "assets/silent-0.3s.wav",
+ "music": "/mnt/user-data/uploads/Music/Nu_Alkemi_t_East_London_instrumental_3_05.mp3",
+ "music_offset": 0.0,
+ "tag": "SWITCH 2",
+ "tail": 23.6,
+ "seed": 31,
+ "cover": {
+  "l1": "SWITCH 2",
+  "l2": "BATTERY DYING?",
+  "stamp": "DO THIS",
+  "stamp_color": "red",
+  "pose": "merch_shocked",
+  "bg": {
+   "path": "press/switch2/ns2_handheld_float_hook.jpg",
+   "credit": "IMAGE: NINTENDO",
+   "focus_x": 0.5
+  },
+  "stamp_size": 56,
+  "stamp_x": 420,
+  "stamp_y": 600
+ },
+ "scenes": [
+  {
+   "t0": 0.0,
+   "t1": 3.4,
+   "kind": "text",
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "SWITCH 2",
+     "y": 410,
+     "size": 150,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "text": "BATTERY DYING?",
+     "y": 560,
+     "size": 120,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "text": "DO THIS",
+     "y": 655,
+     "size": 56,
+     "color": "red",
+     "angle": -5,
+     "anim": "hold",
+     "x": 420
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_shocked_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    }
+   ],
+   "bg": {
+    "path": "press/switch2/ns2_handheld_float_hook.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.15,
+    "focus_x": 0.5
+   }
+  },
+  {
+   "t0": 3.4,
+   "t1": 8.4,
+   "kind": "text",
+   "items": [
+    {
+     "t": 3.45,
+     "type": "num",
+     "text": "1",
+     "y": 390
+    },
+    {
+     "t": 3.5,
+     "type": "white",
+     "text": "BRIGHTNESS",
+     "size": 140,
+     "y": 550,
+     "anim": "slam"
+    },
+    {
+     "t": 4.2,
+     "type": "pill",
+     "text": "SYSTEM SETTINGS",
+     "size": 54,
+     "y": 740,
+     "anim": "slide_l"
+    },
+    {
+     "t": 4.9,
+     "type": "pill",
+     "text": "SCREEN BRIGHTNESS",
+     "size": 66,
+     "y": 860,
+     "anim": "slide_l",
+     "color": "yellow"
+    },
+    {
+     "t": 5.8,
+     "type": "sticker",
+     "text": "SLIDE IT DOWN",
+     "size": 56,
+     "color": "green",
+     "angle": -4,
+     "y": 1030
+    }
+   ],
+   "bg": {
+    "path": "press/switch2/ns2_handheld_float_9x16.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.15,
+    "focus_x": 0.5
+   }
+  },
+  {
+   "t0": 8.4,
+   "t1": 12.8,
+   "kind": "text",
+   "items": [
+    {
+     "t": 8.45,
+     "type": "num",
+     "text": "2",
+     "y": 390
+    },
+    {
+     "t": 8.5,
+     "type": "white",
+     "text": "AIRPLANE MODE",
+     "size": 120,
+     "y": 550,
+     "anim": "slam"
+    },
+    {
+     "t": 9.2,
+     "type": "pill",
+     "text": "PLAYING OFFLINE ON THE GO?",
+     "size": 58,
+     "y": 740,
+     "anim": "slide_l"
+    },
+    {
+     "t": 10.0,
+     "type": "sticker",
+     "text": "WI-FI AND BLUETOOTH OFF",
+     "size": 52,
+     "color": "green",
+     "angle": -3,
+     "y": 900
+    },
+    {
+     "t": 10.9,
+     "type": "pill",
+     "text": "NOT IN TV MODE",
+     "size": 46,
+     "y": 1060,
+     "color": "yellow"
+    }
+   ],
+   "bg": {
+    "path": "press/switch2/ns2_tabletop_9x16.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.15,
+    "focus_x": 0.5
+   }
+  },
+  {
+   "t0": 12.8,
+   "t1": 17.4,
+   "kind": "text",
+   "items": [
+    {
+     "t": 12.85,
+     "type": "num",
+     "text": "3",
+     "y": 390
+    },
+    {
+     "t": 12.9,
+     "type": "white",
+     "text": "AUTO-SLEEP",
+     "size": 150,
+     "y": 550,
+     "anim": "slam"
+    },
+    {
+     "t": 13.6,
+     "type": "pill",
+     "text": "SYSTEM SETTINGS",
+     "size": 54,
+     "y": 740,
+     "anim": "slide_l"
+    },
+    {
+     "t": 14.3,
+     "type": "pill",
+     "text": "SLEEP MODE",
+     "size": 54,
+     "y": 860,
+     "anim": "slide_l",
+     "color": "yellow"
+    },
+    {
+     "t": 15.2,
+     "type": "sticker",
+     "text": "PICK A SHORTER TIMER",
+     "size": 62,
+     "color": "green",
+     "angle": -4,
+     "y": 1030
+    }
+   ],
+   "bg": {
+    "path": "press/switch2/ns2_joycon_hands_9x16.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.15,
+    "focus_x": 0.5
+   }
+  },
+  {
+   "t0": 17.4,
+   "t1": 99,
+   "kind": "text",
+   "items": [
+    {
+     "t": 17.45,
+     "type": "pill",
+     "text": "THE ONE PEOPLE MISS",
+     "size": 46,
+     "y": 425,
+     "color": "yellow"
+    },
+    {
+     "t": 17.6,
+     "type": "white",
+     "text": "STOP CHARGING AROUND 90%",
+     "size": 120,
+     "y": 580,
+     "anim": "slam"
+    },
+    {
+     "t": 19.2,
+     "type": "pill",
+     "text": "SYSTEM SETTINGS > SYSTEM",
+     "size": 50,
+     "y": 700
+    },
+    {
+     "t": 20.4,
+     "type": "sticker",
+     "text": "LESS BATTERY WEAR OVER TIME",
+     "size": 56,
+     "color": "green",
+     "angle": -2,
+     "y": 800
+    }
+   ],
+   "bg": {
+    "path": "press/switch2/ns2_handheld_float_9x16.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.15,
+    "focus_x": 0.5
+   }
+  }
+ ],
+ "merch_card": "endcards/mgf-merch-endcard.png"
+}
