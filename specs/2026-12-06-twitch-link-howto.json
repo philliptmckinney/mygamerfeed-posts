@@ -1,0 +1,264 @@
+{
+ "vo": "assets/silent-0.3s.wav",
+ "music": "/mnt/user-data/uploads/Music/Falls_Endless_Adventures_instrumental_2_56.mp3",
+ "music_offset": 20.0,
+ "tag": "FORTNITE",
+ "tail": 21.6,
+ "seed": 88,
+ "cover": {
+  "l1": "FREE GOLD JONESY",
+  "l2": "LINK TWITCH",
+  "stamp": "ENDS MON 8 AM CT",
+  "stamp_color": "red",
+  "pose": "merch_shocked",
+  "bg": {
+   "path": "press/fortnite/epic_out_of_time_7.jpg",
+   "credit": "IMAGE: EPIC GAMES",
+   "focus_x": 0.5
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 3.2,
+   "kind": "text",
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "FREE GOLD JONESY",
+     "y": 400,
+     "size": 110,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "text": "HOW TO LINK TWITCH",
+     "y": 530,
+     "size": 100,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "text": "ENDS MON 8 AM CT",
+     "y": 660,
+     "color": "red",
+     "angle": -5,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_shocked_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    }
+   ],
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_7.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.45,
+    "focus_x": 0.5
+   }
+  },
+  {
+   "t0": 3.2,
+   "t1": 7.4,
+   "kind": "text",
+   "items": [
+    {
+     "t": 3.25,
+     "type": "num",
+     "text": "1",
+     "y": 400
+    },
+    {
+     "t": 3.3,
+     "type": "white",
+     "text": "EPICGAMES.COM",
+     "size": 120,
+     "y": 560,
+     "anim": "slam"
+    },
+    {
+     "t": 4.0,
+     "type": "pill",
+     "text": "OPEN IT IN YOUR BROWSER",
+     "size": 54,
+     "y": 740,
+     "anim": "slide_l"
+    },
+    {
+     "t": 4.8,
+     "type": "pill",
+     "text": "SIGN IN TO YOUR FORTNITE ACCOUNT",
+     "size": 50,
+     "y": 860,
+     "anim": "slide_l",
+     "color": "yellow"
+    },
+    {
+     "t": 5.7,
+     "type": "sticker",
+     "text": "CONSOLE? USE THE PS, XBOX OR NINTENDO BUTTON",
+     "size": 44,
+     "color": "green",
+     "angle": -3,
+     "y": 1020
+    }
+   ],
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_2.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.6,
+    "focus_x": 0.5
+   }
+  },
+  {
+   "t0": 7.4,
+   "t1": 11.8,
+   "kind": "text",
+   "items": [
+    {
+     "t": 7.45,
+     "type": "num",
+     "text": "2",
+     "y": 400
+    },
+    {
+     "t": 7.5,
+     "type": "white",
+     "text": "LINKED ACCOUNTS",
+     "size": 110,
+     "y": 560,
+     "anim": "slam"
+    },
+    {
+     "t": 8.1,
+     "type": "pill",
+     "text": "YOUR NAME > ACCOUNT > LINKED ACCOUNTS",
+     "size": 42,
+     "y": 700,
+     "anim": "slide_l"
+    },
+    {
+     "t": 8.8,
+     "type": "img",
+     "y": 1060,
+     "path": "press/epic/linked_accounts_menu.png",
+     "h": 560
+    }
+   ],
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_5.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.75,
+    "focus_x": 0.5
+   }
+  },
+  {
+   "t0": 11.8,
+   "t1": 16.4,
+   "kind": "text",
+   "items": [
+    {
+     "t": 11.85,
+     "type": "num",
+     "text": "3",
+     "y": 400
+    },
+    {
+     "t": 11.9,
+     "type": "white",
+     "text": "TAP TWITCH",
+     "size": 140,
+     "y": 560,
+     "anim": "slam"
+    },
+    {
+     "t": 12.6,
+     "type": "img",
+     "y": 980,
+     "path": "press/epic/link_twitch_row.png",
+     "h": 360
+    },
+    {
+     "t": 13.6,
+     "type": "sticker",
+     "text": "SIGN IN TO TWITCH AND APPROVE",
+     "size": 46,
+     "color": "green",
+     "angle": -3,
+     "y": 1390
+    }
+   ],
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_6.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.75,
+    "focus_x": 0.5
+   }
+  },
+  {
+   "t0": 16.4,
+   "t1": 21.6,
+   "kind": "text",
+   "items": [
+    {
+     "t": 16.45,
+     "type": "num",
+     "text": "4",
+     "y": 400
+    },
+    {
+     "t": 16.5,
+     "type": "white",
+     "text": "WATCH + CLAIM",
+     "size": 130,
+     "y": 560,
+     "anim": "slam"
+    },
+    {
+     "t": 17.2,
+     "type": "pill",
+     "text": "ANY FORTNITE STREAM, DROPS ENABLED",
+     "size": 46,
+     "y": 740,
+     "anim": "slide_l"
+    },
+    {
+     "t": 18.0,
+     "type": "pill",
+     "text": "TWITCH DROPS INVENTORY > CLAIM",
+     "size": 50,
+     "y": 860,
+     "anim": "slide_l",
+     "color": "yellow"
+    },
+    {
+     "t": 19.0,
+     "type": "sticker",
+     "text": "BEFORE MON 8 AM CENTRAL",
+     "size": 54,
+     "color": "red",
+     "angle": -4,
+     "y": 1030
+    }
+   ],
+   "bg": {
+    "path": "press/fortnite/crop_5.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.6,
+    "focus_x": 0.5
+   }
+  }
+ ]
+}
