@@ -104,8 +104,8 @@
     {
      "t": 5.7,
      "type": "sticker",
-     "text": "CONSOLE? USE THE PS, XBOX OR NINTENDO BUTTON",
-     "size": 44,
+     "text": "CONSOLE? USE PS, XBOX OR NINTENDO",
+     "size": 50,
      "color": "green",
      "angle": -3,
      "y": 1020
@@ -149,9 +149,9 @@
     {
      "t": 8.8,
      "type": "img",
-     "y": 1060,
+     "y": 960,
      "path": "press/epic/linked_accounts_menu.png",
-     "h": 560
+     "h": 480
     }
    ],
    "bg": {
@@ -184,7 +184,7 @@
     {
      "t": 12.6,
      "type": "img",
-     "y": 980,
+     "y": 860,
      "path": "press/epic/link_twitch_row.png",
      "h": 360
     },
@@ -195,7 +195,7 @@
      "size": 46,
      "color": "green",
      "angle": -3,
-     "y": 1390
+     "y": 1300
     }
    ],
    "bg": {

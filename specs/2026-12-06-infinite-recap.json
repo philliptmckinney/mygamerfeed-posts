@@ -1,0 +1,330 @@
+{
+ "vo": "assets/silent-0.3s.wav",
+ "music": "/mnt/user-data/uploads/Music/Dr_Delight_Crimson_Circuit_background_vocals_2_28.mp3",
+ "music_offset": 10.0,
+ "tag": "FORTNITE",
+ "tail": 26.4,
+ "seed": 91,
+ "cover": {
+  "l1": "FORTNITE INFINITE",
+  "l2": "WHAT CHANGED",
+  "stamp": "5 THINGS",
+  "stamp_color": "red",
+  "pose": "merch_shocked",
+  "bg": {
+   "path": "press/fortnite/crop_5.jpg",
+   "credit": "IMAGE: EPIC GAMES",
+   "focus_x": 0.5
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 3.0,
+   "kind": "text",
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "FORTNITE INFINITE",
+     "y": 400,
+     "size": 110,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "text": "WHAT CHANGED",
+     "y": 530,
+     "size": 120,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "text": "5 THINGS",
+     "y": 660,
+     "color": "red",
+     "angle": -5,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_shocked_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    }
+   ],
+   "bg": {
+    "path": "press/fortnite/crop_5.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.45,
+    "focus_x": 0.5
+   }
+  },
+  {
+   "t0": 3.0,
+   "t1": 7.6,
+   "kind": "text",
+   "items": [
+    {
+     "t": 3.05,
+     "type": "num",
+     "text": "1",
+     "y": 400
+    },
+    {
+     "t": 3.1,
+     "type": "white",
+     "text": "WIN = INFINITE",
+     "size": 120,
+     "y": 560,
+     "anim": "slam"
+    },
+    {
+     "t": 3.8,
+     "type": "pill",
+     "text": "DROP INTO A LIVE MATCH",
+     "size": 54,
+     "y": 740,
+     "anim": "slide_l"
+    },
+    {
+     "t": 4.6,
+     "type": "pill",
+     "text": "KEEP YOUR WINNING LOADOUT",
+     "size": 52,
+     "y": 870,
+     "anim": "slide_l",
+     "color": "yellow"
+    },
+    {
+     "t": 5.3999999999999995,
+     "type": "sticker",
+     "text": "PLUS MORE SHIELDS",
+     "size": 54,
+     "y": 1000,
+     "color": "green",
+     "angle": -4
+    }
+   ],
+   "bg": {
+    "path": "press/fortnite/crop_2.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.6,
+    "focus_x": 0.5
+   }
+  },
+  {
+   "t0": 7.6,
+   "t1": 11.8,
+   "kind": "text",
+   "items": [
+    {
+     "t": 7.6499999999999995,
+     "type": "num",
+     "text": "2",
+     "y": 400
+    },
+    {
+     "t": 7.699999999999999,
+     "type": "white",
+     "text": "BARRIER BAY",
+     "size": 140,
+     "y": 560,
+     "anim": "slam"
+    },
+    {
+     "t": 8.4,
+     "type": "pill",
+     "text": "BRAND NEW MAP",
+     "size": 58,
+     "y": 740,
+     "anim": "slide_l"
+    },
+    {
+     "t": 9.200000000000001,
+     "type": "pill",
+     "text": "GIANT WALL AT THE EDGE",
+     "size": 54,
+     "y": 870,
+     "anim": "slide_l",
+     "color": "yellow"
+    },
+    {
+     "t": 10.000000000000002,
+     "type": "sticker",
+     "text": "STORM CAN SPLIT THE MAP",
+     "size": 54,
+     "y": 1000,
+     "color": "green",
+     "angle": -3
+    }
+   ],
+   "bg": {
+    "path": "press/fortnite/crop_7.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.6,
+    "focus_x": 0.5
+   }
+  },
+  {
+   "t0": 11.8,
+   "t1": 16.2,
+   "kind": "text",
+   "items": [
+    {
+     "t": 11.850000000000001,
+     "type": "num",
+     "text": "3",
+     "y": 400
+    },
+    {
+     "t": 11.9,
+     "type": "white",
+     "text": "INFINITE RARITY",
+     "size": 120,
+     "y": 560,
+     "anim": "slam"
+    },
+    {
+     "t": 12.600000000000001,
+     "type": "pill",
+     "text": "TOP-TIER WEAPONS",
+     "size": 58,
+     "y": 740,
+     "anim": "slide_l"
+    },
+    {
+     "t": 13.400000000000002,
+     "type": "pill",
+     "text": "UNLOCK WHEN INFINITES DROP IN",
+     "size": 50,
+     "y": 870,
+     "anim": "slide_l",
+     "color": "yellow"
+    }
+   ],
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_5.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.6,
+    "focus_x": 0.5
+   }
+  },
+  {
+   "t0": 16.2,
+   "t1": 21.2,
+   "kind": "text",
+   "items": [
+    {
+     "t": 16.25,
+     "type": "num",
+     "text": "4",
+     "y": 400
+    },
+    {
+     "t": 16.3,
+     "type": "white",
+     "text": "MJOLNIR IS SEALED",
+     "size": 110,
+     "y": 560,
+     "anim": "slam"
+    },
+    {
+     "t": 17.0,
+     "type": "pill",
+     "text": "FIRST PLAYER ANYWHERE",
+     "size": 54,
+     "y": 740,
+     "anim": "slide_l"
+    },
+    {
+     "t": 17.8,
+     "type": "pill",
+     "text": "TO 22 WINS IN A ROW",
+     "size": 58,
+     "y": 870,
+     "anim": "slide_l",
+     "color": "yellow"
+    },
+    {
+     "t": 18.6,
+     "type": "sticker",
+     "text": "AS AN INFINITE UNLOCKS IT",
+     "size": 50,
+     "y": 1000,
+     "color": "red",
+     "angle": -4
+    }
+   ],
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_2.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.6,
+    "focus_x": 0.5
+   }
+  },
+  {
+   "t0": 21.2,
+   "t1": 26.4,
+   "kind": "text",
+   "items": [
+    {
+     "t": 21.25,
+     "type": "num",
+     "text": "5",
+     "y": 400
+    },
+    {
+     "t": 21.3,
+     "type": "white",
+     "text": "BATTLE PASS",
+     "size": 140,
+     "y": 560,
+     "anim": "slam"
+    },
+    {
+     "t": 22.0,
+     "type": "pill",
+     "text": "800 V-BUCKS",
+     "size": 58,
+     "y": 740,
+     "anim": "slide_l"
+    },
+    {
+     "t": 22.8,
+     "type": "pill",
+     "text": "EARN UP TO 800 BACK",
+     "size": 56,
+     "y": 870,
+     "anim": "slide_l",
+     "color": "yellow"
+    },
+    {
+     "t": 23.6,
+     "type": "sticker",
+     "text": "ENDS MARCH 3, 2027",
+     "size": 54,
+     "y": 1000,
+     "color": "green",
+     "angle": -4
+    }
+   ],
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_7.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.6,
+    "focus_x": 0.5
+   }
+  }
+ ]
+}
