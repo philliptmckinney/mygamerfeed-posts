@@ -122,3 +122,7 @@ TikTok Studio's comment list doesn't always show 'View 1 reply' under comments w
 - Never 2 days in a row where every post is the same game. One big event day (a live event, a launch, a showcase) may break this for that day only.
 - When a game is driving growth, keep it to its best 1 post a day and fill the rest with other games, industry news (The Game Awards, sales, console updates) and evergreen settings tips.
 - Before scheduling anything, check the last 7 days in Buffer and the Facebook Scheduled list against this rule. If a post would break it, swap in a different topic and say so in the report.
+
+
+## YouTube daily limit (Dec 5)
+Never schedule more than 3 YouTube Shorts in any rolling 24 hours. On Dec 5 Buffer refused the 4th and 5th with "The daily posting limit for this channel has been reached" and nobody noticed. Check the last 24 hours of sent YouTube posts before scheduling.
