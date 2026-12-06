@@ -126,3 +126,6 @@ TikTok Studio's comment list doesn't always show 'View 1 reply' under comments w
 
 ## YouTube daily limit (Dec 5)
 Never schedule more than 3 YouTube Shorts in any rolling 24 hours. On Dec 5 Buffer refused the 4th and 5th with "The daily posting limit for this channel has been reached" and nobody noticed. Check the last 24 hours of sent YouTube posts before scheduling.
+
+## Calm text (Dec 6)
+Tyler: "Quit moving the text so much. It's way too much movement to be able to read." build_reel.py now defaults to calm mode: text and images fade in and sit still (no bob, wobble, slam, slide, camera punch or flash), and the background drift is slowed. Do not set "calm": false.

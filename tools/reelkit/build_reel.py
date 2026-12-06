@@ -262,6 +262,9 @@ def pop_scale(dt):
     return 1.0
 
 
+CALM = False
+
+
 def ease_out(x):
     x = min(1.0, max(0.0, x)); return 1 - (1 - x) ** 3
 
@@ -269,6 +272,8 @@ def ease_out(x):
 def anim_state(kind, dt, seed):
     """Return (scale, dx, dy, angle, alpha) for an element dt seconds after it enters."""
     bob = 6 * math.sin(2 * math.pi * 0.7 * dt + seed)
+    if CALM:  # Tyler, Dec 6: "way too much movement to be able to read". Text sits still; quick fade in only.
+        return 1.0, 0, 0, 0, (1 if kind == "hold" else min(1, dt / 0.15))
     if kind == "hold":  # already on the cover frame: no re-entrance, just the idle bob
         return 1.0, 0, bob, 0, 1
     if kind == "slam":
@@ -382,9 +387,10 @@ def art_frame(bg, t, dt):
     mode 'card' (default): blurred still behind, the whole still as a card at card_y."""
     big, blur, card = _art(bg["path"])
     mode = bg.get("mode", "card")
-    ox = int((big.width - W) / 2 + 40 * math.sin(t * 0.35)); oy = int((big.height - H) / 2 + 30 * math.cos(t * 0.27))
+    amp = 0.3 if CALM else 1.0
+    ox = int((big.width - W) / 2 + 40 * amp * math.sin(t * 0.35)); oy = int((big.height - H) / 2 + 30 * amp * math.cos(t * 0.27))
     if mode == "full":
-        z = 1.0 + 0.06 * min(1.0, dt / 6.0)
+        z = 1.0 + (0.02 if CALM else 0.06) * min(1.0, dt / 6.0)
         base = big.resize((int(big.width * z), int(big.height * z)), Image.BILINEAR)
         ox += (base.width - big.width) // 2; oy += (base.height - big.height) // 2
         fr = base.crop((ox, oy, ox + W, oy + H))
@@ -408,6 +414,8 @@ def art_credit(fr, bg, dt):
 
 
 def render(spec, out):
+    global CALM
+    CALM = spec.get("calm", True)
     vo_path = spec["vo"]
     vo = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", vo_path, "-af", "pan=mono|c0=c0", "-ar", str(SR), "-f", "f32le", "-"],
                                       capture_output=True).stdout, np.float32).copy()
@@ -522,12 +530,12 @@ def render(spec, out):
         if sc["kind"] == "text" and sc.get("bg"): art_credit(fr, sc["bg"], t - st0)
         # camera punch on every new element, bigger zoom-flash on scene changes
         z = 1.0
-        for te in events:
+        for te in ([] if CALM else events):
             if 0 <= t - te < 0.3: z = max(z, 1 + 0.03 * math.exp(-(t - te) / 0.09))
-        for ts_ in starts:
+        for ts_ in ([] if CALM else starts):
             if 0 <= t - ts_ < 0.25: z = max(z, 1 + 0.09 * (1 - ease_out((t - ts_) / 0.25)))
         fr = punch(fr, z)
-        for ts_ in starts:
+        for ts_ in ([] if CALM else starts):
             if 0 <= t - ts_ < 0.07:
                 fr = Image.blend(fr, Image.new("RGBA", (W, H), (255, 255, 255, 255)), 0.22)
         if sc["kind"] != "merch": topbar(fr, spec.get("tag") if sc["kind"] != "end" else None)
