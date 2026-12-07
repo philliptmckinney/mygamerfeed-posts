@@ -1,0 +1,102 @@
+{
+ "vo": "reels/vo/silent-9s.wav",
+ "music": "/tmp/claude-0/-home-claude-mygamerfeed-posts/56ec1595-d8a3-5723-a7b8-d2e8d9032fc4/scratchpad/music/gta-text-bed.wav",
+ "music_offset": 0.0,
+ "tag": "GTA 6",
+ "tail": 1.0,
+ "seed": 81,
+ "cover": {
+  "l1": "GTA 6 ON PC?",
+  "l2": "WOULD YOU WAIT?",
+  "stamp": "NO DATE YET",
+  "stamp_color": "red",
+  "pose": "merch_thinking",
+  "bg": {
+   "path": "press/gta6/Vice_City_10.jpg",
+   "credit": "IMAGE: ROCKSTAR GAMES",
+   "focus_x": 0.5
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 99,
+   "kind": "text",
+   "items": [
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "text": "GTA 6 ON PC?",
+     "y": 380,
+     "color": "yellow",
+     "angle": -4,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "TAKE-TWO'S TAKEDOWN",
+     "y": 500,
+     "size": 78,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "NOTICE MENTIONS",
+     "y": 590,
+     "size": 78,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "text": "A PC RELEASE",
+     "y": 680,
+     "size": 96,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "pill",
+     "text": "GTA 5 TOOK 19 MONTHS TO HIT PC",
+     "y": 820,
+     "size": 40,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "WOULD YOU WAIT?",
+     "y": 920,
+     "size": 92,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "path": "poses/mgf_pose_merch_thinking_cutout.png",
+     "y": 1320,
+     "h": 620,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "pill",
+     "text": "FOLLOW SO YOU'RE NOT THE LAST ONE TO KNOW",
+     "y": 1240,
+     "size": 34,
+     "color": "yellow",
+     "anim": "hold"
+    }
+   ],
+   "bg": {
+    "path": "press/gta6/Vice_City_10.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   }
+  }
+ ]
+}

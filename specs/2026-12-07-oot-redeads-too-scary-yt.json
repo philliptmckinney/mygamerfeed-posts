@@ -1,0 +1,94 @@
+{
+ "vo": "reels/vo/silent-9s.wav",
+ "music": "/tmp/claude-0/-home-claude-mygamerfeed-posts/56ec1595-d8a3-5723-a7b8-d2e8d9032fc4/scratchpad/music/oot-text-bed.wav",
+ "music_offset": 0.0,
+ "tag": "OCARINA REMAKE",
+ "tail": 1.0,
+ "seed": 82,
+ "cover": {
+  "l1": "NOBODY:",
+  "l2": "NINTENDO:",
+  "stamp": "TOO SCARY",
+  "stamp_color": "red",
+  "pose": "merch_shocked",
+  "bg": {
+   "path": "press/zelda_oot/section_lore__lore-threads-of-time.jpg",
+   "credit": "IMAGE: NINTENDO",
+   "focus_x": 0.5
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 99,
+   "kind": "text",
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "NOBODY:",
+     "y": 400,
+     "size": 96,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "NINTENDO ON THE",
+     "y": 530,
+     "size": 80,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "text": "REMAKE'S REDEADS:",
+     "y": 620,
+     "size": 88,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "pill",
+     "text": "\"MAYBE WE'VE GONE A STEP TOO FAR\"",
+     "y": 760,
+     "size": 40,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "text": "STILL SCARY TO YOU?",
+     "y": 880,
+     "color": "red",
+     "angle": -4,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "path": "poses/mgf_pose_merch_shocked_cutout.png",
+     "y": 1320,
+     "h": 620,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "pill",
+     "text": "SUBSCRIBE SO YOU'RE NOT THE LAST ONE TO KNOW",
+     "y": 1240,
+     "size": 34,
+     "color": "yellow",
+     "anim": "hold"
+    }
+   ],
+   "bg": {
+    "path": "press/zelda_oot/section_lore__lore-threads-of-time.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.35,
+    "focus_x": 0.5
+   }
+  }
+ ]
+}
