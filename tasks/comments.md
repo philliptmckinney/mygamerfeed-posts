@@ -51,3 +51,9 @@ STANDARD ANSWER: LINKING TWITCH FOR FORTNITE DROPS (Dec 4, Tyler: "People are as
 - Already linked a different Twitch: point them to Epic's help article on linking a different platform account; do not guess the steps.
 - Younger players: Epic says cabined accounts can't earn Twitch drops until a parent finishes account setup. Say it plainly and kindly if they mention it won't let them link.
 - After Monday Dec 7 8 AM Central the Jonesy drop has ended; say so and don't promise it.
+
+THREAD LIMIT (Dec 7, Tyler: "we need to make a rule where you don't keep comments that long. 25 replies back and forth is absolutely insane!"):
+- Reply to the same person in the same thread at most 2 times total. After our 2nd reply, never reply to them again in that thread; like their comment at most.
+- Our replies never end with a question after the first exchange. The 2nd reply (if any) closes the conversation: answer or thank, no follow-up question.
+- Before replying, count our existing replies to that person in the thread. If it is already 2, skip and list it under "Left alone (thread limit)".
+- hemalgurjar10 on the Instagram 3 free Fortnite items reel is closed: no more replies there. Tyler is handling the "AI bot" comment himself.
