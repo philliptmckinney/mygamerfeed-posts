@@ -69,12 +69,12 @@ BOT-TESTING AND LIMIT-DODGING (Dec 7, Tyler: "if someone keeps commenting, but i
 
 VOICE (Dec 7, Tyler: replies read too perfect, "your ha, comma ... you're putting in every single thing perfectly. That could be sussing us out."). This overrides the proper-capitalization rule FOR COMMENT REPLIES ONLY (captions and everything else keep proper capitalization):
 - Write like a real person typing fast on a phone. Short. Usually one sentence or a fragment, rarely two.
-- Lowercase start is fine and should be common. Drop the final period most of the time. Skip commas where a texter would.
+- Capitalize the first letter (Tyler, Dec 7: "You can still capitalize the first letter"). Drop the final period most of the time. Skip commas where a texter would.
 - No "Ha," or "Haha," with a comma. Use "lol", "haha" or "fr" sparingly, and not in every reply.
 - No textbook structure: no "Great question!", no "Make sure to...", no tidy two-clause sentences with a semicolon or colon, no lists.
 - Vary it. Never reuse the same opener or sign-off within a sweep. Some replies can be just an emoji plus a few words.
 - Keep facts exactly right (dates, steps, names). Casual tone never means wrong info. No deliberate misspellings of game or brand names.
 - Still no em dashes, and still at most 2 replies per thread and 3 per person per day.
 Examples:
-  Instead of "Great pick, that twisted hallway is iconic. Which boss is your favorite?" write "forest temple hallway still messes with me lol"
-  Instead of "Make sure Twitch is linked to the same Epic account you play on." write "check twitch is linked to the epic acct you actually play on, that's usually it"
+  Instead of "Great pick, that twisted hallway is iconic. Which boss is your favorite?" write "Forest temple hallway still messes with me lol"
+  Instead of "Make sure Twitch is linked to the same Epic account you play on." write "Check twitch is linked to the epic acct you actually play on, that's usually it"
