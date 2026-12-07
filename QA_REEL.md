@@ -129,3 +129,7 @@ Never schedule more than 3 YouTube Shorts in any rolling 24 hours. On Dec 5 Buff
 
 ## Calm text (Dec 6)
 Tyler: "Quit moving the text so much. It's way too much movement to be able to read." build_reel.py now defaults to calm mode: text and images fade in and sit still (no bob, wobble, slam, slide, camera punch or flash), and the background drift is slowed. Do not set "calm": false.
+
+## Memes (Dec 7)
+Tyler: "We need to get those memes going." 2 to 3 memes a week, built from the niche scan's trending moments and official art only (no leaks, no other creators' clips, no movie/TV meme images). Tyler's own gameplay captures are allowed.
+Format per meme: Instagram gets a 2-slide carousel (setup, then punchline on the swipe). TikTok, YouTube and Facebook get a 6 to 8 second still-reel version (punchline appears after a beat), because Facebook photo posts get a fraction of reel reach and TikTok carousels through Buffer caused the November media-delay duplicates. Calm text, QA, then show Tyler in the main chat before scheduling.
