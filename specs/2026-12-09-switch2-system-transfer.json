@@ -1,0 +1,312 @@
+{
+ "vo": "assets/silent-0.3s.wav",
+ "music": "/tmp/claude-0/-home-claude-mygamerfeed-posts/fbf1b912-d93b-59b7-81e7-cdf6829aa132/scratchpad/music/eastlondon-bed.wav",
+ "music_note": "Nu Alkemi$t, East London (instrumental), bed lifted from reels/2026-12-02-switch2-battery-fix-v2.mp4 because ~/mygamerfeed/Music was not connected; not on the claimed list",
+ "music_offset": 0.0,
+ "tag": "SWITCH 2",
+ "tail": 23.4,
+ "seed": 43,
+ "cover": {
+  "l1": "NEW SWITCH 2?",
+  "l2": "DON'T SKIP SETUP",
+  "stamp": "READ FIRST",
+  "stamp_color": "red",
+  "pose": "merch_shocked",
+  "bg": {
+   "path": "press/switch2/ns2_handheld_float_hook.jpg",
+   "credit": "IMAGE: NINTENDO",
+   "focus_x": 0.5
+  },
+  "stamp_size": 56,
+  "stamp_x": 420,
+  "stamp_y": 600
+ },
+ "scenes": [
+  {
+   "t0": 0.0,
+   "t1": 3.4,
+   "kind": "text",
+   "bg": {
+    "path": "press/switch2/ns2_handheld_float_hook.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.15,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "NEW SWITCH 2?",
+     "y": 395,
+     "size": 130,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "text": "DON'T SKIP SETUP",
+     "y": 540,
+     "size": 110,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "text": "READ FIRST",
+     "y": 655,
+     "size": 56,
+     "color": "red",
+     "angle": -5,
+     "anim": "hold",
+     "x": 420
+    },
+    {
+     "t": 0.7,
+     "type": "pill",
+     "text": "IT'S HOW YOUR OLD SAVES MOVE",
+     "y": 800,
+     "size": 50
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_shocked_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    }
+   ]
+  },
+  {
+   "t0": 3.4,
+   "t1": 8.4,
+   "kind": "text",
+   "bg": {
+    "path": "press/switch2/ns2_tabletop_9x16.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.2,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 3.45,
+     "type": "num",
+     "text": "1",
+     "y": 390
+    },
+    {
+     "t": 3.5,
+     "type": "white",
+     "text": "SETUP ONLY",
+     "size": 140,
+     "y": 550,
+     "anim": "slam"
+    },
+    {
+     "t": 4.2,
+     "type": "pill",
+     "text": "SYSTEM TRANSFER ONLY RUNS",
+     "size": 54,
+     "y": 740,
+     "anim": "slide_l"
+    },
+    {
+     "t": 4.5,
+     "type": "pill",
+     "text": "DURING INITIAL SETUP",
+     "size": 54,
+     "y": 850,
+     "anim": "slide_l",
+     "color": "yellow"
+    },
+    {
+     "t": 5.6,
+     "type": "sticker",
+     "text": "SKIP IT = RESET YOUR SWITCH 2",
+     "size": 52,
+     "color": "red",
+     "angle": -3,
+     "y": 1000
+    }
+   ]
+  },
+  {
+   "t0": 8.4,
+   "t1": 13.0,
+   "kind": "text",
+   "bg": {
+    "path": "press/switch2/ns2_joycon_hands_9x16.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.3,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 8.45,
+     "type": "num",
+     "text": "2",
+     "y": 390
+    },
+    {
+     "t": 8.5,
+     "type": "white",
+     "text": "ON THE OLD SWITCH",
+     "size": 104,
+     "y": 550,
+     "anim": "slam"
+    },
+    {
+     "t": 9.2,
+     "type": "pill",
+     "text": "SYSTEM SETTINGS",
+     "size": 56,
+     "y": 730,
+     "anim": "slide_l"
+    },
+    {
+     "t": 9.7,
+     "type": "pill",
+     "text": "SYSTEM",
+     "size": 56,
+     "y": 840,
+     "anim": "slide_l"
+    },
+    {
+     "t": 10.2,
+     "type": "pill",
+     "text": "SYSTEM TRANSFER TO",
+     "size": 56,
+     "y": 950,
+     "anim": "slide_l",
+     "color": "yellow"
+    },
+    {
+     "t": 10.4,
+     "type": "pill",
+     "text": "NINTENDO SWITCH 2",
+     "size": 56,
+     "y": 1060,
+     "anim": "slide_l",
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "t0": 13.0,
+   "t1": 17.6,
+   "kind": "text",
+   "bg": {
+    "path": "press/switch2/ns2_pro_controller_9x16.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.3,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 13.05,
+     "type": "num",
+     "text": "3",
+     "y": 390
+    },
+    {
+     "t": 13.1,
+     "type": "white",
+     "text": "BEFORE YOU START",
+     "size": 110,
+     "y": 550,
+     "anim": "slam"
+    },
+    {
+     "t": 13.8,
+     "type": "pill",
+     "text": "BOTH CONSOLES ONLINE",
+     "size": 56,
+     "y": 730,
+     "anim": "slide_l"
+    },
+    {
+     "t": 14.5,
+     "type": "pill",
+     "text": "BOTH ON THE LATEST UPDATE",
+     "size": 56,
+     "y": 840,
+     "anim": "slide_l"
+    },
+    {
+     "t": 15.2,
+     "type": "pill",
+     "text": "SAME NINTENDO ACCOUNT",
+     "size": 56,
+     "y": 950,
+     "anim": "slide_l",
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "t0": 17.6,
+   "t1": 99,
+   "kind": "text",
+   "bg": {
+    "path": "press/switch2/ns2_handheld_float_9x16.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.2,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 17.65,
+     "type": "pill",
+     "text": "THE ONE PEOPLE MISS",
+     "size": 46,
+     "y": 425,
+     "color": "yellow"
+    },
+    {
+     "t": 17.8,
+     "type": "white",
+     "text": "SELLING THE OLD ONE?",
+     "size": 96,
+     "y": 560,
+     "anim": "slam"
+    },
+    {
+     "t": 18.4,
+     "type": "yellow",
+     "text": "USE THE SERVER",
+     "size": 120,
+     "y": 700,
+     "anim": "slam"
+    },
+    {
+     "t": 19.4,
+     "type": "pill",
+     "text": "NINTENDO HOLDS YOUR DATA",
+     "size": 54,
+     "y": 850
+    },
+    {
+     "t": 19.6,
+     "type": "pill",
+     "text": "FOR UP TO 1 YEAR",
+     "size": 54,
+     "y": 960
+    },
+    {
+     "t": 20.6,
+     "type": "sticker",
+     "text": "THEN THE OLD SWITCH IS WIPED",
+     "size": 52,
+     "color": "red",
+     "angle": -3,
+     "y": 1100
+    }
+   ]
+  }
+ ]
+}
