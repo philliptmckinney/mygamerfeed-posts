@@ -1,0 +1,257 @@
+{
+ "vo": "assets/silent-0.3s.wav",
+ "music": "/mnt/user-data/uploads/Music/Nu_Alkemi_t_East_London_instrumental_3_05.mp3",
+ "music_offset": 15.0,
+ "tag": "GTA 6",
+ "tail": 22.4,
+ "seed": 93,
+ "cover": {
+  "l1": "GTA 6 ON PC?",
+  "l2": "NOT OFFICIALLY",
+  "stamp": "TAKE-TWO SLIPPED",
+  "stamp_color": "red",
+  "pose": "merch_shocked",
+  "bg": {
+   "path": "press/gta6/Vice_City_03.jpg",
+   "credit": "IMAGE: ROCKSTAR GAMES",
+   "focus_x": 0.5
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 3.2,
+   "kind": "text",
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "GTA 6 ON PC?",
+     "y": 400,
+     "size": 130,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "text": "NOT OFFICIALLY",
+     "y": 540,
+     "size": 110,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "text": "TAKE-TWO SLIPPED",
+     "y": 670,
+     "color": "red",
+     "angle": -5,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_shocked_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    }
+   ],
+   "bg": {
+    "path": "press/gta6/Vice_City_03.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.45,
+    "focus_x": 0.5
+   }
+  },
+  {
+   "t0": 3.2,
+   "t1": 8.4,
+   "kind": "text",
+   "items": [
+    {
+     "t": 3.25,
+     "type": "num",
+     "text": "1",
+     "y": 400
+    },
+    {
+     "t": 3.3000000000000003,
+     "type": "white",
+     "text": "FAN PC PORTS",
+     "size": 120,
+     "y": 560
+    },
+    {
+     "t": 4.0,
+     "type": "pill",
+     "text": "BUILT FROM LEAKED CODE",
+     "size": 54,
+     "y": 740
+    },
+    {
+     "t": 4.9,
+     "type": "pill",
+     "text": "TAKE-TWO HIT THEM WITH DMCAS",
+     "size": 48,
+     "y": 870,
+     "color": "yellow"
+    },
+    {
+     "t": 5.800000000000001,
+     "type": "sticker",
+     "text": "7,000+ GITHUB PROJECTS",
+     "size": 54,
+     "y": 1000,
+     "color": "red",
+     "angle": -4
+    }
+   ],
+   "bg": {
+    "path": "press/gta6/Jason_Duval_07.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.6,
+    "focus_x": 0.5
+   }
+  },
+  {
+   "t0": 8.4,
+   "t1": 14.0,
+   "kind": "text",
+   "items": [
+    {
+     "t": 8.450000000000001,
+     "type": "num",
+     "text": "2",
+     "y": 400
+    },
+    {
+     "t": 8.5,
+     "type": "white",
+     "text": "THE SLIP",
+     "size": 140,
+     "y": 560
+    },
+    {
+     "t": 9.200000000000001,
+     "type": "pill",
+     "text": "THE NOTICES MENTION",
+     "size": 54,
+     "y": 740
+    },
+    {
+     "t": 10.100000000000001,
+     "type": "pill",
+     "text": "TAKE-TWO'S OWN",
+     "size": 56,
+     "y": 870
+    },
+    {
+     "t": 11.000000000000002,
+     "type": "pill",
+     "text": "\"COMMERCIAL RELEASE\"",
+     "size": 56,
+     "y": 1000,
+     "color": "yellow"
+    },
+    {
+     "t": 11.900000000000002,
+     "type": "sticker",
+     "text": "SO A PC VERSION IS COMING",
+     "size": 46,
+     "y": 1130,
+     "color": "green",
+     "angle": -3
+    }
+   ],
+   "bg": {
+    "path": "press/gta6/Lucia_Caminos_07.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.6,
+    "focus_x": 0.5
+   }
+  },
+  {
+   "t0": 14.0,
+   "t1": 18.4,
+   "kind": "text",
+   "items": [
+    {
+     "t": 14.05,
+     "type": "num",
+     "text": "3",
+     "y": 400
+    },
+    {
+     "t": 14.1,
+     "type": "white",
+     "text": "RELEASE DATE?",
+     "size": 120,
+     "y": 560
+    },
+    {
+     "t": 14.8,
+     "type": "pill",
+     "text": "NONE YET",
+     "size": 64,
+     "y": 740
+    },
+    {
+     "t": 15.700000000000001,
+     "type": "pill",
+     "text": "NOT EVEN A YEAR",
+     "size": 56,
+     "y": 870,
+     "color": "yellow"
+    }
+   ],
+   "bg": {
+    "path": "press/gta6/Leonida_Keys_06.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.6,
+    "focus_x": 0.5
+   }
+  },
+  {
+   "t0": 18.4,
+   "t1": 22.4,
+   "kind": "text",
+   "items": [
+    {
+     "t": 18.5,
+     "type": "white",
+     "text": "SKIP THE FAN PORTS",
+     "size": 100,
+     "y": 560
+    },
+    {
+     "t": 19.2,
+     "type": "pill",
+     "text": "THEY GET TAKEN DOWN",
+     "size": 54,
+     "y": 740
+    },
+    {
+     "t": 20.099999999999998,
+     "type": "sticker",
+     "text": "PC OR CONSOLE FOR YOU?",
+     "size": 50,
+     "y": 870,
+     "color": "green",
+     "angle": -4
+    }
+   ],
+   "bg": {
+    "path": "press/gta6/Jason_and_Lucia_09.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.6,
+    "focus_x": 0.5
+   }
+  }
+ ]
+}
