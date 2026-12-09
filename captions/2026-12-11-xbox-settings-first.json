@@ -1,16 +1,20 @@
 {
   "reel": "reels/2026-12-11-xbox-settings-first.mp4",
   "status": "draft, not scheduled, waiting on Tyler",
-  "proposed_times_central": {"instagram": "2026-12-11 9:00 AM", "tiktok": "2026-12-11 9:13 AM", "youtube": "2026-12-11 9:26 AM"},
-  "instagram": "New Xbox? Change these settings before you play.\n\n1. Settings, General, TV & display options, Refresh rate: 120 Hz (needs a 120 Hz TV).\n2. Video modes: turn on Allow HDR10, then Auto HDR. Select older games get HDR.\n3. TV & display options, Calibrate HDR for games.\n\nThe one people miss: turn off your TV's energy saving mode. Xbox Support recommends it for steady brightness.\n\nSave this for Christmas morning.\n\nOur free gamer gift guide is at the link in our bio.\n\nFollow so you're not the last one to know.\n\n#xbox #xboxseriesx #xboxseriess #gamingtips #gaming",
-  "tiktok": "Best Xbox Series X and Series S settings to change first. 1. Refresh rate to 120 Hz in TV & display options (needs a 120 Hz TV). 2. Video modes: Allow HDR10, then Auto HDR. 3. Calibrate HDR for games. The one people miss: turn off your TV's energy saving mode.\n\nFollow so you're not the last one to know.\n\n#xbox #xboxseriesx #xboxseriess #gamingtips #gaming",
+  "proposed_times_central": {
+    "instagram": "2026-12-11 9:00 AM",
+    "tiktok": "2026-12-11 9:13 AM",
+    "youtube": "2026-12-11 9:26 AM"
+  },
+  "instagram": "New Xbox? Change these settings before you play.\n\n1. Settings, General, TV & display options, Refresh rate: 120 Hz (needs a 120 Hz TV).\n2. Video modes: turn on Allow HDR10, then Auto HDR. Select older games get HDR.\n3. TV & display options, Calibrate HDR for games.\n\nThe one people miss: check your TV's own picture settings and make sure HDR is turned on. Xbox says some TVs ship with it off.\n\nSave this for when you unbox it.\n\nOur free gamer gift guide is at the link in our bio.\n\nFollow so you're not the last one to know.\n\n#xbox #xboxseriesx #xboxseriess #gamingtips #gaming",
+  "tiktok": "Best Xbox Series X and Series S settings to change first. 1. Refresh rate to 120 Hz in TV & display options (needs a 120 Hz TV). 2. Video modes: Allow HDR10, then Auto HDR. 3. Calibrate HDR for games. The one people miss: make sure HDR is turned on in your TV's own settings. Some TVs ship with it off.\n\nOur free gamer gift guide is at the link in our bio.\n\nFollow so you're not the last one to know.\n\n#xbox #xboxseriesx #xboxseriess #gamingtips #gaming",
   "youtube_title": "New Xbox? Change These 4 Settings First",
-  "youtube": "New Xbox? Change these settings before you play. 1. Settings, General, TV & display options, Refresh rate: 120 Hz (needs a 120 Hz TV). 2. Video modes: turn on Allow HDR10, then Auto HDR. 3. Calibrate HDR for games. The one people miss: turn off your TV's energy saving mode. Xbox Support recommends it for steady brightness.\n\nOur free gamer gift guide is linked on our channel page.\n\nSubscribe so you're not the last one to know.\n\n#xbox #xboxseriesx #xboxseriess #gamingtips #gaming",
+  "youtube": "New Xbox? Change these settings before you play. 1. Settings, General, TV & display options, Refresh rate: 120 Hz (needs a 120 Hz TV). 2. Video modes: turn on Allow HDR10, then Auto HDR. 3. Calibrate HDR for games. The one people miss: check your TV's own picture settings and make sure HDR is turned on. Xbox says some TVs ship with it off.\n\nOur free gamer gift guide is linked on our channel page.\n\nSubscribe so you're not the last one to know.\n\n#xbox #xboxseriesx #xboxseriess #gamingtips #gaming",
   "sources": [
     "https://support.xbox.com/en-US/help/hardware-network/display-sound/4k-gaming-at-120hz",
     "https://support.xbox.com/en-US/help/hardware-network/display-sound/fps-boost-and-auto-hdr",
     "https://support.xbox.com/en-US/help/hardware-network/display-sound/hdr-tv-settings",
-    "https://news.xbox.com/en-us/2020/11/06/is-your-tv-ready-to-power-your-dreams/"
+    "https://news.xbox.com/en-us/2016/08/02/xbox-one-s-4k-hdr/"
   ],
   "art": "Official Microsoft product art from xbox.com/en-US/consoles/xbox-series-x, composited to portrait"
 }
