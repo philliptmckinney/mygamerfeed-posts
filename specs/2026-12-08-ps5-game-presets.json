@@ -1,323 +1,324 @@
 {
- "vo": "assets/silent-0.3s.wav",
- "music": "/tmp/claude-0/-home-claude-mygamerfeed-posts/fbf1b912-d93b-59b7-81e7-cdf6829aa132/scratchpad/music/falls-bed.wav",
- "music_note": "Falls, Endless Adventures (instrumental), bed lifted from reels/2026-11-29-gta6-settings-missed-v2.mp4 because ~/mygamerfeed/Music was not connected; ~112 BPM; not on the claimed list",
- "music_offset": 0.0,
- "tag": "PS5",
- "tail": 24.0,
- "seed": 41,
- "cover": {
-  "l1": "NEW PS5?",
-  "l2": "CHANGE THIS FIRST",
-  "stamp": "BEFORE YOU PLAY",
-  "stamp_color": "red",
-  "pose": "merch_shocked",
-  "bg": {
-   "path": "press/playstation/prism-collection-controllers-xf-background-desktop-01-en-12oct26.jpg",
-   "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
-   "focus_x": 0.72
+  "vo": "assets/silent-0.3s.wav",
+  "music": "/tmp/claude-0/-home-claude-mygamerfeed-posts/fbf1b912-d93b-59b7-81e7-cdf6829aa132/scratchpad/music/falls-bed.wav",
+  "music_note": "Falls, Endless Adventures (instrumental), bed lifted from reels/2026-11-29-gta6-settings-missed-v2.mp4 because ~/mygamerfeed/Music was not connected; ~112 BPM; not on the claimed list",
+  "music_offset": 0.0,
+  "tag": "PS5",
+  "tail": 24.0,
+  "seed": 41,
+  "cover": {
+    "l1": "NEW PS5?",
+    "l2": "CHANGE THIS FIRST",
+    "stamp": "BEFORE YOU PLAY",
+    "stamp_color": "red",
+    "pose": "merch_shocked",
+    "bg": {
+      "path": "press/playstation/prism-collection-controllers-xf-background-desktop-01-en-12oct26.jpg",
+      "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
+      "focus_x": 0.72
+    },
+    "stamp_size": 56,
+    "stamp_x": 420,
+    "stamp_y": 600
   },
-  "stamp_size": 56,
-  "stamp_x": 420,
-  "stamp_y": 600
- },
- "scenes": [
-  {
-   "t0": 0.0,
-   "t1": 3.4,
-   "kind": "text",
-   "bg": {
-    "path": "press/playstation/prism-collection-controllers-xf-background-desktop-01-en-12oct26.jpg",
-    "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
-    "mode": "full",
-    "dim": 0.2,
-    "focus_x": 0.72
-   },
-   "items": [
+  "scenes": [
     {
-     "t": 0.2,
-     "type": "white",
-     "text": "NEW PS5?",
-     "y": 395,
-     "size": 150,
-     "anim": "hold"
+      "t0": 0.0,
+      "t1": 3.4,
+      "kind": "text",
+      "bg": {
+        "path": "press/playstation/prism-collection-controllers-xf-background-desktop-01-en-12oct26.jpg",
+        "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
+        "mode": "full",
+        "dim": 0.2,
+        "focus_x": 0.72
+      },
+      "items": [
+        {
+          "t": 0.2,
+          "type": "white",
+          "text": "NEW PS5?",
+          "y": 395,
+          "size": 150,
+          "anim": "hold"
+        },
+        {
+          "t": 0.2,
+          "type": "yellow",
+          "text": "CHANGE THIS FIRST",
+          "y": 540,
+          "size": 110,
+          "anim": "hold"
+        },
+        {
+          "t": 0.2,
+          "type": "sticker",
+          "text": "BEFORE YOU PLAY",
+          "y": 625,
+          "size": 56,
+          "color": "red",
+          "angle": -5,
+          "anim": "hold",
+          "x": 420
+        },
+        {
+          "t": 0.7,
+          "type": "pill",
+          "text": "SET IT ONCE, NOT IN EVERY GAME",
+          "y": 780,
+          "size": 50
+        },
+        {
+          "t": 0.2,
+          "type": "img",
+          "y": 1290,
+          "path": "poses/mgf_pose_merch_shocked_cutout.png",
+          "h": 640,
+          "anim": "hold"
+        }
+      ]
     },
     {
-     "t": 0.2,
-     "type": "yellow",
-     "text": "CHANGE THIS FIRST",
-     "y": 540,
-     "size": 110,
-     "anim": "hold"
+      "t0": 3.4,
+      "t1": 8.6,
+      "kind": "text",
+      "bg": {
+        "path": "press/playstation/Prism-Collection-video-homepage-hero-desktop-thumb-01-en-09oct26.jpg",
+        "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
+        "mode": "full",
+        "dim": 0.5,
+        "focus_x": 0.78
+      },
+      "items": [
+        {
+          "t": 3.45,
+          "type": "num",
+          "text": "1",
+          "y": 390
+        },
+        {
+          "t": 3.5,
+          "type": "white",
+          "text": "GAME PRESETS",
+          "size": 130,
+          "y": 550,
+          "anim": "slam"
+        },
+        {
+          "t": 4.2,
+          "type": "pill",
+          "text": "SETTINGS",
+          "size": 54,
+          "y": 740,
+          "anim": "slide_l"
+        },
+        {
+          "t": 4.9,
+          "type": "pill",
+          "text": "SAVED DATA AND",
+          "size": 56,
+          "y": 860,
+          "anim": "slide_l"
+        },
+        {
+          "t": 5.1,
+          "type": "pill",
+          "text": "GAME/APP SETTINGS",
+          "size": 56,
+          "y": 970,
+          "anim": "slide_l"
+        },
+        {
+          "t": 5.8,
+          "type": "pill",
+          "text": "GAME PRESETS",
+          "size": 62,
+          "y": 1090,
+          "anim": "slide_l",
+          "color": "yellow"
+        }
+      ]
     },
     {
-     "t": 0.2,
-     "type": "sticker",
-     "text": "BEFORE YOU PLAY",
-     "y": 625,
-     "size": 56,
-     "color": "red",
-     "angle": -5,
-     "anim": "hold",
-     "x": 420
+      "t0": 8.6,
+      "t1": 13.2,
+      "kind": "text",
+      "bg": {
+        "path": "press/playstation/prism-collection-controllers-xf-background-desktop-01-en-12oct26.jpg",
+        "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
+        "mode": "full",
+        "dim": 0.2,
+        "focus_x": 0.72
+      },
+      "items": [
+        {
+          "t": 8.65,
+          "type": "num",
+          "text": "2",
+          "y": 390
+        },
+        {
+          "t": 8.7,
+          "type": "white",
+          "text": "PERFORMANCE MODE",
+          "size": 104,
+          "y": 550,
+          "anim": "slam"
+        },
+        {
+          "t": 9.3,
+          "type": "sticker",
+          "text": "SMOOTHER MOTION",
+          "size": 54,
+          "color": "green",
+          "angle": -4,
+          "y": 700
+        },
+        {
+          "t": 10.3,
+          "type": "yellow",
+          "text": "OR RESOLUTION MODE",
+          "size": 84,
+          "y": 840,
+          "anim": "slide_r"
+        },
+        {
+          "t": 10.9,
+          "type": "sticker",
+          "text": "SHARPER GRAPHICS",
+          "size": 54,
+          "color": "pink",
+          "angle": 3,
+          "y": 980
+        },
+        {
+          "t": 11.7,
+          "type": "pill",
+          "text": "FOR GAMES THAT OFFER BOTH",
+          "size": 44,
+          "y": 1110
+        }
+      ]
     },
     {
-     "t": 0.7,
-     "type": "pill",
-     "text": "SET IT ONCE, NOT IN EVERY GAME",
-     "y": 780,
-     "size": 50
+      "t0": 13.2,
+      "t1": 17.8,
+      "kind": "text",
+      "bg": {
+        "path": "press/playstation/dualsense-adaptive-triggers-image-block-01-en-30aug23.jpg",
+        "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
+        "mode": "full",
+        "dim": 0.5,
+        "focus_x": 0.5
+      },
+      "items": [
+        {
+          "t": 13.25,
+          "type": "num",
+          "text": "3",
+          "y": 390
+        },
+        {
+          "t": 13.3,
+          "type": "white",
+          "text": "DIFFICULTY",
+          "size": 140,
+          "y": 550,
+          "anim": "slam"
+        },
+        {
+          "t": 14.0,
+          "type": "pill",
+          "text": "SET IT BEFORE YOU START",
+          "size": 54,
+          "y": 740,
+          "anim": "slide_l"
+        },
+        {
+          "t": 15.0,
+          "type": "yellow",
+          "text": "CAMERA TOO",
+          "size": 110,
+          "y": 880,
+          "anim": "slide_r"
+        },
+        {
+          "t": 15.7,
+          "type": "pill",
+          "text": "INVERT LOOK",
+          "size": 54,
+          "y": 1030
+        },
+        {
+          "t": 16.0,
+          "type": "pill",
+          "text": "FIRST AND THIRD PERSON",
+          "size": 54,
+          "y": 1140
+        }
+      ]
     },
     {
-     "t": 0.2,
-     "type": "img",
-     "y": 1290,
-     "path": "poses/mgf_pose_merch_shocked_cutout.png",
-     "h": 640,
-     "anim": "hold"
+      "t0": 17.8,
+      "t1": 99,
+      "kind": "text",
+      "bg": {
+        "path": "press/playstation/dualsense-haptic-feedback-image-block-01-en-30aug23.jpg",
+        "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
+        "mode": "full",
+        "dim": 0.5,
+        "focus_x": 0.5
+      },
+      "items": [
+        {
+          "t": 17.85,
+          "type": "pill",
+          "text": "THE ONE PEOPLE MISS",
+          "size": 46,
+          "y": 425,
+          "color": "yellow"
+        },
+        {
+          "t": 18.0,
+          "type": "white",
+          "text": "SUBTITLES ON",
+          "size": 140,
+          "y": 560,
+          "anim": "slam"
+        },
+        {
+          "t": 18.4,
+          "type": "yellow",
+          "text": "BY DEFAULT",
+          "size": 120,
+          "y": 720,
+          "anim": "slam"
+        },
+        {
+          "t": 19.4,
+          "type": "pill",
+          "text": "GAME PRESETS >",
+          "size": 54,
+          "y": 880
+        },
+        {
+          "t": 19.6,
+          "type": "pill",
+          "text": "SUBTITLES AND AUDIO",
+          "size": 54,
+          "y": 990
+        },
+        {
+          "t": 20.4,
+          "type": "sticker",
+          "text": "WORKS IN PS5 GAMES",
+          "size": 58,
+          "color": "green",
+          "angle": -3,
+          "y": 1130
+        }
+      ]
     }
-   ]
-  },
-  {
-   "t0": 3.4,
-   "t1": 8.6,
-   "kind": "text",
-   "bg": {
-    "path": "press/playstation/Prism-Collection-video-homepage-hero-desktop-thumb-01-en-09oct26.jpg",
-    "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
-    "mode": "full",
-    "dim": 0.5,
-    "focus_x": 0.78
-   },
-   "items": [
-    {
-     "t": 3.45,
-     "type": "num",
-     "text": "1",
-     "y": 390
-    },
-    {
-     "t": 3.5,
-     "type": "white",
-     "text": "GAME PRESETS",
-     "size": 130,
-     "y": 550,
-     "anim": "slam"
-    },
-    {
-     "t": 4.2,
-     "type": "pill",
-     "text": "SETTINGS",
-     "size": 54,
-     "y": 740,
-     "anim": "slide_l"
-    },
-    {
-     "t": 4.9,
-     "type": "pill",
-     "text": "SAVED DATA AND",
-     "size": 56,
-     "y": 860,
-     "anim": "slide_l"
-    },
-    {
-     "t": 5.1,
-     "type": "pill",
-     "text": "GAME/APP SETTINGS",
-     "size": 56,
-     "y": 970,
-     "anim": "slide_l"
-    },
-    {
-     "t": 5.8,
-     "type": "pill",
-     "text": "GAME PRESETS",
-     "size": 62,
-     "y": 1090,
-     "anim": "slide_l",
-     "color": "yellow"
-    }
-   ]
-  },
-  {
-   "t0": 8.6,
-   "t1": 13.2,
-   "kind": "text",
-   "bg": {
-    "path": "press/playstation/prism-collection-controllers-xf-background-desktop-01-en-12oct26.jpg",
-    "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
-    "mode": "full",
-    "dim": 0.2,
-    "focus_x": 0.72
-   },
-   "items": [
-    {
-     "t": 8.65,
-     "type": "num",
-     "text": "2",
-     "y": 390
-    },
-    {
-     "t": 8.7,
-     "type": "white",
-     "text": "PERFORMANCE MODE",
-     "size": 104,
-     "y": 550,
-     "anim": "slam"
-    },
-    {
-     "t": 9.3,
-     "type": "sticker",
-     "text": "SMOOTHER MOTION",
-     "size": 54,
-     "color": "green",
-     "angle": -4,
-     "y": 700
-    },
-    {
-     "t": 10.3,
-     "type": "yellow",
-     "text": "OR RESOLUTION MODE",
-     "size": 84,
-     "y": 840,
-     "anim": "slide_r"
-    },
-    {
-     "t": 10.9,
-     "type": "sticker",
-     "text": "SHARPER GRAPHICS",
-     "size": 54,
-     "color": "pink",
-     "angle": 3,
-     "y": 980
-    },
-    {
-     "t": 11.7,
-     "type": "pill",
-     "text": "FOR GAMES THAT OFFER BOTH",
-     "size": 44,
-     "y": 1110
-    }
-   ]
-  },
-  {
-   "t0": 13.2,
-   "t1": 17.8,
-   "kind": "text",
-   "bg": {
-    "path": "press/playstation/dualsense-adaptive-triggers-image-block-01-en-30aug23.jpg",
-    "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
-    "mode": "full",
-    "dim": 0.5,
-    "focus_x": 0.5
-   },
-   "items": [
-    {
-     "t": 13.25,
-     "type": "num",
-     "text": "3",
-     "y": 390
-    },
-    {
-     "t": 13.3,
-     "type": "white",
-     "text": "DIFFICULTY",
-     "size": 140,
-     "y": 550,
-     "anim": "slam"
-    },
-    {
-     "t": 14.0,
-     "type": "pill",
-     "text": "SET IT BEFORE YOU START",
-     "size": 54,
-     "y": 740,
-     "anim": "slide_l"
-    },
-    {
-     "t": 15.0,
-     "type": "yellow",
-     "text": "CAMERA TOO",
-     "size": 110,
-     "y": 880,
-     "anim": "slide_r"
-    },
-    {
-     "t": 15.7,
-     "type": "pill",
-     "text": "FIRST-PERSON VIEW",
-     "size": 54,
-     "y": 1030
-    },
-    {
-     "t": 16.0,
-     "type": "pill",
-     "text": "THIRD-PERSON VIEW",
-     "size": 54,
-     "y": 1140
-    }
-   ]
-  },
-  {
-   "t0": 17.8,
-   "t1": 99,
-   "kind": "text",
-   "bg": {
-    "path": "press/playstation/dualsense-haptic-feedback-image-block-01-en-30aug23.jpg",
-    "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
-    "mode": "full",
-    "dim": 0.5,
-    "focus_x": 0.5
-   },
-   "items": [
-    {
-     "t": 17.85,
-     "type": "pill",
-     "text": "THE ONE PEOPLE MISS",
-     "size": 46,
-     "y": 425,
-     "color": "yellow"
-    },
-    {
-     "t": 18.0,
-     "type": "white",
-     "text": "SUBTITLES ON",
-     "size": 140,
-     "y": 560,
-     "anim": "slam"
-    },
-    {
-     "t": 18.4,
-     "type": "yellow",
-     "text": "BY DEFAULT",
-     "size": 120,
-     "y": 720,
-     "anim": "slam"
-    },
-    {
-     "t": 19.4,
-     "type": "pill",
-     "text": "GAME PRESETS >",
-     "size": 54,
-     "y": 880
-    },
-    {
-     "t": 19.6,
-     "type": "pill",
-     "text": "SUBTITLES AND AUDIO",
-     "size": 54,
-     "y": 990
-    },
-    {
-     "t": 20.4,
-     "type": "sticker",
-     "text": "WORKS IN PS5 GAMES",
-     "size": 58,
-     "color": "green",
-     "angle": -3,
-     "y": 1130
-    }
-   ]
-  }
- ]
+  ],
+  "calm": true
 }
