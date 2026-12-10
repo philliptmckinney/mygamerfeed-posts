@@ -1,0 +1,328 @@
+{
+  "vo": "assets/silent-0.3s.wav",
+  "music": "/mnt/user-data/uploads/Music/Nu_Alkemi_t_Sweet_background_vocals_3_03.mp3",
+  "music_note": "Nu Alkemi t, Sweet (background vocals), from ~/mygamerfeed/Music; about 152 BPM; not on the claimed list and not used on any earlier reel",
+  "music_offset": 8.0,
+  "tag": "SWITCH 2",
+  "tail": 24.0,
+  "seed": 67,
+  "calm": true,
+  "sources": [
+    "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68192",
+    "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68569",
+    "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68504",
+    "https://www.technobezz.com/nintendo-switch-2-controller-stick-drift-fix"
+  ],
+  "cover": {
+    "l1": "JOY-CON 2 DRIFT?",
+    "l2": "TRY THIS FIRST",
+    "stamp": "BEFORE YOU BUY NEW",
+    "stamp_color": "red",
+    "pose": "merch_shocked",
+    "bg": {
+      "path": "press/switch2/ns2_joycon_hands_9x16.jpg",
+      "credit": "IMAGE: NINTENDO",
+      "focus_x": 0.5
+    },
+    "stamp_size": 52,
+    "stamp_x": 420,
+    "stamp_y": 600
+  },
+  "scenes": [
+    {
+      "t0": 0.0,
+      "t1": 3.4,
+      "kind": "text",
+      "bg": {
+        "path": "press/switch2/ns2_joycon_hands_9x16.jpg",
+        "credit": "IMAGE: NINTENDO",
+        "mode": "full",
+        "dim": 0.3,
+        "focus_x": 0.5
+      },
+      "items": [
+        {
+          "t": 0.2,
+          "type": "white",
+          "text": "JOY-CON 2 DRIFT?",
+          "y": 395,
+          "size": 120,
+          "anim": "hold"
+        },
+        {
+          "t": 0.2,
+          "type": "yellow",
+          "text": "TRY THIS FIRST",
+          "y": 540,
+          "size": 110,
+          "anim": "hold"
+        },
+        {
+          "t": 0.2,
+          "type": "sticker",
+          "text": "BEFORE YOU BUY NEW",
+          "y": 625,
+          "size": 52,
+          "color": "red",
+          "angle": -5,
+          "anim": "hold",
+          "x": 420
+        },
+        {
+          "t": 0.7,
+          "type": "pill",
+          "text": "NINTENDO'S OWN FIX",
+          "y": 780,
+          "size": 52
+        },
+        {
+          "t": 0.2,
+          "type": "img",
+          "y": 1290,
+          "path": "poses/mgf_pose_merch_shocked_cutout.png",
+          "h": 640,
+          "anim": "hold"
+        }
+      ]
+    },
+    {
+      "t0": 3.4,
+      "t1": 8.6,
+      "kind": "text",
+      "bg": {
+        "path": "press/switch2/ns2_tabletop_9x16.jpg",
+        "credit": "IMAGE: NINTENDO",
+        "mode": "full",
+        "dim": 0.55,
+        "focus_x": 0.5
+      },
+      "items": [
+        {
+          "t": 3.45,
+          "type": "num",
+          "text": "1",
+          "y": 390
+        },
+        {
+          "t": 3.5,
+          "type": "white",
+          "text": "UPDATE THEM",
+          "size": 130,
+          "y": 560,
+          "anim": "fade"
+        },
+        {
+          "t": 4.2,
+          "type": "pill",
+          "text": "SYSTEM SETTINGS",
+          "size": 54,
+          "y": 750,
+          "anim": "fade"
+        },
+        {
+          "t": 4.6,
+          "type": "pill",
+          "text": "CONTROLLERS & ACCESSORIES",
+          "size": 52,
+          "y": 860,
+          "anim": "fade"
+        },
+        {
+          "t": 5.2,
+          "type": "pill",
+          "text": "UPDATE CONTROLLERS",
+          "size": 60,
+          "y": 980,
+          "anim": "fade",
+          "color": "yellow"
+        },
+        {
+          "t": 6.2,
+          "type": "sticker",
+          "text": "UPDATE THE CONSOLE TOO",
+          "size": 50,
+          "color": "green",
+          "angle": -4,
+          "y": 1120
+        }
+      ]
+    },
+    {
+      "t0": 8.6,
+      "t1": 13.6,
+      "kind": "text",
+      "bg": {
+        "path": "press/switch2/ns2_joycon_hands_9x16.jpg",
+        "credit": "IMAGE: NINTENDO",
+        "mode": "full",
+        "dim": 0.55,
+        "focus_x": 0.5
+      },
+      "items": [
+        {
+          "t": 8.65,
+          "type": "num",
+          "text": "2",
+          "y": 390
+        },
+        {
+          "t": 8.7,
+          "type": "white",
+          "text": "CALIBRATE",
+          "size": 140,
+          "y": 550,
+          "anim": "fade"
+        },
+        {
+          "t": 9.0,
+          "type": "yellow",
+          "text": "THE STICKS",
+          "size": 120,
+          "y": 700,
+          "anim": "fade"
+        },
+        {
+          "t": 9.7,
+          "type": "pill",
+          "text": "TAKE OFF SKINS AND COVERS",
+          "size": 52,
+          "y": 860,
+          "anim": "fade"
+        },
+        {
+          "t": 10.3,
+          "type": "pill",
+          "text": "CALIBRATE CONTROL STICKS",
+          "size": 54,
+          "y": 970,
+          "anim": "fade",
+          "color": "yellow"
+        },
+        {
+          "t": 11.0,
+          "type": "sticker",
+          "text": "TILT ALL THE WAY, ONE WAY",
+          "size": 48,
+          "color": "green",
+          "angle": -3,
+          "y": 1110
+        }
+      ]
+    },
+    {
+      "t0": 13.6,
+      "t1": 18.6,
+      "kind": "text",
+      "bg": {
+        "path": "press/switch2/ns2_handheld_float_9x16.jpg",
+        "credit": "IMAGE: NINTENDO",
+        "mode": "full",
+        "dim": 0.55,
+        "focus_x": 0.5
+      },
+      "items": [
+        {
+          "t": 13.65,
+          "type": "num",
+          "text": "3",
+          "y": 390
+        },
+        {
+          "t": 13.7,
+          "type": "white",
+          "text": "DIDN'T STICK?",
+          "size": 125,
+          "y": 555,
+          "anim": "fade"
+        },
+        {
+          "t": 14.3,
+          "type": "pill",
+          "text": "PUT THE SWITCH 2 TO SLEEP",
+          "size": 54,
+          "y": 720,
+          "anim": "fade"
+        },
+        {
+          "t": 14.9,
+          "type": "pill",
+          "text": "WAKE IT UP",
+          "size": 58,
+          "y": 835,
+          "anim": "fade"
+        },
+        {
+          "t": 15.5,
+          "type": "pill",
+          "text": "PRESS SYNC ONCE",
+          "size": 60,
+          "y": 950,
+          "anim": "fade",
+          "color": "yellow"
+        },
+        {
+          "t": 16.3,
+          "type": "sticker",
+          "text": "THEN ANY BUTTON",
+          "size": 54,
+          "color": "green",
+          "angle": -4,
+          "y": 1090
+        }
+      ]
+    },
+    {
+      "t0": 18.6,
+      "t1": 99,
+      "kind": "text",
+      "bg": {
+        "path": "press/switch2/ns2_joycon_hands_9x16.jpg",
+        "credit": "IMAGE: NINTENDO",
+        "mode": "full",
+        "dim": 0.6,
+        "focus_x": 0.5
+      },
+      "items": [
+        {
+          "t": 18.65,
+          "type": "pill",
+          "text": "STILL DRIFTING?",
+          "size": 50,
+          "y": 425,
+          "color": "yellow"
+        },
+        {
+          "t": 18.8,
+          "type": "white",
+          "text": "SEND IN",
+          "size": 130,
+          "y": 555,
+          "anim": "fade"
+        },
+        {
+          "t": 19.1,
+          "type": "white",
+          "text": "THE JOY-CON",
+          "size": 120,
+          "y": 700,
+          "anim": "fade"
+        },
+        {
+          "t": 19.6,
+          "type": "yellow",
+          "text": "NOT THE CONSOLE",
+          "size": 110,
+          "y": 850,
+          "anim": "fade"
+        },
+        {
+          "t": 20.5,
+          "type": "pill",
+          "text": "NINTENDO SUPPORT SAYS SO",
+          "size": 58,
+          "y": 1000
+        }
+      ]
+    }
+  ]
+}
