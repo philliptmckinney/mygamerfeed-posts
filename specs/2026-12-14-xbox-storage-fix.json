@@ -1,0 +1,321 @@
+{
+  "vo": "assets/silent-0.3s.wav",
+  "music": "/mnt/user-data/uploads/Music/Nu_Alkemi_t_Crescent_background_vocals_3_07 (1).mp3",
+  "music_note": "Nu Alkemi t, Crescent (background vocals), from ~/mygamerfeed/Music; about 185 BPM (92 half-time feel); not on the claimed list and not used on any earlier reel",
+  "music_offset": 8.0,
+  "tag": "XBOX",
+  "tail": 24.0,
+  "seed": 89,
+  "calm": true,
+  "sources": [
+    "https://support.xbox.com/en-US/help/hardware-network/storage/manage-storage",
+    "https://news.xbox.com/en-us/2020/09/24/xbox-series-x-and-xbox-series-s-custom-storage-solution-primer/",
+    "https://www.xbox.com/en-us/accessories/hard-drives/seagate-expansion-card",
+    "https://www.engadget.com/2327910/how-to-free-up-storage-on-your-xbox-series-x/"
+  ],
+  "cover": {
+    "l1": "XBOX STORAGE",
+    "l2": "FULL? DO THIS",
+    "stamp": "BEFORE YOU DELETE",
+    "stamp_color": "red",
+    "pose": "merch_shocked",
+    "bg": {
+      "path": "press/xbox/xsx_console_portrait.jpg",
+      "credit": "IMAGE: MICROSOFT",
+      "focus_x": 0.5
+    },
+    "stamp_size": 52,
+    "stamp_x": 420,
+    "stamp_y": 630
+  },
+  "scenes": [
+    {
+      "t0": 0.0,
+      "t1": 3.4,
+      "kind": "text",
+      "bg": {
+        "path": "press/xbox/xsx_console_portrait.jpg",
+        "credit": "IMAGE: MICROSOFT",
+        "mode": "full",
+        "dim": 0.3,
+        "focus_x": 0.5
+      },
+      "items": [
+        {
+          "t": 0.2,
+          "type": "white",
+          "text": "XBOX STORAGE",
+          "y": 395,
+          "size": 120,
+          "anim": "hold"
+        },
+        {
+          "t": 0.2,
+          "type": "yellow",
+          "text": "FULL? DO THIS",
+          "y": 540,
+          "size": 110,
+          "anim": "hold"
+        },
+        {
+          "t": 0.2,
+          "type": "sticker",
+          "text": "BEFORE YOU DELETE",
+          "y": 655,
+          "size": 52,
+          "color": "red",
+          "angle": -5,
+          "anim": "hold",
+          "x": 420
+        },
+        {
+          "t": 0.7,
+          "type": "pill",
+          "text": "SERIES X AND SERIES S",
+          "y": 810,
+          "size": 52
+        },
+        {
+          "t": 0.2,
+          "type": "img",
+          "y": 1290,
+          "path": "poses/mgf_pose_merch_shocked_cutout.png",
+          "h": 640,
+          "anim": "hold"
+        }
+      ]
+    },
+    {
+      "t0": 3.4,
+      "t1": 8.6,
+      "kind": "text",
+      "bg": {
+        "path": "press/xbox/xsx_console_portrait.jpg",
+        "credit": "IMAGE: MICROSOFT",
+        "mode": "full",
+        "dim": 0.6,
+        "focus_x": 0.5
+      },
+      "items": [
+        {
+          "t": 3.45,
+          "type": "num",
+          "text": "1",
+          "y": 390
+        },
+        {
+          "t": 3.5,
+          "type": "white",
+          "text": "FREE UP SPACE",
+          "y": 560,
+          "size": 110,
+          "anim": "fade"
+        },
+        {
+          "t": 4.2,
+          "type": "pill",
+          "text": "MY GAMES & APPS",
+          "y": 750,
+          "size": 54,
+          "anim": "fade"
+        },
+        {
+          "t": 4.6,
+          "type": "pill",
+          "text": "MANAGE > FREE UP SPACE",
+          "y": 860,
+          "size": 54,
+          "anim": "fade",
+          "color": "yellow"
+        },
+        {
+          "t": 5.4,
+          "type": "sticker",
+          "text": "XBOX SUGGESTS WHAT TO CUT",
+          "y": 1010,
+          "size": 46,
+          "color": "green",
+          "angle": -4
+        }
+      ]
+    },
+    {
+      "t0": 8.6,
+      "t1": 13.6,
+      "kind": "text",
+      "bg": {
+        "path": "press/xbox/xsx_ports_portrait.jpg",
+        "credit": "IMAGE: MICROSOFT",
+        "mode": "full",
+        "dim": 0.6,
+        "focus_x": 0.5
+      },
+      "items": [
+        {
+          "t": 8.65,
+          "type": "num",
+          "text": "2",
+          "y": 390
+        },
+        {
+          "t": 8.7,
+          "type": "white",
+          "text": "ADD A USB DRIVE",
+          "y": 560,
+          "size": 110,
+          "anim": "fade"
+        },
+        {
+          "t": 9.3,
+          "type": "pill",
+          "text": "128 GB OR MORE",
+          "y": 750,
+          "size": 54,
+          "anim": "fade"
+        },
+        {
+          "t": 9.7,
+          "type": "pill",
+          "text": "USB 3.0 OR 3.1",
+          "y": 860,
+          "size": 54,
+          "anim": "fade",
+          "color": "yellow"
+        },
+        {
+          "t": 10.6,
+          "type": "sticker",
+          "text": "XBOX ONE GAMES PLAY FROM IT",
+          "y": 1000,
+          "size": 44,
+          "color": "green",
+          "angle": -3
+        }
+      ]
+    },
+    {
+      "t0": 13.6,
+      "t1": 18.8,
+      "kind": "text",
+      "bg": {
+        "path": "press/xbox/xsx_console_portrait.jpg",
+        "credit": "IMAGE: MICROSOFT",
+        "mode": "full",
+        "dim": 0.6,
+        "focus_x": 0.5
+      },
+      "items": [
+        {
+          "t": 13.65,
+          "type": "num",
+          "text": "3",
+          "y": 390
+        },
+        {
+          "t": 13.7,
+          "type": "white",
+          "text": "MOVE",
+          "y": 545,
+          "size": 130,
+          "anim": "fade"
+        },
+        {
+          "t": 13.9,
+          "type": "yellow",
+          "text": "YOUR GAMES",
+          "y": 690,
+          "size": 130,
+          "anim": "fade"
+        },
+        {
+          "t": 14.6,
+          "type": "pill",
+          "text": "MANAGE GAME AND ADD-ONS",
+          "y": 860,
+          "size": 50,
+          "anim": "fade"
+        },
+        {
+          "t": 15.0,
+          "type": "pill",
+          "text": "MOVE OR COPY",
+          "y": 970,
+          "size": 50,
+          "anim": "fade",
+          "color": "yellow"
+        },
+        {
+          "t": 15.8,
+          "type": "sticker",
+          "text": "PICK THE USB DRIVE",
+          "y": 1100,
+          "size": 46,
+          "color": "green",
+          "angle": -3
+        }
+      ]
+    },
+    {
+      "t0": 18.8,
+      "t1": 99,
+      "kind": "text",
+      "bg": {
+        "path": "press/xbox/xsx_console_portrait.jpg",
+        "credit": "IMAGE: MICROSOFT",
+        "mode": "full",
+        "dim": 0.6,
+        "focus_x": 0.5
+      },
+      "items": [
+        {
+          "t": 18.85,
+          "type": "pill",
+          "text": "THE PART PEOPLE MISS",
+          "y": 425,
+          "size": 50,
+          "color": "yellow"
+        },
+        {
+          "t": 19.0,
+          "type": "white",
+          "text": "SERIES X|S GAMES",
+          "y": 560,
+          "size": 110,
+          "anim": "fade"
+        },
+        {
+          "t": 19.4,
+          "type": "yellow",
+          "text": "WON'T RUN FROM USB",
+          "y": 705,
+          "size": 105,
+          "anim": "fade"
+        },
+        {
+          "t": 20.3,
+          "type": "pill",
+          "text": "PARK THEM THERE",
+          "y": 870,
+          "size": 50
+        },
+        {
+          "t": 20.8,
+          "type": "pill",
+          "text": "MOVE BACK TO PLAY",
+          "y": 980,
+          "size": 50,
+          "color": "yellow"
+        },
+        {
+          "t": 21.6,
+          "type": "sticker",
+          "text": "NO REDOWNLOAD NEEDED",
+          "y": 1110,
+          "size": 48,
+          "color": "green",
+          "angle": -3
+        }
+      ]
+    }
+  ]
+}
