@@ -1,0 +1,13 @@
+# Backup reels (voiceless fillers)
+
+Tyler, Dec 14: "I need you to be running regardless. We can't miss days and expect success. Putting out something is better than nothing." He approved filling empty days automatically from QA-PASSED reels below. Voiced recordings always take priority.
+
+One line per reel: slug | status. Status is QA-PASSED (can be scheduled), NEEDS-QA (never schedule), or USED <date>.
+
+- 2026-12-12-ps5-3d-audio | USED 2026-12-14
+- 2026-12-12-switch2-stick-drift-fix | USED 2026-12-15
+- 2026-12-13-switch2-parental-controls | USED 2026-12-16
+- 2026-12-14-xbox-storage-fix | USED 2026-12-17
+- 2026-12-15-ps5-controller-rest-mode-charging | NEEDS-QA
+- 2026-12-16-ps4-to-ps5-transfer | NEEDS-QA
+- 2026-12-09-switch2-system-transfer | NEEDS-QA
