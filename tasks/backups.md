@@ -8,6 +8,6 @@ One line per reel: slug | status. Status is QA-PASSED (can be scheduled), NEEDS-
 - 2026-12-12-switch2-stick-drift-fix | USED 2026-12-15
 - 2026-12-13-switch2-parental-controls | USED 2026-12-16
 - 2026-12-14-xbox-storage-fix | USED 2026-12-17
-- 2026-12-15-ps5-controller-rest-mode-charging | NEEDS-QA
-- 2026-12-16-ps4-to-ps5-transfer | NEEDS-QA
-- 2026-12-09-switch2-system-transfer | NEEDS-QA
+- 2026-12-15-ps5-controller-rest-mode-charging | QA-PASSED
+- 2026-12-16-ps4-to-ps5-transfer | QA-PASSED (use by Dec 24: Christmas wording)
+- 2026-12-09-switch2-system-transfer | QA-PASSED
