@@ -1,0 +1,319 @@
+{
+  "vo": "assets/silent-0.3s.wav",
+  "tag": "PS5",
+  "tail": 24.0,
+  "calm": true,
+  "music": "/mnt/user-data/uploads/Music/Falls_Endless_Adventures_instrumental_2_56.mp3",
+  "music_note": "Falls, Endless Adventures (instrumental), from ~/mygamerfeed/Music; about 112 BPM; not on the claimed list (used on earlier reels); offset 131 s is the steadiest 27 s window",
+  "music_offset": 131.0,
+  "seed": 163,
+  "sources": [
+    "https://www.playstation.com/en-us/support/hardware/transfer-games-saved-data-ps4-ps5/"
+  ],
+  "cover": {
+    "l1": "NEW PS5 FOR",
+    "l2": "CHRISTMAS?",
+    "stamp": "MOVE YOUR PS4 SAVES FIRST",
+    "stamp_color": "red",
+    "pose": "merch_shocked",
+    "bg": {
+      "path": "press/playstation/prism-collection-controllers-xf-background-desktop-01-en-12oct26.jpg",
+      "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
+      "focus_x": 0.78
+    },
+    "stamp_size": 46
+  },
+  "scenes": [
+    {
+      "t0": 0.0,
+      "t1": 3.4,
+      "kind": "text",
+      "bg": {
+        "path": "press/playstation/prism-collection-controllers-xf-background-desktop-01-en-12oct26.jpg",
+        "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
+        "mode": "full",
+        "dim": 0.3,
+        "focus_x": 0.78
+      },
+      "items": [
+        {
+          "t": 0.2,
+          "type": "white",
+          "text": "NEW PS5 FOR",
+          "y": 395,
+          "size": 120,
+          "anim": "hold"
+        },
+        {
+          "t": 0.2,
+          "type": "yellow",
+          "text": "CHRISTMAS?",
+          "y": 540,
+          "size": 130,
+          "anim": "hold"
+        },
+        {
+          "t": 0.2,
+          "type": "sticker",
+          "text": "MOVE YOUR PS4 SAVES FIRST",
+          "y": 665,
+          "size": 46,
+          "color": "red",
+          "angle": -5,
+          "anim": "hold"
+        },
+        {
+          "t": 0.7,
+          "type": "pill",
+          "text": "BEFORE YOU PLAY",
+          "y": 810,
+          "size": 52,
+          "anim": "fade"
+        },
+        {
+          "t": 0.2,
+          "type": "img",
+          "y": 1290,
+          "path": "poses/mgf_pose_merch_shocked_cutout.png",
+          "h": 640,
+          "anim": "hold"
+        }
+      ]
+    },
+    {
+      "t0": 3.4,
+      "t1": 8.6,
+      "kind": "text",
+      "bg": {
+        "path": "press/playstation/ps5-dualsense-grey-gradient-background-block-desktop-01-en-30aug23.jpg",
+        "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
+        "mode": "full",
+        "dim": 0.6,
+        "focus_x": 0.5
+      },
+      "items": [
+        {
+          "t": 3.45,
+          "type": "num",
+          "text": "1",
+          "y": 390
+        },
+        {
+          "t": 3.5,
+          "type": "white",
+          "text": "PREP THE PS4",
+          "y": 560,
+          "size": 115,
+          "anim": "fade"
+        },
+        {
+          "t": 4.2,
+          "type": "pill",
+          "text": "SAME ACCOUNT ON BOTH",
+          "y": 750,
+          "size": 54,
+          "anim": "fade"
+        },
+        {
+          "t": 4.6,
+          "type": "pill",
+          "text": "UPDATE + SYNC TROPHIES",
+          "y": 860,
+          "size": 54,
+          "anim": "fade",
+          "color": "yellow"
+        },
+        {
+          "t": 5.4,
+          "type": "sticker",
+          "text": "DO THIS ON THE PS4 FIRST",
+          "y": 1000,
+          "size": 44,
+          "color": "green",
+          "angle": -3
+        }
+      ]
+    },
+    {
+      "t0": 8.6,
+      "t1": 13.6,
+      "kind": "text",
+      "bg": {
+        "path": "press/playstation/dualsense-adaptive-triggers-image-block-01-en-30aug23.jpg",
+        "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
+        "mode": "full",
+        "dim": 0.62,
+        "focus_x": 0.5
+      },
+      "items": [
+        {
+          "t": 8.65,
+          "type": "num",
+          "text": "2",
+          "y": 390
+        },
+        {
+          "t": 8.7,
+          "type": "white",
+          "text": "SAME NETWORK",
+          "y": 560,
+          "size": 115,
+          "anim": "fade"
+        },
+        {
+          "t": 9.3,
+          "type": "pill",
+          "text": "WI-FI WORKS",
+          "y": 750,
+          "size": 54,
+          "anim": "fade"
+        },
+        {
+          "t": 9.7,
+          "type": "pill",
+          "text": "LAN CABLE IS FASTER",
+          "y": 860,
+          "size": 54,
+          "anim": "fade",
+          "color": "yellow"
+        },
+        {
+          "t": 10.5,
+          "type": "sticker",
+          "text": "THE PS4 DOESN'T NEED A TV",
+          "y": 1000,
+          "size": 44,
+          "color": "green",
+          "angle": -3
+        }
+      ]
+    },
+    {
+      "t0": 13.6,
+      "t1": 18.8,
+      "kind": "text",
+      "bg": {
+        "path": "press/playstation/prism-collection-controllers-xf-background-desktop-01-en-12oct26.jpg",
+        "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
+        "mode": "full",
+        "dim": 0.62,
+        "focus_x": 0.78
+      },
+      "items": [
+        {
+          "t": 13.65,
+          "type": "num",
+          "text": "3",
+          "y": 390
+        },
+        {
+          "t": 13.7,
+          "type": "white",
+          "text": "ON THE PS5",
+          "y": 545,
+          "size": 125,
+          "anim": "fade"
+        },
+        {
+          "t": 13.9,
+          "type": "yellow",
+          "text": "SETTINGS > SYSTEM",
+          "y": 690,
+          "size": 100,
+          "anim": "fade"
+        },
+        {
+          "t": 14.6,
+          "type": "pill",
+          "text": "SYSTEM SOFTWARE",
+          "y": 860,
+          "size": 54,
+          "anim": "fade"
+        },
+        {
+          "t": 15.0,
+          "type": "pill",
+          "text": "DATA TRANSFER",
+          "y": 970,
+          "size": 54,
+          "anim": "fade",
+          "color": "yellow"
+        },
+        {
+          "t": 15.8,
+          "type": "sticker",
+          "text": "OR DO IT DURING SETUP",
+          "y": 1100,
+          "size": 44,
+          "color": "green",
+          "angle": -3
+        }
+      ]
+    },
+    {
+      "t0": 18.8,
+      "t1": 99,
+      "kind": "text",
+      "bg": {
+        "path": "press/playstation/ps5-dualsense-grey-gradient-background-block-desktop-01-en-30aug23.jpg",
+        "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
+        "mode": "full",
+        "dim": 0.62,
+        "focus_x": 0.5
+      },
+      "items": [
+        {
+          "t": 18.85,
+          "type": "pill",
+          "text": "THE PART PEOPLE MISS",
+          "y": 425,
+          "size": 50,
+          "anim": "fade",
+          "color": "yellow"
+        },
+        {
+          "t": 19.0,
+          "type": "white",
+          "text": "DON'T TURN",
+          "y": 560,
+          "size": 115,
+          "anim": "fade"
+        },
+        {
+          "t": 19.4,
+          "type": "yellow",
+          "text": "EITHER ONE OFF",
+          "y": 705,
+          "size": 110,
+          "anim": "fade"
+        },
+        {
+          "t": 20.3,
+          "type": "pill",
+          "text": "DATA CAN BE LOST",
+          "y": 870,
+          "size": 52,
+          "anim": "fade"
+        },
+        {
+          "t": 20.8,
+          "type": "pill",
+          "text": "THE PS5 RESTARTS ITSELF",
+          "y": 980,
+          "size": 50,
+          "anim": "fade",
+          "color": "yellow"
+        },
+        {
+          "t": 21.6,
+          "type": "sticker",
+          "text": "THAT'S NORMAL, LET IT RUN",
+          "y": 1110,
+          "size": 44,
+          "color": "green",
+          "angle": -3
+        }
+      ]
+    }
+  ]
+}

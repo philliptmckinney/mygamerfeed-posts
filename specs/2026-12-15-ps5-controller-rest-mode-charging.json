@@ -1,0 +1,318 @@
+{
+  "vo": "assets/silent-0.3s.wav",
+  "tag": "PS5",
+  "tail": 24.0,
+  "calm": true,
+  "music": "/mnt/user-data/uploads/Music/Nu_Alkemi_t_Within_A_Dream_background_vocals_3_12.mp3",
+  "music_note": "Nu Alkemi t, Within A Dream (background vocals), from ~/mygamerfeed/Music; about 123 BPM; not on the claimed list and not used on any earlier reel; offset 133 s is the steadiest 27 s window (no gaps)",
+  "music_offset": 133.0,
+  "seed": 151,
+  "sources": [
+    "https://www.playstation.com/en-us/support/hardware/charge-rest-mode/",
+    "https://www.playstation.com/en-us/support/hardware/power-saving/"
+  ],
+  "cover": {
+    "l1": "PS5 CONTROLLER",
+    "l2": "DEAD AGAIN?",
+    "stamp": "CHARGE IT WHILE YOU SLEEP",
+    "stamp_color": "red",
+    "pose": "merch_shocked",
+    "bg": {
+      "path": "press/playstation/prism-collection-controllers-xf-background-desktop-01-en-12oct26.jpg",
+      "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
+      "focus_x": 0.78
+    },
+    "stamp_size": 46
+  },
+  "scenes": [
+    {
+      "t0": 0.0,
+      "t1": 3.4,
+      "kind": "text",
+      "bg": {
+        "path": "press/playstation/prism-collection-controllers-xf-background-desktop-01-en-12oct26.jpg",
+        "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
+        "mode": "full",
+        "dim": 0.3,
+        "focus_x": 0.78
+      },
+      "items": [
+        {
+          "t": 0.2,
+          "type": "white",
+          "text": "PS5 CONTROLLER",
+          "y": 395,
+          "size": 120,
+          "anim": "hold"
+        },
+        {
+          "t": 0.2,
+          "type": "yellow",
+          "text": "DEAD AGAIN?",
+          "y": 540,
+          "size": 110,
+          "anim": "hold"
+        },
+        {
+          "t": 0.2,
+          "type": "sticker",
+          "text": "CHARGE IT WHILE YOU SLEEP",
+          "y": 665,
+          "size": 46,
+          "color": "red",
+          "angle": -5,
+          "anim": "hold"
+        },
+        {
+          "t": 0.7,
+          "type": "pill",
+          "text": "BEFORE YOU PLAY",
+          "y": 810,
+          "size": 52,
+          "anim": "fade"
+        },
+        {
+          "t": 0.2,
+          "type": "img",
+          "y": 1290,
+          "path": "poses/mgf_pose_merch_shocked_cutout.png",
+          "h": 640,
+          "anim": "hold"
+        }
+      ]
+    },
+    {
+      "t0": 3.4,
+      "t1": 8.6,
+      "kind": "text",
+      "bg": {
+        "path": "press/playstation/dualsense-adaptive-triggers-image-block-01-en-30aug23.jpg",
+        "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
+        "mode": "full",
+        "dim": 0.62,
+        "focus_x": 0.5
+      },
+      "items": [
+        {
+          "t": 3.45,
+          "type": "num",
+          "text": "1",
+          "y": 390
+        },
+        {
+          "t": 3.5,
+          "type": "white",
+          "text": "REST MODE POWER",
+          "y": 560,
+          "size": 100,
+          "anim": "fade"
+        },
+        {
+          "t": 4.2,
+          "type": "pill",
+          "text": "SETTINGS > SYSTEM",
+          "y": 750,
+          "size": 54,
+          "anim": "fade"
+        },
+        {
+          "t": 4.6,
+          "type": "pill",
+          "text": "POWER SAVING",
+          "y": 860,
+          "size": 54,
+          "anim": "fade",
+          "color": "yellow"
+        },
+        {
+          "t": 5.0,
+          "type": "pill",
+          "text": "FEATURES AVAILABLE",
+          "y": 960,
+          "size": 54,
+          "anim": "fade"
+        },
+        {
+          "t": 5.4,
+          "type": "sticker",
+          "text": "IN REST MODE",
+          "y": 1080,
+          "size": 54,
+          "color": "green",
+          "angle": -3
+        }
+      ]
+    },
+    {
+      "t0": 8.6,
+      "t1": 13.6,
+      "kind": "text",
+      "bg": {
+        "path": "press/playstation/ps5-dualsense-grey-gradient-background-block-desktop-01-en-30aug23.jpg",
+        "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
+        "mode": "full",
+        "dim": 0.6,
+        "focus_x": 0.5
+      },
+      "items": [
+        {
+          "t": 8.65,
+          "type": "num",
+          "text": "2",
+          "y": 390
+        },
+        {
+          "t": 8.7,
+          "type": "white",
+          "text": "SUPPLY POWER",
+          "y": 545,
+          "size": 120,
+          "anim": "fade"
+        },
+        {
+          "t": 8.9,
+          "type": "yellow",
+          "text": "TO USB PORTS",
+          "y": 690,
+          "size": 115,
+          "anim": "fade"
+        },
+        {
+          "t": 9.6,
+          "type": "pill",
+          "text": "ALWAYS OR 3 HOURS",
+          "y": 860,
+          "size": 54,
+          "anim": "fade"
+        },
+        {
+          "t": 10.4,
+          "type": "sticker",
+          "text": "CFI-2000 MODELS: ADAPTIVE",
+          "y": 1000,
+          "size": 44,
+          "color": "green",
+          "angle": -3
+        }
+      ]
+    },
+    {
+      "t0": 13.6,
+      "t1": 18.8,
+      "kind": "text",
+      "bg": {
+        "path": "press/playstation/dualsense-adaptive-triggers-image-block-01-en-30aug23.jpg",
+        "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
+        "mode": "full",
+        "dim": 0.62,
+        "focus_x": 0.5
+      },
+      "items": [
+        {
+          "t": 13.65,
+          "type": "num",
+          "text": "3",
+          "y": 390
+        },
+        {
+          "t": 13.7,
+          "type": "white",
+          "text": "PLUG IN",
+          "y": 545,
+          "size": 130,
+          "anim": "fade"
+        },
+        {
+          "t": 13.9,
+          "type": "yellow",
+          "text": "THEN REST MODE",
+          "y": 690,
+          "size": 110,
+          "anim": "fade"
+        },
+        {
+          "t": 14.6,
+          "type": "pill",
+          "text": "USE THE USB CABLE",
+          "y": 860,
+          "size": 54,
+          "anim": "fade"
+        },
+        {
+          "t": 15.4,
+          "type": "sticker",
+          "text": "CHARGES WHILE IT RESTS",
+          "y": 1000,
+          "size": 50,
+          "color": "green",
+          "angle": -3
+        }
+      ]
+    },
+    {
+      "t0": 18.8,
+      "t1": 99,
+      "kind": "text",
+      "bg": {
+        "path": "press/playstation/prism-collection-controllers-xf-background-desktop-01-en-12oct26.jpg",
+        "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
+        "mode": "full",
+        "dim": 0.62,
+        "focus_x": 0.78
+      },
+      "items": [
+        {
+          "t": 18.85,
+          "type": "pill",
+          "text": "HOW TO TELL IT'S WORKING",
+          "y": 425,
+          "size": 50,
+          "anim": "fade",
+          "color": "yellow"
+        },
+        {
+          "t": 19.0,
+          "type": "white",
+          "text": "SLOW ORANGE BLINK",
+          "y": 560,
+          "size": 100,
+          "anim": "fade"
+        },
+        {
+          "t": 19.4,
+          "type": "yellow",
+          "text": "= CHARGING",
+          "y": 705,
+          "size": 110,
+          "anim": "fade"
+        },
+        {
+          "t": 20.3,
+          "type": "pill",
+          "text": "LIGHT OFF = FULL",
+          "y": 870,
+          "size": 54,
+          "anim": "fade"
+        },
+        {
+          "t": 21.0,
+          "type": "pill",
+          "text": "CHECK BATTERY:",
+          "y": 975,
+          "size": 50,
+          "anim": "fade",
+          "color": "yellow"
+        },
+        {
+          "t": 21.4,
+          "type": "sticker",
+          "text": "CONTROL CENTER > ACCESSORIES",
+          "y": 1090,
+          "size": 46,
+          "color": "green",
+          "angle": -3
+        }
+      ]
+    }
+  ]
+}
