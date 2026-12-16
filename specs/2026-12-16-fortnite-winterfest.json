@@ -1,0 +1,287 @@
+{
+ "music": "/mnt/user-data/uploads/Music/Matt_Wigton_Good_Times_instrumental_4_00.mp3",
+ "music_offset": 40.0,
+ "tag": "FORTNITE",
+ "tail": 1.1,
+ "seed": 81,
+ "cover": {
+  "l1": "FORTNITE WINTERFEST",
+  "l2": "STARTS TOMORROW",
+  "stamp": "FREE PRESENTS",
+  "stamp_color": "red",
+  "pose": "merch_laughing",
+  "bg": {
+   "path": "press/fortnite/epic_out_of_time_6.jpg",
+   "credit": "IMAGE: EPIC GAMES",
+   "focus_x": 0.5
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 5.2,
+   "kind": "text",
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_6.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.45,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "FORTNITE WINTERFEST",
+     "y": 380,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "text": "STARTS TOMORROW",
+     "y": 500,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "text": "DEC 17",
+     "y": 640,
+     "color": "red",
+     "angle": -5,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_laughing_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    },
+    {
+     "t": 3.4,
+     "type": "pill",
+     "text": "FREE PRESENTS ARE BACK",
+     "y": 790
+    }
+   ]
+  },
+  {
+   "t0": 5.2,
+   "t1": 9.0,
+   "kind": "text",
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_2.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 5.3,
+     "type": "white",
+     "text": "EPIC MADE IT OFFICIAL",
+     "y": 420
+    },
+    {
+     "t": 7.5,
+     "type": "yellow",
+     "text": "RUNS TO JAN 8",
+     "y": 550
+    }
+   ]
+  },
+  {
+   "t0": 9.0,
+   "t1": 12.6,
+   "kind": "text",
+   "bg": {
+    "path": "press/fortnite/crop_5.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 9.1,
+     "type": "white",
+     "text": "WINTERFEST CABIN",
+     "y": 420
+    },
+    {
+     "t": 10.9,
+     "type": "yellow",
+     "text": "1 FREE PRESENT A DAY",
+     "y": 550
+    }
+   ]
+  },
+  {
+   "t0": 12.6,
+   "t1": 20.5,
+   "kind": "text",
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_5.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 12.7,
+     "type": "white",
+     "text": "HOW MANY PRESENTS?",
+     "y": 400
+    },
+    {
+     "t": 15.2,
+     "type": "pill",
+     "text": "LEAK: 11 ITEMS",
+     "y": 540
+    },
+    {
+     "t": 17.4,
+     "type": "pill",
+     "text": "INCLUDING 2 OUTFITS",
+     "y": 640
+    },
+    {
+     "t": 19.4,
+     "type": "sticker",
+     "text": "UNCONFIRMED",
+     "y": 780,
+     "color": "red",
+     "angle": -4
+    }
+   ]
+  },
+  {
+   "t0": 20.5,
+   "t1": 23.7,
+   "kind": "text",
+   "bg": {
+    "path": "press/fortnite/crop_7.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 20.6,
+     "type": "white",
+     "text": "START TIME?",
+     "y": 420
+    },
+    {
+     "t": 21.5,
+     "type": "yellow",
+     "text": "NOT ANNOUNCED",
+     "y": 550
+    },
+    {
+     "t": 22.5,
+     "type": "pill",
+     "text": "CHECK THE GAME TOMORROW",
+     "y": 680
+    }
+   ]
+  },
+  {
+   "t0": 23.7,
+   "t1": 26.0,
+   "kind": "text",
+   "bg": {
+    "path": "press/fortnite/crop_2.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 23.75,
+     "type": "white",
+     "text": "SEND THIS",
+     "y": 450
+    },
+    {
+     "t": 24.6,
+     "type": "yellow",
+     "text": "TO YOUR SQUAD",
+     "y": 580
+    }
+   ]
+  },
+  {
+   "t0": 26.0,
+   "t1": 32.1,
+   "kind": "text",
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_7.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 26.1,
+     "type": "white",
+     "text": "THE MOVE",
+     "y": 400
+    },
+    {
+     "t": 28.7,
+     "type": "yellow",
+     "text": "LOG IN EVERY DAY",
+     "y": 530
+    },
+    {
+     "t": 29.8,
+     "type": "pill",
+     "text": "FROM DEC 17",
+     "y": 660
+    },
+    {
+     "t": 30.9,
+     "type": "pill",
+     "text": "EVEN IF YOU DON'T PLAY",
+     "y": 760
+    }
+   ]
+  },
+  {
+   "t0": 32.1,
+   "t1": 99,
+   "kind": "text",
+   "bg": {
+    "path": "press/fortnite/epic_out_of_time_6.jpg",
+    "credit": "IMAGE: EPIC GAMES",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 32.2,
+     "type": "white",
+     "text": "SUBSCRIBE",
+     "y": 450
+    },
+    {
+     "t": 32.9,
+     "type": "yellow",
+     "text": "SEE WHAT'S INSIDE",
+     "y": 580
+    }
+   ]
+  }
+ ],
+ "vo": "reels/vo/2026-12-16-fortnite-winterfest.wav"
+}
