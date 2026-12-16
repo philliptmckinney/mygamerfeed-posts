@@ -117,6 +117,14 @@
      "type": "yellow",
      "text": "1 FREE PRESENT A DAY",
      "y": 550
+    },
+    {
+     "t": 11.4,
+     "type": "sticker",
+     "text": "LEAKED",
+     "y": 690,
+     "color": "red",
+     "angle": -4
     }
    ]
   },
