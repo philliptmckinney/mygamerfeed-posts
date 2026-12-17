@@ -1,0 +1,259 @@
+{
+ "music": "/mnt/user-data/uploads/Music/Matt_Wigton_Good_Times_instrumental_4_00.mp3",
+ "music_offset": 150.0,
+ "tag": "STEAM",
+ "tail": 1.1,
+ "seed": 71,
+ "cover": {
+  "l1": "STEAM WINTER SALE",
+  "l2": "IS LIVE",
+  "stamp": "TO JAN 4",
+  "stamp_color": "red",
+  "pose": "merch_point",
+  "bg": {
+   "path": "press/steam/winter_sale_2026_9x16.jpg",
+   "credit": "IMAGE: VALVE",
+   "focus_x": 0.5
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 4.4,
+   "kind": "text",
+   "bg": {
+    "path": "press/steam/winter_sale_2026_9x16.jpg",
+    "credit": "IMAGE: VALVE",
+    "mode": "full",
+    "dim": 0.3,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "y": 380,
+     "text": "STEAM WINTER SALE",
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "y": 500,
+     "text": "RUNS TO JAN 4",
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "y": 640,
+     "text": "LIVE NOW",
+     "color": "red",
+     "angle": -5,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_point_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    }
+   ]
+  },
+  {
+   "t0": 4.4,
+   "t1": 10.4,
+   "kind": "text",
+   "bg": {
+    "path": "press/steam/winter_sale_2026_9x16.jpg",
+    "credit": "IMAGE: VALVE",
+    "mode": "full",
+    "dim": 0.45,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 4.5,
+     "type": "white",
+     "y": 380,
+     "text": "STARTED 10 AM PT"
+    },
+    {
+     "t": 6.2,
+     "type": "pill",
+     "y": 500,
+     "text": "NOON CENTRAL"
+    },
+    {
+     "t": 7.4,
+     "type": "yellow",
+     "y": 610,
+     "text": "VOTE IN THE STEAM AWARDS"
+    }
+   ]
+  },
+  {
+   "t0": 10.4,
+   "t1": 15.2,
+   "kind": "text",
+   "bg": {
+    "path": "press/steam/winter_sale_2026_9x16.jpg",
+    "credit": "IMAGE: VALVE",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 10.5,
+     "type": "white",
+     "y": 380,
+     "text": "NOT THE ONLY SALE"
+    },
+    {
+     "t": 11.8,
+     "type": "yellow",
+     "y": 500,
+     "text": "EPIC GAMES STORE"
+    },
+    {
+     "t": 13.6,
+     "type": "pill",
+     "y": 620,
+     "text": "HOLIDAY SALE TO JAN 7"
+    }
+   ]
+  },
+  {
+   "t0": 15.2,
+   "t1": 26.4,
+   "kind": "text",
+   "bg": {
+    "path": "press/switch2/ns2_handheld_float_9x16.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 15.3,
+     "type": "white",
+     "y": 380,
+     "text": "NINTENDO PLAY THE HITS"
+    },
+    {
+     "t": 17.7,
+     "type": "pill",
+     "y": 500,
+     "text": "DEC 21 TO JAN 3"
+    },
+    {
+     "t": 21.6,
+     "type": "yellow",
+     "y": 610,
+     "text": "$499.99 SWITCH 2 BUNDLE"
+    },
+    {
+     "t": 25.2,
+     "type": "pill",
+     "y": 730,
+     "text": "ENDS SATURDAY"
+    }
+   ]
+  },
+  {
+   "t0": 26.4,
+   "t1": 29.2,
+   "kind": "text",
+   "bg": {
+    "path": "press/steam/winter_sale_2026_9x16.jpg",
+    "credit": "IMAGE: VALVE",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 26.45,
+     "type": "white",
+     "y": 400,
+     "text": "SEND THIS"
+    },
+    {
+     "t": 27.0,
+     "type": "yellow",
+     "y": 530,
+     "text": "TO THE FRIEND WITH"
+    },
+    {
+     "t": 27.5,
+     "type": "pill",
+     "y": 640,
+     "text": "200 GAMES IN THEIR BACKLOG"
+    }
+   ]
+  },
+  {
+   "t0": 29.2,
+   "t1": 35.4,
+   "kind": "text",
+   "bg": {
+    "path": "press/steam/winter_sale_2026_9x16.jpg",
+    "credit": "IMAGE: VALVE",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 29.3,
+     "type": "white",
+     "y": 380,
+     "text": "MY ADVICE"
+    },
+    {
+     "t": 30.9,
+     "type": "yellow",
+     "y": 500,
+     "text": "WRITE DOWN 3 GAMES"
+    },
+    {
+     "t": 33.4,
+     "type": "pill",
+     "y": 620,
+     "text": "ONLY BUY THOSE"
+    }
+   ]
+  },
+  {
+   "t0": 35.4,
+   "t1": 99,
+   "kind": "text",
+   "bg": {
+    "path": "press/steam/winter_sale_2026_9x16.jpg",
+    "credit": "IMAGE: VALVE",
+    "mode": "full",
+    "dim": 0.45,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 35.5,
+     "type": "white",
+     "y": 450,
+     "text": "SUBSCRIBE"
+    },
+    {
+     "t": 36.2,
+     "type": "yellow",
+     "y": 580,
+     "text": "THIS WEEK'S BEST DEALS"
+    }
+   ]
+  }
+ ],
+ "vo": "reels/vo/2026-12-19-steam-winter-sale.wav"
+}

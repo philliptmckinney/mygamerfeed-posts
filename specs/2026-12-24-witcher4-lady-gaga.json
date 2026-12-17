@@ -1,0 +1,325 @@
+{
+ "music": "/mnt/user-data/uploads/Music/Nu_Alkemi_t_Within_A_Dream_background_vocals_3_12.mp3",
+ "music_offset": 30.0,
+ "tag": "WITCHER 4",
+ "tail": 1.1,
+ "seed": 61,
+ "cover": {
+  "l1": "LADY GAGA IS IN",
+  "l2": "THE WITCHER 4",
+  "stamp": "MONSTROUS SECRET",
+  "stamp_color": "red",
+  "pose": "merch_shocked",
+  "bg": {
+   "path": "press/witcher4/lynx_eyes.jpg",
+   "credit": "IMAGE: CD PROJEKT RED",
+   "focus_x": 0.5
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 4.6,
+   "kind": "text",
+   "bg": {
+    "path": "press/witcher4/lynx_eyes.jpg",
+    "credit": "IMAGE: CD PROJEKT RED",
+    "mode": "full",
+    "dim": 0.25,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "y": 380,
+     "text": "LADY GAGA IS IN",
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "y": 500,
+     "text": "THE WITCHER 4",
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "y": 640,
+     "text": "A MONSTROUS SECRET",
+     "color": "red",
+     "angle": -5,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_shocked_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    }
+   ]
+  },
+  {
+   "t0": 4.6,
+   "t1": 10.8,
+   "kind": "text",
+   "bg": {
+    "path": "press/witcher4/wolf_full.jpg",
+    "credit": "IMAGE: CD PROJEKT RED",
+    "mode": "full",
+    "dim": 0.3,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 4.7,
+     "type": "white",
+     "y": 400,
+     "text": "NEW TRAILER AT THE GAME AWARDS"
+    },
+    {
+     "t": 8.0,
+     "type": "yellow",
+     "y": 530,
+     "text": "WON MOST ANTICIPATED"
+    }
+   ]
+  },
+  {
+   "t0": 10.8,
+   "t1": 15.0,
+   "kind": "text",
+   "bg": {
+    "path": "press/witcher4/lynx_full.jpg",
+    "credit": "IMAGE: CD PROJEKT RED",
+    "mode": "full",
+    "dim": 0.3,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 10.9,
+     "type": "white",
+     "y": 380,
+     "text": "GAGA PLAYS"
+    },
+    {
+     "t": 11.2,
+     "type": "yellow",
+     "y": 500,
+     "text": "AURELIA VANDERHOFF"
+    },
+    {
+     "t": 12.8,
+     "type": "pill",
+     "y": 630,
+     "text": "NILFGAARDIAN GOVERNOR OF CINTRA"
+    }
+   ]
+  },
+  {
+   "t0": 15.0,
+   "t1": 18.3,
+   "kind": "text",
+   "bg": {
+    "path": "press/witcher4/lynx_eyes.jpg",
+    "credit": "IMAGE: CD PROJEKT RED",
+    "mode": "full",
+    "dim": 0.35,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 15.1,
+     "type": "white",
+     "y": 400,
+     "text": "MATTHEW LEWIS"
+    },
+    {
+     "t": 16.0,
+     "type": "pill",
+     "y": 530,
+     "text": "KING TANKRED THYSSEN OF KOVIR"
+    }
+   ]
+  },
+  {
+   "t0": 18.3,
+   "t1": 22.5,
+   "kind": "text",
+   "bg": {
+    "path": "press/witcher4/wolf_full.jpg",
+    "credit": "IMAGE: CD PROJEKT RED",
+    "mode": "full",
+    "dim": 0.3,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 18.4,
+     "type": "white",
+     "y": 400,
+     "text": "TRAVIS FIMMEL"
+    },
+    {
+     "t": 20.3,
+     "type": "pill",
+     "y": 530,
+     "text": "ZAYIN, A GRIFFIN SCHOOL WITCHER"
+    }
+   ]
+  },
+  {
+   "t0": 22.5,
+   "t1": 26.6,
+   "kind": "text",
+   "bg": {
+    "path": "press/witcher4/lynx_full.jpg",
+    "credit": "IMAGE: CD PROJEKT RED",
+    "mode": "full",
+    "dim": 0.3,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 22.6,
+     "type": "white",
+     "y": 380,
+     "text": "GERALT IS BACK"
+    },
+    {
+     "t": 23.4,
+     "type": "yellow",
+     "y": 500,
+     "text": "TO GUIDE CIRI"
+    },
+    {
+     "t": 24.7,
+     "type": "pill",
+     "y": 630,
+     "text": "CIRI'S THE LEAD THIS TIME"
+    }
+   ]
+  },
+  {
+   "t0": 26.6,
+   "t1": 33.7,
+   "kind": "text",
+   "bg": {
+    "path": "press/witcher4/wolf_full.jpg",
+    "credit": "IMAGE: CD PROJEKT RED",
+    "mode": "full",
+    "dim": 0.3,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 26.7,
+     "type": "white",
+     "y": 380,
+     "text": "THE WAIT IS LONG"
+    },
+    {
+     "t": 28.7,
+     "type": "yellow",
+     "y": 500,
+     "text": "TARGETING 2028"
+    },
+    {
+     "t": 30.4,
+     "type": "pill",
+     "y": 630,
+     "text": "PS5 \u00b7 XBOX SERIES X|S \u00b7 PC"
+    }
+   ]
+  },
+  {
+   "t0": 33.7,
+   "t1": 37.0,
+   "kind": "text",
+   "bg": {
+    "path": "press/witcher4/lynx_full.jpg",
+    "credit": "IMAGE: CD PROJEKT RED",
+    "mode": "full",
+    "dim": 0.35,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 33.75,
+     "type": "white",
+     "y": 420,
+     "text": "SEND THIS"
+    },
+    {
+     "t": 34.3,
+     "type": "yellow",
+     "y": 550,
+     "text": "TO THE WITCHER 3 REPLAYER"
+    }
+   ]
+  },
+  {
+   "t0": 37.0,
+   "t1": 39.9,
+   "kind": "text",
+   "bg": {
+    "path": "press/witcher4/lynx_eyes.jpg",
+    "credit": "IMAGE: CD PROJEKT RED",
+    "mode": "full",
+    "dim": 0.25,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 37.1,
+     "type": "white",
+     "y": 380,
+     "text": "WATCH FOR"
+    },
+    {
+     "t": 37.6,
+     "type": "yellow",
+     "y": 500,
+     "text": "GERALT HANDING CIRI"
+    },
+    {
+     "t": 38.6,
+     "type": "pill",
+     "y": 630,
+     "text": "THE LYNX MEDALLION"
+    }
+   ]
+  },
+  {
+   "t0": 39.9,
+   "t1": 99,
+   "kind": "text",
+   "bg": {
+    "path": "press/witcher4/lynx_full.jpg",
+    "credit": "IMAGE: CD PROJEKT RED",
+    "mode": "full",
+    "dim": 0.4,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 40.0,
+     "type": "white",
+     "y": 450,
+     "text": "SUBSCRIBE"
+    },
+    {
+     "t": 40.6,
+     "type": "yellow",
+     "y": 580,
+     "text": "MORE WITCHER NEWS"
+    }
+   ]
+  }
+ ],
+ "vo": "reels/vo/2026-12-24-witcher4-lady-gaga.wav"
+}

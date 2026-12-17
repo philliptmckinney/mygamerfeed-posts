@@ -99,11 +99,11 @@
    "t1": 11.6,
    "kind": "text",
    "bg": {
-    "path": "press/zelda_oot/section_key-upgrades__Ocarina-Adult_FB.jpg",
+    "path": "press/zelda_oot/section_overview__game-keyart-large-up.jpg",
     "credit": "IMAGE: NINTENDO",
     "mode": "full",
-    "dim": 0.5,
-    "focus_x": 0.5
+    "dim": 0.55,
+    "focus_x": 0.6
    },
    "items": [
     {
@@ -233,11 +233,11 @@
    "t1": 31.0,
    "kind": "text",
    "bg": {
-    "path": "press/zelda_oot/section_key-upgrades__Ocarina-Adult_FB.jpg",
+    "path": "press/zelda_oot/screenshot_03.jpg",
     "credit": "IMAGE: NINTENDO",
     "mode": "full",
     "dim": 0.5,
-    "focus_x": 0.5
+    "focus_x": 0.27
    },
    "items": [
     {

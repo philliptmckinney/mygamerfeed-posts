@@ -40,7 +40,7 @@
      "t": 0.2,
      "type": "yellow",
      "y": 500,
-     "text": "TO A 1998 ZELDA GAME",
+     "text": "TO A 1998 ZELDA REMAKE",
      "anim": "hold"
     },
     {
@@ -125,18 +125,18 @@
    "t1": 20.0,
    "kind": "text",
    "bg": {
-    "path": "press/zelda_oot/section_key-upgrades__Ocarina-Adult_FB.jpg",
+    "path": "press/zelda_oot/screenshot_01.jpg",
     "credit": "IMAGE: NINTENDO",
     "mode": "full",
     "dim": 0.5,
-    "focus_x": 0.5
+    "focus_x": 0.3
    },
    "items": [
     {
      "t": 16.7,
      "type": "white",
      "y": 420,
-     "text": "AN N64 GAME"
+     "text": "A REMAKE OF AN N64 GAME"
     },
     {
      "t": 18.6,
@@ -177,11 +177,11 @@
    "t1": 27.6,
    "kind": "text",
    "bg": {
-    "path": "press/zelda_oot/section_key-upgrades__Ocarina-Adult_FB.jpg",
+    "path": "press/zelda_oot/section_overview__game-keyart-large-up.jpg",
     "credit": "IMAGE: NINTENDO",
     "mode": "full",
-    "dim": 0.55,
-    "focus_x": 0.5
+    "dim": 0.6,
+    "focus_x": 0.75
    },
    "items": [
     {
