@@ -1,0 +1,291 @@
+{
+ "music": "/mnt/user-data/uploads/Music/Dr_Delight_Crimson_Circuit_background_vocals_2_28.mp3",
+ "music_offset": 20.0,
+ "tag": "POE 2",
+ "tail": 1.1,
+ "seed": 73,
+ "cover": {
+  "l1": "PATH OF EXILE 2",
+  "l2": "IS FREE NOW",
+  "stamp": "FULL RELEASE",
+  "stamp_color": "red",
+  "pose": "merch_point",
+  "bg": {
+   "path": "press/poe2/hero_9x16.jpg",
+   "credit": "IMAGE: GRINDING GEAR GAMES",
+   "focus_x": 0.5
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 6.1,
+   "kind": "text",
+   "bg": {
+    "path": "press/poe2/hero_9x16.jpg",
+    "credit": "IMAGE: GRINDING GEAR GAMES",
+    "mode": "full",
+    "dim": 0.4,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "y": 380,
+     "text": "PATH OF EXILE 2",
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "y": 500,
+     "text": "IS FREE NOW",
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "y": 640,
+     "text": "PS5 \u00b7 XBOX \u00b7 PC",
+     "color": "red",
+     "angle": -5,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_point_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    }
+   ]
+  },
+  {
+   "t0": 6.1,
+   "t1": 10.9,
+   "kind": "text",
+   "bg": {
+    "path": "press/poe2/hero_face_9x16.jpg",
+    "credit": "IMAGE: GRINDING GEAR GAMES",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 6.2,
+     "type": "white",
+     "y": 400,
+     "text": "LEFT EARLY ACCESS DEC 11"
+    },
+    {
+     "t": 8.6,
+     "type": "pill",
+     "y": 530,
+     "text": "NO EARLY ACCESS PACK NEEDED"
+    }
+   ]
+  },
+  {
+   "t0": 10.9,
+   "t1": 16.9,
+   "kind": "text",
+   "bg": {
+    "path": "press/poe2/hero_9x16.jpg",
+    "credit": "IMAGE: GRINDING GEAR GAMES",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 11.0,
+     "type": "white",
+     "y": 380,
+     "text": "THE STORY IS FINISHED"
+    },
+    {
+     "t": 12.6,
+     "type": "yellow",
+     "y": 500,
+     "text": "ACTS 5 AND 6"
+    },
+    {
+     "t": 14.2,
+     "type": "pill",
+     "y": 620,
+     "text": "24 NEW AREAS"
+    },
+    {
+     "t": 15.5,
+     "type": "pill",
+     "y": 710,
+     "text": "18 NEW BOSSES"
+    }
+   ]
+  },
+  {
+   "t0": 16.9,
+   "t1": 24.0,
+   "kind": "text",
+   "bg": {
+    "path": "press/poe2/hero_face_9x16.jpg",
+    "credit": "IMAGE: GRINDING GEAR GAMES",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 17.0,
+     "type": "white",
+     "y": 380,
+     "text": "2 NEW CLASSES"
+    },
+    {
+     "t": 18.3,
+     "type": "yellow",
+     "y": 500,
+     "text": "DUELIST: SWORDS + STANCES"
+    },
+    {
+     "t": 21.3,
+     "type": "yellow",
+     "y": 620,
+     "text": "SHADOW: DAGGERS, TRAPS"
+    },
+    {
+     "t": 23.4,
+     "type": "pill",
+     "y": 730,
+     "text": "AND STEALTH"
+    }
+   ]
+  },
+  {
+   "t0": 24.0,
+   "t1": 28.5,
+   "kind": "text",
+   "bg": {
+    "path": "press/poe2/hero_9x16.jpg",
+    "credit": "IMAGE: GRINDING GEAR GAMES",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 24.1,
+     "type": "white",
+     "y": 380,
+     "text": "PLAYED EARLY ACCESS?"
+    },
+    {
+     "t": 25.4,
+     "type": "pill",
+     "y": 500,
+     "text": "YOUR CHARACTERS STAY"
+    },
+    {
+     "t": 26.9,
+     "type": "pill",
+     "y": 600,
+     "text": "IN A PERMANENT EA LEAGUE"
+    }
+   ]
+  },
+  {
+   "t0": 28.5,
+   "t1": 31.7,
+   "kind": "text",
+   "bg": {
+    "path": "press/poe2/hero_face_9x16.jpg",
+    "credit": "IMAGE: GRINDING GEAR GAMES",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 28.55,
+     "type": "white",
+     "y": 400,
+     "text": "SEND THIS"
+    },
+    {
+     "t": 29.1,
+     "type": "yellow",
+     "y": 530,
+     "text": "TO THE FRIEND WHO WANTS"
+    },
+    {
+     "t": 29.9,
+     "type": "pill",
+     "y": 640,
+     "text": "A NEW GAME FOR FREE"
+    }
+   ]
+  },
+  {
+   "t0": 31.7,
+   "t1": 37.1,
+   "kind": "text",
+   "bg": {
+    "path": "press/poe2/hero_9x16.jpg",
+    "credit": "IMAGE: GRINDING GEAR GAMES",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 31.8,
+     "type": "white",
+     "y": 380,
+     "text": "MY ADVICE"
+    },
+    {
+     "t": 32.7,
+     "type": "yellow",
+     "y": 500,
+     "text": "START A DUELIST OR SHADOW"
+    },
+    {
+     "t": 35.0,
+     "type": "pill",
+     "y": 620,
+     "text": "EVERYBODY STARTS EVEN"
+    }
+   ]
+  },
+  {
+   "t0": 37.1,
+   "t1": 99,
+   "kind": "text",
+   "bg": {
+    "path": "press/poe2/hero_9x16.jpg",
+    "credit": "IMAGE: GRINDING GEAR GAMES",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 37.2,
+     "type": "white",
+     "y": 450,
+     "text": "SUBSCRIBE"
+    },
+    {
+     "t": 37.9,
+     "type": "yellow",
+     "y": 580,
+     "text": "MORE FREE GAME PICKS"
+    }
+   ]
+  }
+ ],
+ "vo": "reels/vo/2026-12-27-poe2-free.wav"
+}
