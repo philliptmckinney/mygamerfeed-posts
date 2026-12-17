@@ -1,0 +1,285 @@
+{
+ "music": "/mnt/user-data/uploads/Music/Nu_Alkemi_t_East_London_instrumental_3_05.mp3",
+ "music_offset": 100.0,
+ "tag": "GTA 6",
+ "tail": 1.1,
+ "seed": 53,
+ "cover": {
+  "l1": "NIKO IS IN GTA 6",
+  "l2": "HOW IT HAPPENED",
+  "stamp": "SPOILERS",
+  "stamp_color": "red",
+  "pose": "merch_shocked",
+  "bg": {
+   "path": "press/gta6/Vice_City_10.jpg",
+   "credit": "IMAGE: ROCKSTAR GAMES",
+   "focus_x": 0.5
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 5.5,
+   "kind": "text",
+   "bg": {
+    "path": "press/gta6/Vice_City_10.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "y": 380,
+     "text": "SPOILER WARNING",
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "y": 500,
+     "text": "NIKO BELLIC IS IN GTA 6",
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "y": 640,
+     "text": "SKIP IF YOU'RE NOT DONE",
+     "color": "red",
+     "angle": -5,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_shocked_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    }
+   ]
+  },
+  {
+   "t0": 5.5,
+   "t1": 11.0,
+   "kind": "text",
+   "bg": {
+    "path": "press/gta6/Leonida_Keys_06.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 5.6,
+     "type": "white",
+     "y": 400,
+     "text": "NEAR THE END OF THE STORY"
+    },
+    {
+     "t": 7.2,
+     "type": "yellow",
+     "y": 530,
+     "text": "MICHAEL HOLLICK IS BACK"
+    },
+    {
+     "t": 8.3,
+     "type": "pill",
+     "y": 660,
+     "text": "HIS ORIGINAL GTA 4 VOICE"
+    }
+   ]
+  },
+  {
+   "t0": 11.0,
+   "t1": 17.1,
+   "kind": "text",
+   "bg": {
+    "path": "press/gta6/Vice_City_03.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 11.1,
+     "type": "white",
+     "y": 380,
+     "text": "NEVER THE PLAN"
+    },
+    {
+     "t": 12.3,
+     "type": "pill",
+     "y": 500,
+     "text": "ROCKSTAR NORTH'S ROB NELSON"
+    },
+    {
+     "t": 14.0,
+     "type": "yellow",
+     "y": 610,
+     "text": "\"IT JUST GREW"
+    },
+    {
+     "t": 14.3,
+     "type": "yellow",
+     "y": 720,
+     "text": "VERY ORGANICALLY\""
+    }
+   ]
+  },
+  {
+   "t0": 17.1,
+   "t1": 23.0,
+   "kind": "text",
+   "bg": {
+    "path": "press/gta6/Jason_Duval_09.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 17.2,
+     "type": "white",
+     "y": 380,
+     "text": "WHICH GTA 4 ENDING?"
+    },
+    {
+     "t": 18.3,
+     "type": "pill",
+     "y": 500,
+     "text": "HE WOULDN'T SAY"
+    },
+    {
+     "t": 20.6,
+     "type": "yellow",
+     "y": 620,
+     "text": "\"HE'S STILL IN PLAY\""
+    }
+   ]
+  },
+  {
+   "t0": 23.0,
+   "t1": 25.3,
+   "kind": "text",
+   "bg": {
+    "path": "press/gta6/Vice_City_10.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 23.1,
+     "type": "white",
+     "y": 420,
+     "text": "THE DOOR'S OPEN"
+    },
+    {
+     "t": 24.0,
+     "type": "yellow",
+     "y": 550,
+     "text": "FOR NIKO"
+    }
+   ]
+  },
+  {
+   "t0": 25.3,
+   "t1": 27.6,
+   "kind": "text",
+   "bg": {
+    "path": "press/gta6/Jason_and_Lucia_09.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 25.35,
+     "type": "white",
+     "y": 420,
+     "text": "SEND THIS"
+    },
+    {
+     "t": 25.9,
+     "type": "yellow",
+     "y": 550,
+     "text": "TO YOUR GTA 4 FRIEND"
+    }
+   ]
+  },
+  {
+   "t0": 27.6,
+   "t1": 33.6,
+   "kind": "text",
+   "bg": {
+    "path": "press/gta6/Leonida_Keys_06.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 27.7,
+     "type": "white",
+     "y": 380,
+     "text": "LISTEN AFTER HIS SCENE"
+    },
+    {
+     "t": 29.4,
+     "type": "yellow",
+     "y": 500,
+     "text": "GTA 4 MISSION-COMPLETE"
+    },
+    {
+     "t": 29.7,
+     "type": "yellow",
+     "y": 610,
+     "text": "JINGLE"
+    },
+    {
+     "t": 31.8,
+     "type": "pill",
+     "y": 730,
+     "text": "A LATE ADDITION"
+    }
+   ]
+  },
+  {
+   "t0": 33.6,
+   "t1": 99,
+   "kind": "text",
+   "bg": {
+    "path": "press/gta6/Vice_City_03.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 33.7,
+     "type": "white",
+     "y": 450,
+     "text": "SUBSCRIBE"
+    },
+    {
+     "t": 34.3,
+     "type": "yellow",
+     "y": 580,
+     "text": "MORE GTA SECRETS"
+    }
+   ]
+  }
+ ],
+ "vo": "reels/vo/2026-12-22-niko-in-gta6.wav"
+}
