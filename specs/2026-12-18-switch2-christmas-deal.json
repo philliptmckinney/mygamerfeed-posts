@@ -1,0 +1,333 @@
+{
+ "music": "/mnt/user-data/uploads/Music/Nu_Alkemi_t_East_London_instrumental_3_05.mp3",
+ "music_offset": 20.0,
+ "tag": "SWITCH 2",
+ "tail": 1.1,
+ "seed": 23,
+ "cover": {
+  "l1": "SWITCH 2 DEAL",
+  "l2": "ENDS SATURDAY",
+  "stamp": "FREE GAME",
+  "stamp_color": "red",
+  "pose": "merch_point",
+  "bg": {
+   "path": "press/switch2/ns2_handheld_float_hook.jpg",
+   "credit": "IMAGE: NINTENDO",
+   "focus_x": 0.5
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 6.3,
+   "kind": "text",
+   "bg": {
+    "path": "press/switch2/ns2_handheld_float_hook.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.45,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "y": 380,
+     "text": "SWITCH 2 FOR CHRISTMAS?",
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "y": 500,
+     "text": "BUY THE BUNDLE",
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "y": 640,
+     "text": "ENDS SAT",
+     "color": "red",
+     "angle": -5,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_point_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    },
+    {
+     "t": 3.2,
+     "type": "pill",
+     "y": 790,
+     "text": "SAME PRICE AS CONSOLE ALONE"
+    }
+   ]
+  },
+  {
+   "t0": 6.3,
+   "t1": 12.1,
+   "kind": "text",
+   "bg": {
+    "path": "press/switch2/ns2_handheld_float_9x16.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 6.4,
+     "type": "white",
+     "y": 400,
+     "text": "SWITCH 2 + SPORTS RESORT"
+    },
+    {
+     "t": 9.6,
+     "type": "yellow",
+     "y": 530,
+     "text": "$499.99"
+    },
+    {
+     "t": 9.8,
+     "type": "sticker",
+     "y": 660,
+     "text": "US PRICE",
+     "color": "red",
+     "angle": -4
+    }
+   ]
+  },
+  {
+   "t0": 12.1,
+   "t1": 16.0,
+   "kind": "text",
+   "bg": {
+    "path": "press/switch2/ns2_tabletop_9x16.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 12.2,
+     "type": "white",
+     "y": 420,
+     "text": "THROUGH SAT, DEC 19"
+    },
+    {
+     "t": 14.4,
+     "type": "pill",
+     "y": 550,
+     "text": "OR WHILE SUPPLIES LAST"
+    }
+   ]
+  },
+  {
+   "t0": 16.0,
+   "t1": 19.1,
+   "kind": "text",
+   "bg": {
+    "path": "press/switch2/ns2_handheld_float_9x16.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 16.1,
+     "type": "white",
+     "y": 420,
+     "text": "NORMALLY"
+    },
+    {
+     "t": 17.3,
+     "type": "yellow",
+     "y": 550,
+     "text": "$529.99"
+    }
+   ]
+  },
+  {
+   "t0": 19.1,
+   "t1": 23.8,
+   "kind": "text",
+   "bg": {
+    "path": "press/switch2/ns2_joycon_hands_9x16.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 19.2,
+     "type": "white",
+     "y": 420,
+     "text": "SAME AS CONSOLE ALONE"
+    },
+    {
+     "t": 21.8,
+     "type": "yellow",
+     "y": 550,
+     "text": "GAME IS BASICALLY FREE"
+    }
+   ]
+  },
+  {
+   "t0": 23.8,
+   "t1": 27.3,
+   "kind": "text",
+   "bg": {
+    "path": "press/switch2/ns2_tabletop_9x16.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 23.9,
+     "type": "white",
+     "y": 420,
+     "text": "NINTENDO'S ONLINE STORE"
+    },
+    {
+     "t": 25.8,
+     "type": "pill",
+     "y": 550,
+     "text": "+ PARTICIPATING RETAILERS"
+    }
+   ]
+  },
+  {
+   "t0": 27.3,
+   "t1": 35.0,
+   "kind": "text",
+   "bg": {
+    "path": "press/switch2/ns2_pro_controller_9x16.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 27.4,
+     "type": "white",
+     "y": 380,
+     "text": "GAMES ON SALE TOO"
+    },
+    {
+     "t": 29.4,
+     "type": "pill",
+     "y": 500,
+     "text": "SWITCH 2 EDITIONS"
+    },
+    {
+     "t": 30.3,
+     "type": "yellow",
+     "y": 610,
+     "text": "MARIO WONDER $59.99"
+    },
+    {
+     "t": 32.0,
+     "type": "yellow",
+     "y": 730,
+     "text": "KIRBY $59.99"
+    }
+   ]
+  },
+  {
+   "t0": 35.0,
+   "t1": 37.6,
+   "kind": "text",
+   "bg": {
+    "path": "press/switch2/ns2_joycon_hands_9x16.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 35.05,
+     "type": "white",
+     "y": 450,
+     "text": "SEND THIS"
+    },
+    {
+     "t": 35.6,
+     "type": "yellow",
+     "y": 580,
+     "text": "TO YOUR CHRISTMAS SHOPPER"
+    }
+   ]
+  },
+  {
+   "t0": 37.6,
+   "t1": 44.2,
+   "kind": "text",
+   "bg": {
+    "path": "press/switch2/ns2_handheld_float_9x16.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 37.7,
+     "type": "white",
+     "y": 400,
+     "text": "MY TAKE"
+    },
+    {
+     "t": 40.1,
+     "type": "yellow",
+     "y": 530,
+     "text": "BUY BEFORE SATURDAY"
+    },
+    {
+     "t": 41.6,
+     "type": "pill",
+     "y": 660,
+     "text": "SAME $500, ONE MORE GAME"
+    }
+   ]
+  },
+  {
+   "t0": 44.2,
+   "t1": 99,
+   "kind": "text",
+   "bg": {
+    "path": "press/switch2/ns2_handheld_float_hook.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 44.3,
+     "type": "white",
+     "y": 450,
+     "text": "SUBSCRIBE"
+    },
+    {
+     "t": 45.0,
+     "type": "yellow",
+     "y": 580,
+     "text": "DEALS WORTH YOUR MONEY"
+    }
+   ]
+  }
+ ],
+ "vo": "reels/vo/2026-12-18-switch2-christmas-deal.wav"
+}

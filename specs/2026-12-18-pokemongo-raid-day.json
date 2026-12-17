@@ -1,0 +1,299 @@
+{
+ "music": "/mnt/user-data/uploads/Music/Matt_Wigton_Good_Times_instrumental_4_00.mp3",
+ "music_offset": 95.0,
+ "tag": "POKEMON GO",
+ "tail": 1.1,
+ "seed": 19,
+ "cover": {
+  "l1": "ARMORED MEWTWO",
+  "l2": "IS BACK SATURDAY",
+  "stamp": "RAID DAY",
+  "stamp_color": "red",
+  "pose": "merch_shocked",
+  "bg": {
+   "path": "press/pokemongo/clone_raid_day_mewtwo_9x16.jpg",
+   "credit": "IMAGE: POKEMON GO",
+   "focus_x": 0.5
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 4.6,
+   "kind": "text",
+   "bg": {
+    "path": "press/pokemongo/clone_raid_day_mewtwo_9x16.jpg",
+    "credit": "IMAGE: POKEMON GO",
+    "mode": "full",
+    "dim": 0.45,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "y": 380,
+     "text": "POKEMON GO RAID DAY",
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "y": 500,
+     "text": "ARMORED MEWTWO IS BACK",
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "y": 640,
+     "text": "SAT DEC 19",
+     "color": "red",
+     "angle": -5,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_shocked_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    }
+   ]
+  },
+  {
+   "t0": 4.6,
+   "t1": 10.6,
+   "kind": "text",
+   "bg": {
+    "path": "press/pokemongo/clone_raid_day_mewtwo_9x16.jpg",
+    "credit": "IMAGE: POKEMON GO",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 4.7,
+     "type": "white",
+     "y": 400,
+     "text": "SATURDAY, DEC 19"
+    },
+    {
+     "t": 6.7,
+     "type": "yellow",
+     "y": 530,
+     "text": "5-STAR RAIDS"
+    },
+    {
+     "t": 8.7,
+     "type": "pill",
+     "y": 660,
+     "text": "2 TO 5 PM LOCAL TIME"
+    }
+   ]
+  },
+  {
+   "t0": 10.6,
+   "t1": 20.2,
+   "kind": "text",
+   "bg": {
+    "path": "press/pokemongo/clone_raid_day_center.jpg",
+    "credit": "IMAGE: POKEMON GO",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 10.7,
+     "type": "white",
+     "y": 380,
+     "text": "REST OF THE DAY"
+    },
+    {
+     "t": 11.4,
+     "type": "pill",
+     "y": 500,
+     "text": "ABOUT 6 AM TO 9 PM"
+    },
+    {
+     "t": 14.8,
+     "type": "yellow",
+     "y": 620,
+     "text": "1-STAR: CLONE PIKACHU"
+    },
+    {
+     "t": 17.0,
+     "type": "pill",
+     "y": 740,
+     "text": "3-STAR: VENUSAUR,"
+    },
+    {
+     "t": 17.6,
+     "type": "pill",
+     "y": 830,
+     "text": "CHARIZARD, BLASTOISE"
+    }
+   ]
+  },
+  {
+   "t0": 20.2,
+   "t1": 23.9,
+   "kind": "text",
+   "bg": {
+    "path": "press/pokemongo/clone_raid_day_right.jpg",
+    "credit": "IMAGE: POKEMON GO",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 20.3,
+     "type": "white",
+     "y": 420,
+     "text": "SPIN GYM DISCS"
+    },
+    {
+     "t": 22.0,
+     "type": "yellow",
+     "y": 550,
+     "text": "UP TO 6 FREE PASSES"
+    }
+   ]
+  },
+  {
+   "t0": 23.9,
+   "t1": 28.7,
+   "kind": "text",
+   "bg": {
+    "path": "press/pokemongo/clone_raid_day_center.jpg",
+    "credit": "IMAGE: POKEMON GO",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 24.0,
+     "type": "white",
+     "y": 400,
+     "text": "HEADS UP"
+    },
+    {
+     "t": 25.3,
+     "type": "yellow",
+     "y": 530,
+     "text": "NO SHINIES"
+    },
+    {
+     "t": 26.9,
+     "type": "sticker",
+     "y": 670,
+     "text": "DON'T BURN PASSES",
+     "color": "red",
+     "angle": -4
+    }
+   ]
+  },
+  {
+   "t0": 28.7,
+   "t1": 30.0,
+   "kind": "text",
+   "bg": {
+    "path": "press/pokemongo/clone_raid_day_mewtwo_9x16.jpg",
+    "credit": "IMAGE: POKEMON GO",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 28.75,
+     "type": "white",
+     "y": 450,
+     "text": "SEND THIS"
+    },
+    {
+     "t": 29.3,
+     "type": "yellow",
+     "y": 580,
+     "text": "TO YOUR RAID GROUP"
+    }
+   ]
+  },
+  {
+   "t0": 30.0,
+   "t1": 37.8,
+   "kind": "text",
+   "bg": {
+    "path": "press/pokemongo/clone_raid_day_right.jpg",
+    "credit": "IMAGE: POKEMON GO",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 30.1,
+     "type": "white",
+     "y": 380,
+     "text": "GOING ALL IN?"
+    },
+    {
+     "t": 31.2,
+     "type": "yellow",
+     "y": 500,
+     "text": "$4.99 TICKET"
+    },
+    {
+     "t": 33.0,
+     "type": "pill",
+     "y": 630,
+     "text": "UP TO 14 PASSES"
+    },
+    {
+     "t": 34.5,
+     "type": "pill",
+     "y": 730,
+     "text": "50% MORE XP"
+    },
+    {
+     "t": 36.3,
+     "type": "pill",
+     "y": 830,
+     "text": "2X RAID STARDUST"
+    }
+   ]
+  },
+  {
+   "t0": 37.8,
+   "t1": 99,
+   "kind": "text",
+   "bg": {
+    "path": "press/pokemongo/clone_raid_day_mewtwo_9x16.jpg",
+    "credit": "IMAGE: POKEMON GO",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 37.9,
+     "type": "white",
+     "y": 450,
+     "text": "SUBSCRIBE"
+    },
+    {
+     "t": 38.6,
+     "type": "yellow",
+     "y": 580,
+     "text": "NEVER MISS A RAID DAY"
+    }
+   ]
+  }
+ ],
+ "vo": "reels/vo/2026-12-18-pokemongo-raid-day.wav"
+}
