@@ -1,0 +1,287 @@
+{
+ "music": "/mnt/user-data/uploads/Music/Joachim_Vinyl_Glow_background_vocals_2_43.mp3",
+ "music_offset": 30.0,
+ "tag": "GTA 6",
+ "tail": 1.1,
+ "seed": 41,
+ "cover": {
+  "l1": "GTA 6 ONLINE",
+  "l2": "RELEASE DATE?",
+  "stamp": "NOT THIS MONTH",
+  "stamp_color": "red",
+  "pose": "merch_thinking",
+  "bg": {
+   "path": "press/gta6/Jason_and_Lucia_04.jpg",
+   "credit": "IMAGE: ROCKSTAR GAMES",
+   "focus_x": 0.5
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 5.7,
+   "kind": "text",
+   "bg": {
+    "path": "press/gta6/Jason_and_Lucia_04.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.45,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "y": 380,
+     "text": "GTA 6 ONLINE?",
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "y": 500,
+     "text": "NO DATE YET",
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "y": 640,
+     "text": "NOT THIS MONTH",
+     "color": "red",
+     "angle": -5,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_thinking_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    }
+   ]
+  },
+  {
+   "t0": 5.7,
+   "t1": 13.6,
+   "kind": "text",
+   "bg": {
+    "path": "press/gta6/Vice_City_03.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 5.8,
+     "type": "white",
+     "y": 380,
+     "text": "KOTAKU'S SOURCES"
+    },
+    {
+     "t": 8.2,
+     "type": "yellow",
+     "y": 500,
+     "text": "~6 MONTHS AFTER LAUNCH"
+    },
+    {
+     "t": 9.6,
+     "type": "pill",
+     "y": 620,
+     "text": "POSSIBLY AS A BETA"
+    },
+    {
+     "t": 10.9,
+     "type": "pill",
+     "y": 720,
+     "text": "LATE MAY OR EARLY JUNE 2027"
+    },
+    {
+     "t": 11.4,
+     "type": "sticker",
+     "y": 840,
+     "text": "REPORTED",
+     "color": "red",
+     "angle": -4
+    }
+   ]
+  },
+  {
+   "t0": 13.6,
+   "t1": 19.1,
+   "kind": "text",
+   "bg": {
+    "path": "press/gta6/Leonida_Keys_06.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 13.7,
+     "type": "white",
+     "y": 420,
+     "text": "BLOOMBERG'S JASON SCHREIER"
+    },
+    {
+     "t": 15.9,
+     "type": "yellow",
+     "y": 550,
+     "text": "EXPECTED IN 2027"
+    }
+   ]
+  },
+  {
+   "t0": 19.1,
+   "t1": 23.8,
+   "kind": "text",
+   "bg": {
+    "path": "press/gta6/Jason_Duval_07.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 19.2,
+     "type": "white",
+     "y": 420,
+     "text": "LAST TIME"
+    },
+    {
+     "t": 21.0,
+     "type": "yellow",
+     "y": 550,
+     "text": "14 DAYS AFTER GTA 5"
+    }
+   ]
+  },
+  {
+   "t0": 23.8,
+   "t1": 31.6,
+   "kind": "text",
+   "bg": {
+    "path": "press/gta6/Vice_City_10.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 23.9,
+     "type": "white",
+     "y": 380,
+     "text": "TAKE-TWO:"
+    },
+    {
+     "t": 25.3,
+     "type": "yellow",
+     "y": 500,
+     "text": "TODAY'S GTA ONLINE STAYS"
+    },
+    {
+     "t": 29.3,
+     "type": "pill",
+     "y": 630,
+     "text": "\"WE INTEND TO KEEP SUPPORTING\""
+    },
+    {
+     "t": 30.0,
+     "type": "pill",
+     "y": 720,
+     "text": "STRAUSS ZELNICK TO IGN"
+    }
+   ]
+  },
+  {
+   "t0": 31.6,
+   "t1": 34.4,
+   "kind": "text",
+   "bg": {
+    "path": "press/gta6/Jason_and_Lucia_11.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 31.7,
+     "type": "white",
+     "y": 450,
+     "text": "SEND THIS"
+    },
+    {
+     "t": 32.4,
+     "type": "yellow",
+     "y": 580,
+     "text": "TO YOUR GTA CREW"
+    }
+   ]
+  },
+  {
+   "t0": 34.4,
+   "t1": 40.2,
+   "kind": "text",
+   "bg": {
+    "path": "press/gta6/Lucia_Caminos_07.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 34.5,
+     "type": "white",
+     "y": 400,
+     "text": "MY TAKE"
+    },
+    {
+     "t": 35.4,
+     "type": "yellow",
+     "y": 530,
+     "text": "DON'T WAIT FOR IT"
+    },
+    {
+     "t": 37.4,
+     "type": "pill",
+     "y": 660,
+     "text": "STORY + SIDE STUFF: 60 TO 80 HRS"
+    }
+   ]
+  },
+  {
+   "t0": 40.2,
+   "t1": 99,
+   "kind": "text",
+   "bg": {
+    "path": "press/gta6/Jason_and_Lucia_04.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 40.3,
+     "type": "white",
+     "y": 450,
+     "text": "SUBSCRIBE"
+    },
+    {
+     "t": 41.0,
+     "type": "yellow",
+     "y": 580,
+     "text": "KNOW THE DAY IT'S ANNOUNCED"
+    }
+   ]
+  }
+ ],
+ "vo": "reels/vo/2026-12-19-gta6-online-release.wav"
+}

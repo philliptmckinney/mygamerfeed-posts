@@ -1,0 +1,317 @@
+{
+ "music": "/mnt/user-data/uploads/Music/Falls_Endless_Adventures_instrumental_2_56.mp3",
+ "music_offset": 70.0,
+ "tag": "ZELDA",
+ "tail": 1.1,
+ "seed": 47,
+ "cover": {
+  "l1": "THE REMAKE CUT",
+  "l2": "THIS MARIO EGG",
+  "stamp": "SINCE 1998",
+  "stamp_color": "red",
+  "pose": "merch_shocked",
+  "bg": {
+   "path": "press/zelda_oot/screenshot_01.jpg",
+   "credit": "IMAGE: NINTENDO",
+   "focus_x": 0.3
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 5.0,
+   "kind": "text",
+   "bg": {
+    "path": "press/zelda_oot/screenshot_01.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.45,
+    "focus_x": 0.3
+   },
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "y": 380,
+     "text": "OCARINA REMAKE CUT",
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "y": 500,
+     "text": "A 1998 MARIO EASTER EGG",
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "y": 640,
+     "text": "GONE",
+     "color": "red",
+     "angle": -5,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_shocked_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    }
+   ]
+  },
+  {
+   "t0": 5.0,
+   "t1": 9.1,
+   "kind": "text",
+   "bg": {
+    "path": "press/zelda_oot/screenshot_03.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.27
+   },
+   "items": [
+    {
+     "t": 5.1,
+     "type": "white",
+     "y": 400,
+     "text": "ON THE N64"
+    },
+    {
+     "t": 7.0,
+     "type": "yellow",
+     "y": 530,
+     "text": "MARIO + YOSHI PICTURES"
+    },
+    {
+     "t": 7.8,
+     "type": "pill",
+     "y": 660,
+     "text": "THROUGH THE CASTLE WINDOWS"
+    }
+   ]
+  },
+  {
+   "t0": 9.1,
+   "t1": 11.6,
+   "kind": "text",
+   "bg": {
+    "path": "press/zelda_oot/section_key-upgrades__Ocarina-Adult_FB.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 9.2,
+     "type": "white",
+     "y": 420,
+     "text": "3DS VERSION"
+    },
+    {
+     "t": 10.2,
+     "type": "yellow",
+     "y": 550,
+     "text": "A MARIO STAGE"
+    }
+   ]
+  },
+  {
+   "t0": 11.6,
+   "t1": 17.3,
+   "kind": "text",
+   "bg": {
+    "path": "press/zelda_oot/section_lore__lore-threads-of-time.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.45,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 11.7,
+     "type": "white",
+     "y": 380,
+     "text": "THE REMAKE"
+    },
+    {
+     "t": 12.7,
+     "type": "yellow",
+     "y": 500,
+     "text": "NO NINTENDO CHARACTERS"
+    },
+    {
+     "t": 14.7,
+     "type": "pill",
+     "y": 630,
+     "text": "YOUR OWN TAPESTRY INSTEAD"
+    }
+   ]
+  },
+  {
+   "t0": 17.3,
+   "t1": 23.0,
+   "kind": "text",
+   "bg": {
+    "path": "press/zelda_oot/section_overview__game-keyart-large-up.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.6,
+    "focus_x": 0.75
+   },
+   "items": [
+    {
+     "t": 17.4,
+     "type": "white",
+     "y": 380,
+     "text": "EIJI AONUMA"
+    },
+    {
+     "t": 18.5,
+     "type": "yellow",
+     "y": 500,
+     "text": "TO GAME INFORMER"
+    },
+    {
+     "t": 19.6,
+     "type": "pill",
+     "y": 630,
+     "text": "\"WE DON'T WANT THAT MOMENT"
+    },
+    {
+     "t": 19.7,
+     "type": "pill",
+     "y": 720,
+     "text": "TO INTERRUPT THEIR EXPERIENCE\""
+    }
+   ]
+  },
+  {
+   "t0": 23.0,
+   "t1": 28.6,
+   "kind": "text",
+   "bg": {
+    "path": "press/zelda_oot/screenshot_03.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.27
+   },
+   "items": [
+    {
+     "t": 23.1,
+     "type": "white",
+     "y": 380,
+     "text": "SOME SURVIVED"
+    },
+    {
+     "t": 24.4,
+     "type": "yellow",
+     "y": 500,
+     "text": "MALON + TALON"
+    },
+    {
+     "t": 26.1,
+     "type": "pill",
+     "y": 620,
+     "text": "STILL WEAR BOWSER PINS"
+    },
+    {
+     "t": 27.3,
+     "type": "pill",
+     "y": 720,
+     "text": "EASIER TO SEE NOW"
+    }
+   ]
+  },
+  {
+   "t0": 28.6,
+   "t1": 31.0,
+   "kind": "text",
+   "bg": {
+    "path": "press/zelda_oot/section_key-upgrades__Ocarina-Adult_FB.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 28.65,
+     "type": "white",
+     "y": 420,
+     "text": "SEND THIS"
+    },
+    {
+     "t": 29.1,
+     "type": "yellow",
+     "y": 550,
+     "text": "TO YOUR N64 FRIEND"
+    }
+   ]
+  },
+  {
+   "t0": 31.0,
+   "t1": 37.1,
+   "kind": "text",
+   "bg": {
+    "path": "press/zelda_oot/section_overview__game-keyart-large-up.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.33
+   },
+   "items": [
+    {
+     "t": 31.1,
+     "type": "white",
+     "y": 380,
+     "text": "ONE NEW ONE"
+    },
+    {
+     "t": 33.6,
+     "type": "yellow",
+     "y": 500,
+     "text": "KOKIRI FOREST + LOST WOODS"
+    },
+    {
+     "t": 35.2,
+     "type": "pill",
+     "y": 630,
+     "text": "FLOATING BITS LOOK LIKE KOROKS"
+    }
+   ]
+  },
+  {
+   "t0": 37.1,
+   "t1": 99,
+   "kind": "text",
+   "bg": {
+    "path": "press/zelda_oot/screenshot_01.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.3
+   },
+   "items": [
+    {
+     "t": 37.2,
+     "type": "white",
+     "y": 450,
+     "text": "SUBSCRIBE"
+    },
+    {
+     "t": 37.9,
+     "type": "yellow",
+     "y": 580,
+     "text": "MORE ZELDA SECRETS"
+    }
+   ]
+  }
+ ],
+ "vo": "reels/vo/2026-12-21-ocarina-mario-easter-egg.wav"
+}
