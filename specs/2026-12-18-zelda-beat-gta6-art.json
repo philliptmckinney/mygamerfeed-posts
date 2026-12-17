@@ -1,0 +1,267 @@
+{
+ "music": "/mnt/user-data/uploads/Music/Falls_Endless_Adventures_instrumental_2_56.mp3",
+ "music_offset": 10.0,
+ "tag": "ZELDA",
+ "tail": 1.1,
+ "seed": 37,
+ "cover": {
+  "l1": "ZELDA BEAT GTA 6",
+  "l2": "AT THE GAME AWARDS",
+  "stamp": "ART DIRECTION",
+  "stamp_color": "red",
+  "pose": "merch_laughing",
+  "bg": {
+   "path": "press/zelda_oot/section_overview__game-keyart-large-up.jpg",
+   "credit": "IMAGE: NINTENDO",
+   "focus_x": 0.33
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 6.7,
+   "kind": "text",
+   "bg": {
+    "path": "press/zelda_oot/section_overview__game-keyart-large-up.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.45,
+    "focus_x": 0.33
+   },
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "y": 380,
+     "text": "GTA 6 LOST ONE AWARD",
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "y": 500,
+     "text": "TO A 1998 ZELDA GAME",
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "y": 640,
+     "text": "THE GAME AWARDS",
+     "color": "red",
+     "angle": -5,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_laughing_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    }
+   ]
+  },
+  {
+   "t0": 6.7,
+   "t1": 13.9,
+   "kind": "text",
+   "bg": {
+    "path": "press/zelda_oot/screenshot_03.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.27
+   },
+   "items": [
+    {
+     "t": 6.8,
+     "type": "white",
+     "y": 400,
+     "text": "OCARINA REMAKE"
+    },
+    {
+     "t": 8.8,
+     "type": "yellow",
+     "y": 530,
+     "text": "BEST ART DIRECTION"
+    },
+    {
+     "t": 10.6,
+     "type": "pill",
+     "y": 660,
+     "text": "GTA 6'S ONLY LOSS OUT OF 9"
+    }
+   ]
+  },
+  {
+   "t0": 13.9,
+   "t1": 16.6,
+   "kind": "text",
+   "bg": {
+    "path": "press/gta6/Vice_City_10.jpg",
+    "credit": "IMAGE: ROCKSTAR GAMES",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 14.0,
+     "type": "white",
+     "y": 420,
+     "text": "ROCKSTAR BUILT"
+    },
+    {
+     "t": 14.6,
+     "type": "yellow",
+     "y": 550,
+     "text": "A WHOLE MODERN VICE CITY"
+    }
+   ]
+  },
+  {
+   "t0": 16.6,
+   "t1": 20.0,
+   "kind": "text",
+   "bg": {
+    "path": "press/zelda_oot/section_key-upgrades__Ocarina-Adult_FB.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 16.7,
+     "type": "white",
+     "y": 420,
+     "text": "AN N64 GAME"
+    },
+    {
+     "t": 18.6,
+     "type": "yellow",
+     "y": 550,
+     "text": "WON ON ART DIRECTION"
+    }
+   ]
+  },
+  {
+   "t0": 20.0,
+   "t1": 24.7,
+   "kind": "text",
+   "bg": {
+    "path": "press/zelda_oot/screenshot_01.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.3
+   },
+   "items": [
+    {
+     "t": 20.1,
+     "type": "white",
+     "y": 420,
+     "text": "ALSO UP FOR GOTY"
+    },
+    {
+     "t": 23.4,
+     "type": "yellow",
+     "y": 550,
+     "text": "GTA 6 WON THAT ONE"
+    }
+   ]
+  },
+  {
+   "t0": 24.7,
+   "t1": 27.6,
+   "kind": "text",
+   "bg": {
+    "path": "press/zelda_oot/section_key-upgrades__Ocarina-Adult_FB.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 24.8,
+     "type": "white",
+     "y": 420,
+     "text": "SEND THIS"
+    },
+    {
+     "t": 25.2,
+     "type": "yellow",
+     "y": 550,
+     "text": "TO THE ZELDA FAN"
+    },
+    {
+     "t": 26.1,
+     "type": "pill",
+     "y": 680,
+     "text": "STILL MAD ABOUT GOTY"
+    }
+   ]
+  },
+  {
+   "t0": 27.6,
+   "t1": 34.0,
+   "kind": "text",
+   "bg": {
+    "path": "press/zelda_oot/screenshot_03.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.27
+   },
+   "items": [
+    {
+     "t": 27.7,
+     "type": "white",
+     "y": 400,
+     "text": "MY TAKE"
+    },
+    {
+     "t": 28.3,
+     "type": "yellow",
+     "y": 530,
+     "text": "GTA 6 EARNED GOTY"
+    },
+    {
+     "t": 30.1,
+     "type": "pill",
+     "y": 660,
+     "text": "ZELDA EARNED ITS NEW LOOK"
+    }
+   ]
+  },
+  {
+   "t0": 34.0,
+   "t1": 99,
+   "kind": "text",
+   "bg": {
+    "path": "press/zelda_oot/section_overview__game-keyart-large-up.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.33
+   },
+   "items": [
+    {
+     "t": 34.1,
+     "type": "white",
+     "y": 450,
+     "text": "SUBSCRIBE"
+    },
+    {
+     "t": 34.7,
+     "type": "yellow",
+     "y": 580,
+     "text": "MORE ZELDA STORIES"
+    }
+   ]
+  }
+ ],
+ "vo": "reels/vo/2026-12-18-zelda-beat-gta6-art.wav"
+}

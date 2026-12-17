@@ -12,7 +12,7 @@
   "pose": "merch_shocked",
   "bg": {
    "path": "press/pokemongo/clone_raid_day_mewtwo_9x16.jpg",
-   "credit": "IMAGE: POKEMON GO",
+   "credit": "IMAGE: THE POKEMON COMPANY",
    "focus_x": 0.5
   }
  },
@@ -23,7 +23,7 @@
    "kind": "text",
    "bg": {
     "path": "press/pokemongo/clone_raid_day_mewtwo_9x16.jpg",
-    "credit": "IMAGE: POKEMON GO",
+    "credit": "IMAGE: THE POKEMON COMPANY",
     "mode": "full",
     "dim": 0.45,
     "focus_x": 0.5
@@ -68,7 +68,7 @@
    "kind": "text",
    "bg": {
     "path": "press/pokemongo/clone_raid_day_mewtwo_9x16.jpg",
-    "credit": "IMAGE: POKEMON GO",
+    "credit": "IMAGE: THE POKEMON COMPANY",
     "mode": "full",
     "dim": 0.5,
     "focus_x": 0.5
@@ -100,7 +100,7 @@
    "kind": "text",
    "bg": {
     "path": "press/pokemongo/clone_raid_day_center.jpg",
-    "credit": "IMAGE: POKEMON GO",
+    "credit": "IMAGE: THE POKEMON COMPANY",
     "mode": "full",
     "dim": 0.5,
     "focus_x": 0.5
@@ -144,7 +144,7 @@
    "kind": "text",
    "bg": {
     "path": "press/pokemongo/clone_raid_day_right.jpg",
-    "credit": "IMAGE: POKEMON GO",
+    "credit": "IMAGE: THE POKEMON COMPANY",
     "mode": "full",
     "dim": 0.5,
     "focus_x": 0.5
@@ -170,7 +170,7 @@
    "kind": "text",
    "bg": {
     "path": "press/pokemongo/clone_raid_day_center.jpg",
-    "credit": "IMAGE: POKEMON GO",
+    "credit": "IMAGE: THE POKEMON COMPANY",
     "mode": "full",
     "dim": 0.5,
     "focus_x": 0.5
@@ -204,7 +204,7 @@
    "kind": "text",
    "bg": {
     "path": "press/pokemongo/clone_raid_day_mewtwo_9x16.jpg",
-    "credit": "IMAGE: POKEMON GO",
+    "credit": "IMAGE: THE POKEMON COMPANY",
     "mode": "full",
     "dim": 0.5,
     "focus_x": 0.5
@@ -230,7 +230,7 @@
    "kind": "text",
    "bg": {
     "path": "press/pokemongo/clone_raid_day_right.jpg",
-    "credit": "IMAGE: POKEMON GO",
+    "credit": "IMAGE: THE POKEMON COMPANY",
     "mode": "full",
     "dim": 0.5,
     "focus_x": 0.5
@@ -274,7 +274,7 @@
    "kind": "text",
    "bg": {
     "path": "press/pokemongo/clone_raid_day_mewtwo_9x16.jpg",
-    "credit": "IMAGE: POKEMON GO",
+    "credit": "IMAGE: THE POKEMON COMPANY",
     "mode": "full",
     "dim": 0.55,
     "focus_x": 0.5
