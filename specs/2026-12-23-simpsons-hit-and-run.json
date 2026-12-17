@@ -1,0 +1,323 @@
+{
+ "music": "/mnt/user-data/uploads/Music/Tony_Sopiano_Anniver_Sorry_instrumental_3_10.mp3",
+ "music_offset": 12.0,
+ "tag": "HIT & RUN",
+ "tail": 1.1,
+ "seed": 59,
+ "cover": {
+  "l1": "HIT & RUN",
+  "l2": "IS COMING BACK",
+  "stamp": "24 YEARS LATER",
+  "stamp_color": "red",
+  "pose": "merch_laughing",
+  "bg": {
+   "path": "press/simpsons_hit_run/homer_after.jpg",
+   "credit": "IMAGE: ACTIVISION",
+   "focus_x": 0.5
+  }
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 3.7,
+   "kind": "text",
+   "bg": {
+    "path": "press/simpsons_hit_run/homer_after.jpg",
+    "credit": "IMAGE: ACTIVISION",
+    "mode": "full",
+    "dim": 0.4,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "y": 380,
+     "text": "THE SIMPSONS: HIT & RUN",
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "y": 500,
+     "text": "IS COMING BACK",
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "y": 640,
+     "text": "24 YEARS LATER",
+     "color": "red",
+     "angle": -5,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_laughing_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    }
+   ]
+  },
+  {
+   "t0": 3.7,
+   "t1": 7.5,
+   "kind": "text",
+   "bg": {
+    "path": "press/simpsons_hit_run/house_ba_9x16.jpg",
+    "credit": "IMAGE: ACTIVISION",
+    "mode": "full",
+    "dim": 0.1,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 3.8,
+     "type": "white",
+     "y": 400,
+     "text": "REVEALED AT THE GAME AWARDS"
+    },
+    {
+     "t": 5.5,
+     "type": "yellow",
+     "y": 530,
+     "text": "SUMMER 2027"
+    }
+   ]
+  },
+  {
+   "t0": 7.5,
+   "t1": 13.6,
+   "kind": "text",
+   "bg": {
+    "path": "press/simpsons_hit_run/car_ba_9x16.jpg",
+    "credit": "IMAGE: ACTIVISION",
+    "mode": "full",
+    "dim": 0.1,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 7.6,
+     "type": "white",
+     "y": 400,
+     "text": "BEENOX FOR ACTIVISION"
+    },
+    {
+     "t": 9.5,
+     "type": "pill",
+     "y": 530,
+     "text": "PS5 \u00b7 XBOX SERIES X|S"
+    },
+    {
+     "t": 12.1,
+     "type": "pill",
+     "y": 620,
+     "text": "PC \u00b7 SWITCH 2"
+    }
+   ]
+  },
+  {
+   "t0": 13.6,
+   "t1": 19.3,
+   "kind": "text",
+   "bg": {
+    "path": "press/simpsons_hit_run/homer_ba_9x16.jpg",
+    "credit": "IMAGE: ACTIVISION",
+    "mode": "full",
+    "dim": 0.1,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 13.7,
+     "type": "white",
+     "y": 400,
+     "text": "THE ORIGINAL: 2003"
+    },
+    {
+     "t": 15.8,
+     "type": "yellow",
+     "y": 530,
+     "text": "RADICAL ENTERTAINMENT"
+    },
+    {
+     "t": 17.1,
+     "type": "pill",
+     "y": 640,
+     "text": "FANS WANTED IT BACK FOR YEARS"
+    }
+   ]
+  },
+  {
+   "t0": 19.3,
+   "t1": 24.8,
+   "kind": "text",
+   "bg": {
+    "path": "press/simpsons_hit_run/house_ba_9x16.jpg",
+    "credit": "IMAGE: ACTIVISION",
+    "mode": "full",
+    "dim": 0.05,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 19.4,
+     "type": "white",
+     "y": 400,
+     "text": "2003 VS. THE NEW VERSION"
+    },
+    {
+     "t": 23.0,
+     "type": "yellow",
+     "y": 530,
+     "text": "SHARPER, BETTER LIGHTING"
+    },
+    {
+     "t": 20.1,
+     "type": "sticker",
+     "y": 830,
+     "text": "2003",
+     "color": "red",
+     "angle": -4
+    },
+    {
+     "t": 21.9,
+     "type": "sticker",
+     "y": 1300,
+     "text": "NEW",
+     "color": "red",
+     "angle": -4
+    }
+   ]
+  },
+  {
+   "t0": 24.8,
+   "t1": 28.4,
+   "kind": "text",
+   "bg": {
+    "path": "press/simpsons_hit_run/homer_after.jpg",
+    "credit": "IMAGE: ACTIVISION",
+    "mode": "full",
+    "dim": 0.5,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 24.9,
+     "type": "white",
+     "y": 400,
+     "text": "STILL DON'T KNOW"
+    },
+    {
+     "t": 26.7,
+     "type": "yellow",
+     "y": 530,
+     "text": "IS THE ORIGINAL CAST BACK?"
+    },
+    {
+     "t": 27.4,
+     "type": "sticker",
+     "y": 660,
+     "text": "UNCONFIRMED",
+     "color": "red",
+     "angle": -4
+    }
+   ]
+  },
+  {
+   "t0": 28.4,
+   "t1": 30.2,
+   "kind": "text",
+   "bg": {
+    "path": "press/simpsons_hit_run/car_ba_9x16.jpg",
+    "credit": "IMAGE: ACTIVISION",
+    "mode": "full",
+    "dim": 0.15,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 28.45,
+     "type": "white",
+     "y": 400,
+     "text": "SEND THIS"
+    },
+    {
+     "t": 28.9,
+     "type": "yellow",
+     "y": 530,
+     "text": "TO WHOEVER PLAYED IT"
+    },
+    {
+     "t": 29.4,
+     "type": "pill",
+     "y": 640,
+     "text": "AS A KID"
+    }
+   ]
+  },
+  {
+   "t0": 30.2,
+   "t1": 34.0,
+   "kind": "text",
+   "bg": {
+    "path": "press/simpsons_hit_run/homer_ba_9x16.jpg",
+    "credit": "IMAGE: ACTIVISION",
+    "mode": "full",
+    "dim": 0.15,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 30.3,
+     "type": "white",
+     "y": 400,
+     "text": "MY WISH"
+    },
+    {
+     "t": 30.9,
+     "type": "yellow",
+     "y": 530,
+     "text": "BRING BACK THE VOICES"
+    },
+    {
+     "t": 32.2,
+     "type": "pill",
+     "y": 640,
+     "text": "HALF OF WHAT MADE IT FUNNY"
+    }
+   ]
+  },
+  {
+   "t0": 34.0,
+   "t1": 99,
+   "kind": "text",
+   "bg": {
+    "path": "press/simpsons_hit_run/homer_after.jpg",
+    "credit": "IMAGE: ACTIVISION",
+    "mode": "full",
+    "dim": 0.55,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 34.1,
+     "type": "white",
+     "y": 450,
+     "text": "SUBSCRIBE"
+    },
+    {
+     "t": 34.8,
+     "type": "yellow",
+     "y": 580,
+     "text": "GET THE RELEASE DATE FIRST"
+    }
+   ]
+  }
+ ],
+ "vo": "reels/vo/2026-12-23-simpsons-hit-and-run.wav"
+}
