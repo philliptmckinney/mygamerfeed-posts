@@ -1,6 +1,6 @@
 {
  "reel": "reels/2026-12-25-gta6-platinum.mp4",
- "status": "QA PASS; YT SCHEDULED 6b2462b99ad967ec1ed49ed4 Sun Dec 27 4:00 PM. IG/TT NOT YET (Buffer 10-post cap): schedule Fri Dec 25 12:00/12:13 once slots free",
+ "status": "QA PASS; SCHEDULED IG 6b2578f52b182f5020bbc509 Fri Dec 25 12:00, TT 6b2578f544cf8408dad96cd3 12:13, YT 6b2462b99ad967ec1ed49ed4 Sun Dec 27 4:00 PM",
  "proposed_times_central": {
   "instagram": "2026-12-25 12:00 PM",
   "tiktok": "2026-12-25 12:13 PM",
