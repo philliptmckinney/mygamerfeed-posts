@@ -2,7 +2,14 @@
 
 Page: My Gamer Feed, id 61596810372939, asset_id 1419055811298798. Not linked to Instagram (no auto-share). Tyler approved posting here himself ("Go for it", Nov 30; chat set to auto-approve).
 
-## How to post a reel (Claude in Chrome, signed in as Tyler, acting as the Page)
+## PRIMARY ROUTE (Dec 18): vidIQ Facebook Pages publishing
+Tyler linked the Page in vidIQ on Dec 18 (platformAccountId 1419055811298798, canPublish true). Facebook posts are free (only X costs credits). STANDING APPROVAL (Tyler, Dec 18: "This approval covers future Facebook posts of reels that have passed QA. I approve."): publish QA-passed reels without asking each time.
+1. vidiq_video_upload(url=raw GitHub URL of reels/<slug>.mp4) gives uploadId. No size cap issue, no shrinking needed.
+2. vidiq_social_post_draft_create: media [{type:video,id:uploadId}], text = IG caption with "at the link in our bio" changed to "at mygamerfeed.com", destinations [{platform:FACEBOOK_PAGES, platformAccountId:"1419055811298798", publishAt:"<ISO with -06:00>"}].
+3. vidiq_social_post_publish(postId, revision). Decline the paid captions/pause-removal offers (reels already have on-screen text; VO edits are final).
+4. Log the postId here. Check vidiq_social_post_status after the time passes.
+
+## Old route (fallback): Claude in Chrome, signed in as Tyler, acting as the Page
 1. Shrink the reel under 3.5 MB (Chrome upload cap is 3.8 MB): tools/fbenc.sh in.mp4 out.mp4 (2-pass x264, SSIM ~0.98+).
 2. Put it on the Mac: device_commit_files to ~/mygamerfeed/facebook/<name>.mp4, then device_stage_files that Mac path. Only the staged /mnt/user-data/uploads/mygamerfeed/facebook/<name>.mp4 path is accepted by file_upload.
 3. Open https://business.facebook.com/latest/reels_composer?asset_id=1419055811298798. Run this in the page first so Add Video doesn't open a native picker:
@@ -45,3 +52,9 @@ Page: My Gamer Feed, id 61596810372939, asset_id 1419055811298798. Not linked to
 - Locker graphic scheduled Thu Dec 3 3:00 PM (caption verified in Scheduled).
 - Gold Jonesy v2 reel scheduled Thu Dec 3 5:30 PM. Caption dropped again on scheduling ("Your reel"); fixed via Edit reel, verified.
 - Dec 2 5:38 PM Jonesy reel moved to trash (recoverable 30 days). 5:15 PM reminder task disabled (work done early).
+
+## Fri Dec 18 (vidIQ route, all scheduled)
+- 1:00 PM GOTY 8 awards: dd7b21b3-451c-4c49-a146-59af9ec3679a
+- 3:00 PM Zelda art direction: 993f5039-c435-4c4c-a877-d6ad2ee1e6d3
+- 5:30 PM Pokemon GO Raid Day: 68d1b6ea-09ea-454b-bf18-1a120fec67d4
+- 7:30 PM Switch 2 deal: 8c56e212-f39c-4df8-a6eb-428fd90a0ae5
