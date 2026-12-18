@@ -58,3 +58,8 @@ Tyler linked the Page in vidIQ on Dec 18 (platformAccountId 1419055811298798, ca
 - 3:00 PM Zelda art direction: 993f5039-c435-4c4c-a877-d6ad2ee1e6d3
 - 5:30 PM Pokemon GO Raid Day: 68d1b6ea-09ea-454b-bf18-1a120fec67d4
 - 7:30 PM Switch 2 deal: 8c56e212-f39c-4df8-a6eb-428fd90a0ae5
+- Fri Dec 18 check: GOTY (facebook.com/reel/1196048353379754) and Zelda (facebook.com/reel/1164006453165371) posted OK.
+
+## Sat Dec 19 (vidIQ)
+- 9:00 AM Steam Winter Sale: 64a3164c-ceb4-485b-80bf-bc93f8e55cdb
+- 12:00 PM GTA 6 Online release: dd2fb4f0-9a3b-4144-bdeb-611160427289
