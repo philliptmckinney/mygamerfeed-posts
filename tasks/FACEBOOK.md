@@ -63,3 +63,9 @@ Tyler linked the Page in vidIQ on Dec 18 (platformAccountId 1419055811298798, ca
 ## Sat Dec 19 (vidIQ)
 - 9:00 AM Steam Winter Sale: 64a3164c-ceb4-485b-80bf-bc93f8e55cdb
 - 12:00 PM GTA 6 Online release: dd2fb4f0-9a3b-4144-bdeb-611160427289
+- Fri Dec 18 5:30 PM Raid Day posted OK (facebook.com/reel/1186230560651200).
+- Dec 18 3:30 PM: Tyler flagged low FB views (GOTY 22 at 2.5 h, Zelda 0 at 26 min). Plan: judge at 24 h; if voiced reels are under a few hundred views, A/B one native Chrome post vs one vidIQ post.
+
+## Sun Dec 20 / Mon Dec 21 (vidIQ)
+- Sun 12:00 PM Ocarina Mario easter egg: 7ec6a82c-6349-406f-9cb9-c64a5756d61d
+- Mon 12:00 PM GTA 6 fast travel: 1b4b64ab-79a0-4ba9-a5e5-72e21561f5df
