@@ -20,3 +20,11 @@ WHAT TIKTOK REWARDS (Nov 12): TikTok boosted the "GTA 6 physical copy: no disc i
 PLATFORM LANES (Nov 30): read tasks/PLATFORM_LANES.md first and follow it. Tag each script or idea with its lead platform.
 
 GAME CALENDAR (Dec 1): read tasks/GAME_CALENDAR.md. Each week, about half the scripts are GTA and the rest go to the game with the biggest dated moment that week. Re-verify every date on the official source before writing.
+
+STORY HOOKS (Tyler, Dec 18: "Not just making news but telling a story and creating a problem people want to solve or answer."): this overrides "payoff in the first line" above. Data behind it (TikTok Studio, Dec 18): the Fortnite Infinite reel that hit 40K opened on a worry people had ("Fortnite isn't getting deleted") and got 31.6% full watches and 19.6s average; the Dec 18 recap reels ("GTA 6 lost one award", "Buy the bundle") got 1 to 4% full watches and about 6s average, with most viewers gone at 0:01. The Zelda reel, which picked a side, drew a GTA vs Zelda comment fight and was the day's best.
+- Line 1 opens a problem, question or conflict the viewer already cares about (a worry, a rumor, a side to pick, a mistake they might be making). Not a recap of a headline.
+- Hold the answer: tease it in line 1, pay it off in the second half, so there is a reason to keep watching.
+- Tell it as a short story (what happened, the twist, what it means for you), not a list of facts.
+- Where it fits, give viewers a side to take and end on a question that invites them to argue or answer.
+- Target 25 to 30 seconds (about 70 to 80 words). At 40 to 48 seconds almost nobody finished.
+- Still fact-checked from primary sources; the conflict must be real, never invented.
