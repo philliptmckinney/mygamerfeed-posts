@@ -69,3 +69,6 @@ Tyler linked the Page in vidIQ on Dec 18 (platformAccountId 1419055811298798, ca
 ## Sun Dec 20 / Mon Dec 21 (vidIQ)
 - Sun 12:00 PM Ocarina Mario easter egg: 7ec6a82c-6349-406f-9cb9-c64a5756d61d
 - Mon 12:00 PM GTA 6 fast travel: 1b4b64ab-79a0-4ba9-a5e5-72e21561f5df
+- Fri Dec 18 7:30 PM Switch 2 posted OK (facebook.com/reel/1830550431334189).
+- Tue Dec 22 12:00 PM Niko in GTA 6: 6ee4c02d-36d8-4834-a17d-34ac75b8b57c
+- Dec 18 7:30 PM FB insights (Business Suite): avg play time 3 to 8 s on every reel; Dec 6 Infinite recap 800 views, Dec 5 timezones 1,428; Dec 7 to 8 reels ~300. Today's at hours: Zelda 153, GOTY 79, Raid Day 44. vidIQ posts DO auto-share to Story.
