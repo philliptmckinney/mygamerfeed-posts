@@ -75,3 +75,6 @@ Tyler linked the Page in vidIQ on Dec 18 (platformAccountId 1419055811298798, ca
 - Wed Dec 23 12:00 PM Simpsons Hit and Run: f676db3c-a8d8-4d6a-806d-4dcca19a73a4
 - Sat Dec 19 9:00 AM Steam posted OK (facebook.com/reel/1936058904060909).
 - Thu Dec 24 12:00 PM Witcher 4: cb5c5456-7961-4600-9d2b-c10f4762d952
+- Sat Dec 19 12:00 PM GTA Online posted OK (facebook.com/reel/1164254342877280).
+- Fri Dec 25 12:00 PM GTA 6 platinum: 4b905c78-62e5-4ac1-9ea4-3ffbd6fe9395
+- 24 h check (Sat 12:50 PM): FB Raid Day 211 views (5s avg), Switch 2 71 (3s), Steam 41 at 4 h (2s). In line with the native early-Dec posts (~300 total, 4-5s avg), so vidIQ is not the problem; no A/B needed. TT 24 h: Zelda 1,156 views 14.5s 6.4% full 29 comments; GOTY 430 6.2s 3.6%; Switch 408 6.4s 1.2%.
