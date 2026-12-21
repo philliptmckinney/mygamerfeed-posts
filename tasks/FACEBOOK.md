@@ -79,3 +79,5 @@ Tyler linked the Page in vidIQ on Dec 18 (platformAccountId 1419055811298798, ca
 - Fri Dec 25 12:00 PM GTA 6 platinum: 4b905c78-62e5-4ac1-9ea4-3ffbd6fe9395
 - 24 h check (Sat 12:50 PM): FB Raid Day 211 views (5s avg), Switch 2 71 (3s), Steam 41 at 4 h (2s). In line with the native early-Dec posts (~300 total, 4-5s avg), so vidIQ is not the problem; no A/B needed. TT 24 h: Zelda 1,156 views 14.5s 6.4% full 29 comments; GOTY 430 6.2s 3.6%; Switch 408 6.4s 1.2%.
 - Sat Dec 26 12:00 PM PoE2 free: 652ca475-5d4a-4a91-9b1b-0e05b38162a0 (all 13 voiced reels now on FB)
+- Sun Dec 20 12:00 PM Ocarina easter egg posted OK (facebook.com/reel/1163512869814643). Mon Dec 21 AM: 205 views, 5s avg.
+- Mon Dec 21 7:00 PM Switch 2 system transfer (back catalog, backups.md QA-PASSED): 35c3d0c1-df8f-4a1b-b699-ddbcc053c12c
