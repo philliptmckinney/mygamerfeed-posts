@@ -1,0 +1,336 @@
+{
+ "vo": "assets/silent-0.3s.wav",
+ "tag": "PS5",
+ "tail": 24.0,
+ "calm": true,
+ "music": "/mnt/user-data/uploads/Music/Nu_Alkemi_t_Some_Kind_Of_Wonderful_background_vocals_3_03.mp3",
+ "music_note": "Nu Alkemi t, Some Kind Of Wonderful (background vocals), from ~/mygamerfeed/Music; about 131 BPM; not on the claimed list and not used on any earlier reel; offset 38 s is the steadiest 27 s window (RMS min/mean 0.77, no gaps)",
+ "music_offset": 38.0,
+ "seed": 167,
+ "sources": [
+  "https://www.playstation.com/en-us/support/hardware/dualsense-controller-support/",
+  "https://blog.playstation.com/2025/07/23/new-ps5-system-update-beta-previews-dualsense-wireless-controller-pairing-across-multiple-devices/"
+ ],
+ "cover": {
+  "l1": "NEW DUALSENSE?",
+  "l2": "DO THIS FIRST",
+  "stamp": "BEFORE YOU PLAY",
+  "stamp_color": "red",
+  "pose": "merch_shocked",
+  "bg": {
+   "path": "press/playstation/prism-collection-controllers-xf-background-desktop-01-en-12oct26.jpg",
+   "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
+   "focus_x": 0.78
+  },
+  "stamp_size": 52
+ },
+ "scenes": [
+  {
+   "t0": 0.0,
+   "t1": 3.4,
+   "kind": "text",
+   "bg": {
+    "path": "press/playstation/prism-collection-controllers-xf-background-desktop-01-en-12oct26.jpg",
+    "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
+    "mode": "full",
+    "dim": 0.3,
+    "focus_x": 0.78
+   },
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "NEW DUALSENSE?",
+     "y": 395,
+     "size": 115,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "text": "DO THIS FIRST",
+     "y": 540,
+     "size": 110,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "text": "BEFORE YOU PLAY",
+     "y": 665,
+     "size": 52,
+     "color": "red",
+     "angle": -5,
+     "anim": "hold"
+    },
+    {
+     "t": 0.7,
+     "type": "pill",
+     "text": "PS5 CONTROLLER SETUP",
+     "y": 810,
+     "size": 52,
+     "anim": "fade"
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_shocked_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    }
+   ]
+  },
+  {
+   "t0": 3.4,
+   "t1": 8.6,
+   "kind": "text",
+   "bg": {
+    "path": "press/playstation/dualsense-adaptive-triggers-image-block-01-en-30aug23.jpg",
+    "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
+    "mode": "full",
+    "dim": 0.62,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 3.45,
+     "type": "num",
+     "text": "1",
+     "y": 390
+    },
+    {
+     "t": 3.5,
+     "type": "white",
+     "text": "PAIR IT",
+     "y": 545,
+     "size": 130,
+     "anim": "fade"
+    },
+    {
+     "t": 3.7,
+     "type": "yellow",
+     "text": "WITH THE CABLE",
+     "y": 690,
+     "size": 105,
+     "anim": "fade"
+    },
+    {
+     "t": 4.4,
+     "type": "pill",
+     "text": "PLUG IN THE USB CABLE",
+     "y": 860,
+     "size": 54,
+     "anim": "fade"
+    },
+    {
+     "t": 4.8,
+     "type": "pill",
+     "text": "PRESS THE PS BUTTON",
+     "y": 965,
+     "size": 54,
+     "anim": "fade",
+     "color": "yellow"
+    },
+    {
+     "t": 5.4,
+     "type": "sticker",
+     "text": "LIGHT BAR BLINKS, THEN PLAYER LIGHT",
+     "y": 1085,
+     "size": 40,
+     "color": "green",
+     "angle": -3
+    }
+   ]
+  },
+  {
+   "t0": 8.6,
+   "t1": 13.8,
+   "kind": "text",
+   "bg": {
+    "path": "press/playstation/dualsense-haptic-feedback-image-block-01-en-30aug23.jpg",
+    "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
+    "mode": "full",
+    "dim": 0.6,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 8.65,
+     "type": "num",
+     "text": "2",
+     "y": 390
+    },
+    {
+     "t": 8.7,
+     "type": "white",
+     "text": "UPDATE IT",
+     "y": 545,
+     "size": 130,
+     "anim": "fade"
+    },
+    {
+     "t": 9.2,
+     "type": "pill",
+     "text": "SETTINGS > ACCESSORIES",
+     "y": 720,
+     "size": 54,
+     "anim": "fade"
+    },
+    {
+     "t": 9.6,
+     "type": "pill",
+     "text": "CONTROLLER (GENERAL)",
+     "y": 825,
+     "size": 54,
+     "anim": "fade",
+     "color": "yellow"
+    },
+    {
+     "t": 10.0,
+     "type": "pill",
+     "text": "DEVICE SOFTWARE",
+     "y": 930,
+     "size": 54,
+     "anim": "fade"
+    },
+    {
+     "t": 10.6,
+     "type": "sticker",
+     "text": "UPDATES COME WITH PS5 UPDATES",
+     "y": 1055,
+     "size": 42,
+     "color": "green",
+     "angle": -3
+    }
+   ]
+  },
+  {
+   "t0": 13.8,
+   "t1": 18.8,
+   "kind": "text",
+   "bg": {
+    "path": "press/playstation/dualsense-adaptive-triggers-image-block-01-en-30aug23.jpg",
+    "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
+    "mode": "full",
+    "dim": 0.62,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 13.85,
+     "type": "num",
+     "text": "3",
+     "y": 390
+    },
+    {
+     "t": 13.9,
+     "type": "white",
+     "text": "ADD A",
+     "y": 545,
+     "size": 130,
+     "anim": "fade"
+    },
+    {
+     "t": 14.1,
+     "type": "yellow",
+     "text": "2ND CONTROLLER",
+     "y": 690,
+     "size": 105,
+     "anim": "fade"
+    },
+    {
+     "t": 14.7,
+     "type": "pill",
+     "text": "BLUETOOTH ACCESSORIES",
+     "y": 860,
+     "size": 54,
+     "anim": "fade"
+    },
+    {
+     "t": 15.1,
+     "type": "pill",
+     "text": "HOLD CREATE + PS",
+     "y": 965,
+     "size": 54,
+     "anim": "fade",
+     "color": "yellow"
+    },
+    {
+     "t": 15.7,
+     "type": "sticker",
+     "text": "UP TO 4 AT ONCE",
+     "y": 1085,
+     "size": 50,
+     "color": "green",
+     "angle": -3
+    }
+   ]
+  },
+  {
+   "t0": 18.8,
+   "t1": 99,
+   "kind": "text",
+   "bg": {
+    "path": "press/playstation/prism-collection-controllers-xf-background-desktop-01-en-12oct26.jpg",
+    "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
+    "mode": "full",
+    "dim": 0.62,
+    "focus_x": 0.78
+   },
+   "items": [
+    {
+     "t": 18.85,
+     "type": "pill",
+     "text": "THE ONE PEOPLE MISS",
+     "y": 425,
+     "size": 50,
+     "anim": "fade",
+     "color": "yellow"
+    },
+    {
+     "t": 19.0,
+     "type": "white",
+     "text": "1 CONTROLLER",
+     "y": 560,
+     "size": 110,
+     "anim": "fade"
+    },
+    {
+     "t": 19.3,
+     "type": "yellow",
+     "text": "4 DEVICES",
+     "y": 705,
+     "size": 120,
+     "anim": "fade"
+    },
+    {
+     "t": 20.1,
+     "type": "pill",
+     "text": "PS5, PC, PHONE",
+     "y": 870,
+     "size": 54,
+     "anim": "fade"
+    },
+    {
+     "t": 20.7,
+     "type": "pill",
+     "text": "HOLD PS + A SHAPE BUTTON",
+     "y": 975,
+     "size": 46,
+     "anim": "fade",
+     "color": "yellow"
+    },
+    {
+     "t": 21.3,
+     "type": "sticker",
+     "text": "EACH PAIRING GETS A SLOT",
+     "y": 1090,
+     "size": 46,
+     "color": "green",
+     "angle": -3
+    }
+   ]
+  }
+ ]
+}
