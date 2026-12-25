@@ -82,3 +82,5 @@ Tyler linked the Page in vidIQ on Dec 18 (platformAccountId 1419055811298798, ca
 - Sun Dec 20 12:00 PM Ocarina easter egg posted OK (facebook.com/reel/1163512869814643). Mon Dec 21 AM: 205 views, 5s avg.
 - Mon Dec 21 7:00 PM Switch 2 system transfer (back catalog, backups.md QA-PASSED): 35c3d0c1-df8f-4a1b-b699-ddbcc053c12c
 - Wed Dec 23 7:00 PM PS4 to PS5 transfer (back catalog, backups.md QA-PASSED, Christmas wording fits): 9e843363-1eb1-4c3e-bc1a-801fde3a00cb
+
+- Dec 25: DualSense first setup (backup, QA PASS) scheduled via vidIQ Sun Dec 27 12:00 PM, postId 3f2faa9a-1e49-4a32-b0a6-fbcd56390c93. IG/TT get it Mon Dec 28.

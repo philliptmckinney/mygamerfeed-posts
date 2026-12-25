@@ -11,4 +11,4 @@ One line per reel: slug | status. Status is QA-PASSED (can be scheduled), NEEDS-
 - 2026-12-15-ps5-controller-rest-mode-charging | USED 2026-12-18
 - 2026-12-16-ps4-to-ps5-transfer | QA-PASSED (use by Dec 24: Christmas wording; on Facebook Dec 23, not yet on IG/TT/YT)
 - 2026-12-09-switch2-system-transfer | USED 2026-12-27 (IG 9:00 AM, TikTok 9:13 AM; YouTube already had the GTA 6 Short that day, Buffer allows 1 YouTube post per day)
-- 2026-12-25-dualsense-first-setup | NEEDS-QA (built Dec 25 by streak guard; PS5 DualSense pairing, update, 4-device slots; 24.3 s; music Nu Alkemi t, Some Kind Of Wonderful)
+- 2026-12-25-dualsense-first-setup | USED 2026-12-27 (FB Sun Dec 27 noon; IG/TT Mon Dec 28 noon; QA PASS Dec 25; PS5 DualSense pairing, update, 4-device slots; 24.3 s; music Nu Alkemi t, Some Kind Of Wonderful)
