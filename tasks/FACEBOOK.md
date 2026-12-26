@@ -84,3 +84,4 @@ Tyler linked the Page in vidIQ on Dec 18 (platformAccountId 1419055811298798, ca
 - Wed Dec 23 7:00 PM PS4 to PS5 transfer (back catalog, backups.md QA-PASSED, Christmas wording fits): 9e843363-1eb1-4c3e-bc1a-801fde3a00cb
 
 - Dec 25: DualSense first setup (backup, QA PASS) scheduled via vidIQ Sun Dec 27 12:00 PM, postId 3f2faa9a-1e49-4a32-b0a6-fbcd56390c93. IG/TT get it Mon Dec 28.
+- Dec 26: FB Mon Dec 28 gap. Drafted Xbox storage fix (QA-passed backup, never on FB) in vidIQ, postId 0c705467-49d6-41e9-a878-2c0dd776f6df, revision 832df0af, planned Mon Dec 28 12:00 PM. Publish was blocked by auto mode; waiting on Tyler's OK.
