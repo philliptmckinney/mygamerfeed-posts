@@ -9,6 +9,6 @@ One line per reel: slug | status. Status is QA-PASSED (can be scheduled), NEEDS-
 - 2026-12-13-switch2-parental-controls | USED 2026-12-16
 - 2026-12-14-xbox-storage-fix | USED 2026-12-17
 - 2026-12-15-ps5-controller-rest-mode-charging | USED 2026-12-18
-- 2026-12-16-ps4-to-ps5-transfer | QA-PASSED (use by Dec 24: Christmas wording; on Facebook Dec 23, not yet on IG/TT/YT)
+- 2026-12-16-ps4-to-ps5-transfer | USED 2026-12-29 (IG 9:00 AM, TikTok 9:13 AM, YouTube 9:26 AM; used after its Dec 24 note because it was the only QA-PASSED reel left: frame 1 "New PS5 for Christmas?" still reads right after Christmas, captions changed to "whoever just got a PS5" and TikTok "to your new PS5")
 - 2026-12-09-switch2-system-transfer | USED 2026-12-27 (IG 9:00 AM, TikTok 9:13 AM; YouTube already had the GTA 6 Short that day, Buffer allows 1 YouTube post per day)
 - 2026-12-25-dualsense-first-setup | USED 2026-12-27 (FB Sun Dec 27 noon; IG/TT Mon Dec 28 noon; QA PASS Dec 25; PS5 DualSense pairing, update, 4-device slots; 24.3 s; music Nu Alkemi t, Some Kind Of Wonderful)
