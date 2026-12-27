@@ -16,7 +16,7 @@
   "l2": "LEND YOUR GAMES",
   "stamp": "FOR 14 DAYS",
   "stamp_color": "red",
-  "pose": "shocked_b",
+  "pose": "merch_shocked",
   "bg": {
    "path": "press/switch2/ns2_handheld_float_hook.jpg",
    "credit": "IMAGE: NINTENDO",
@@ -77,7 +77,7 @@
      "t": 0.2,
      "type": "img",
      "y": 1290,
-     "path": "poses/mgf_pose_shocked_b_cutout.png",
+     "path": "poses/mgf_pose_merch_shocked_cutout.png",
      "h": 640,
      "anim": "hold"
     }
