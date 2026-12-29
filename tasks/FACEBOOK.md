@@ -86,3 +86,4 @@ Tyler linked the Page in vidIQ on Dec 18 (platformAccountId 1419055811298798, ca
 - Dec 25: DualSense first setup (backup, QA PASS) scheduled via vidIQ Sun Dec 27 12:00 PM, postId 3f2faa9a-1e49-4a32-b0a6-fbcd56390c93. IG/TT get it Mon Dec 28.
 - Dec 26: FB Mon Dec 28 gap. Drafted Xbox storage fix (QA-passed backup, never on FB) in vidIQ, postId 0c705467-49d6-41e9-a878-2c0dd776f6df, revision 832df0af, planned Mon Dec 28 12:00 PM. Publish was blocked by auto mode; waiting on Tyler's OK.
 - Dec 28 8:27 PM: Tyler approved. Xbox storage fix moved to Tue Dec 29 12:00 PM and published (scheduled) via vidIQ, postId 0c705467-49d6-41e9-a878-2c0dd776f6df.
+- Dec 29 5:45 PM: Virtual Game Cards via vidIQ Wed Dec 30 12:00 PM, postId 57e449cc-0934-4c48-8bbb-e9d3ff43f3dd. Xbox controller first setup via vidIQ Thu Dec 31 12:00 PM, postId 792514ba-57ff-415d-99f2-d5d8519326fc.
