@@ -1,0 +1,333 @@
+{
+ "vo": "assets/silent-0.3s.wav",
+ "tag": "SWITCH 2",
+ "tail": 24.0,
+ "calm": true,
+ "music": "/mnt/user-data/uploads/Music/Nu_Alkemi_t_East_London_instrumental_3_05.mp3",
+ "music_note": "Nu Alkemi$t, East London (instrumental); offset 100 s; not on the claimed list",
+ "music_offset": 100.0,
+ "seed": 237,
+ "sources": [
+  "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68402/",
+  "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68403/",
+  "https://support.nintendo.com/my/switch2/mastery/other-player/gameshare/local/index.html",
+  "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68390/"
+ ],
+ "cover": {
+  "l1": "ONE GAME",
+  "l2": "EVERYONE PLAYS",
+  "stamp": "SWITCH 2 GAMESHARE",
+  "stamp_color": "red",
+  "pose": "merch_shocked",
+  "bg": {
+   "path": "press/switch2/ns2_tabletop_9x16.jpg",
+   "credit": "IMAGE: NINTENDO",
+   "focus_x": 0.5
+  },
+  "stamp_size": 52
+ },
+ "scenes": [
+  {
+   "t0": 0.0,
+   "t1": 3.4,
+   "kind": "text",
+   "bg": {
+    "path": "press/switch2/ns2_tabletop_9x16.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.3,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "ONE GAME",
+     "y": 395,
+     "size": 130,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "text": "EVERYONE PLAYS",
+     "y": 540,
+     "size": 100,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "text": "NO SECOND COPY",
+     "y": 665,
+     "size": 52,
+     "anim": "hold",
+     "color": "red",
+     "angle": -5
+    },
+    {
+     "t": 0.7,
+     "type": "pill",
+     "text": "SWITCH 2 GAMESHARE",
+     "y": 810,
+     "size": 52,
+     "anim": "fade"
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_shocked_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    }
+   ]
+  },
+  {
+   "t0": 3.4,
+   "t1": 8.8,
+   "kind": "text",
+   "bg": {
+    "path": "press/switch2/ns2_joycon_hands_9x16.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.62,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 3.45,
+     "type": "num",
+     "text": "1",
+     "y": 390
+    },
+    {
+     "t": 3.5,
+     "type": "white",
+     "text": "HOST IT",
+     "y": 545,
+     "size": 130,
+     "anim": "fade"
+    },
+    {
+     "t": 4.2,
+     "type": "pill",
+     "text": "START A GAMESHARE GAME",
+     "y": 720,
+     "size": 50,
+     "anim": "fade"
+    },
+    {
+     "t": 4.8,
+     "type": "pill",
+     "text": "PICK GAMESHARE IN THE GAME",
+     "y": 825,
+     "size": 50,
+     "anim": "fade",
+     "color": "yellow"
+    },
+    {
+     "t": 5.3,
+     "type": "pill",
+     "text": "STEPS VARY BY GAME",
+     "y": 930,
+     "size": 46,
+     "anim": "fade"
+    },
+    {
+     "t": 6.0,
+     "type": "sticker",
+     "text": "ONLY A SWITCH 2 CAN SHARE",
+     "y": 1055,
+     "size": 38,
+     "anim": "fade",
+     "color": "green",
+     "angle": -3
+    }
+   ]
+  },
+  {
+   "t0": 8.8,
+   "t1": 14.2,
+   "kind": "text",
+   "bg": {
+    "path": "press/switch2/ns2_handheld_float_9x16.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.62,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 8.85,
+     "type": "num",
+     "text": "2",
+     "y": 390
+    },
+    {
+     "t": 8.9,
+     "type": "white",
+     "text": "JOIN IT",
+     "y": 545,
+     "size": 130,
+     "anim": "fade"
+    },
+    {
+     "t": 9.5,
+     "type": "pill",
+     "text": "HOME MENU: GAMESHARE ICON",
+     "y": 720,
+     "size": 50,
+     "anim": "fade"
+    },
+    {
+     "t": 9.9,
+     "type": "pill",
+     "text": "JOIN GAMESHARE",
+     "y": 825,
+     "size": 50,
+     "anim": "fade",
+     "color": "yellow"
+    },
+    {
+     "t": 10.3,
+     "type": "pill",
+     "text": "PICK A LOCAL USER",
+     "y": 930,
+     "size": 54,
+     "anim": "fade"
+    },
+    {
+     "t": 11.0,
+     "type": "sticker",
+     "text": "OG SWITCH CAN JOIN LOCALLY",
+     "y": 1055,
+     "size": 38,
+     "anim": "fade",
+     "color": "green",
+     "angle": -3
+    }
+   ]
+  },
+  {
+   "t0": 14.2,
+   "t1": 18.6,
+   "kind": "text",
+   "bg": {
+    "path": "press/switch2/ns2_tabletop_9x16.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.62,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 14.25,
+     "type": "num",
+     "text": "3",
+     "y": 390
+    },
+    {
+     "t": 14.3,
+     "type": "white",
+     "text": "ONLINE?",
+     "y": 545,
+     "size": 150,
+     "anim": "fade"
+    },
+    {
+     "t": 14.6,
+     "type": "yellow",
+     "text": "USE GAMECHAT",
+     "y": 700,
+     "size": 110,
+     "anim": "fade"
+    },
+    {
+     "t": 15.3,
+     "type": "pill",
+     "text": "SWITCH 2 ONLY",
+     "y": 860,
+     "size": 54,
+     "anim": "fade"
+    },
+    {
+     "t": 15.9,
+     "type": "sticker",
+     "text": "EVERYONE NEEDS SWITCH ONLINE",
+     "y": 985,
+     "size": 46,
+     "anim": "fade",
+     "color": "green",
+     "angle": -3
+    }
+   ]
+  },
+  {
+   "t0": 18.6,
+   "t1": 99,
+   "kind": "text",
+   "bg": {
+    "path": "press/switch2/ns2_joycon_hands_9x16.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.3,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 18.65,
+     "type": "pill",
+     "text": "THE ONE PEOPLE MISS",
+     "y": 425,
+     "size": 50,
+     "anim": "fade",
+     "color": "yellow"
+    },
+    {
+     "t": 18.8,
+     "type": "white",
+     "text": "LOCAL IS FREE",
+     "y": 560,
+     "size": 100,
+     "anim": "fade"
+    },
+    {
+     "t": 19.1,
+     "type": "yellow",
+     "text": "NO SWITCH ONLINE",
+     "y": 705,
+     "size": 100,
+     "anim": "fade"
+    },
+    {
+     "t": 19.9,
+     "type": "pill",
+     "text": "NEEDED IN THE SAME ROOM",
+     "y": 870,
+     "size": 46,
+     "anim": "fade"
+    },
+    {
+     "t": 20.5,
+     "type": "pill",
+     "text": "SESSION ENDS?",
+     "y": 975,
+     "size": 54,
+     "anim": "fade",
+     "color": "yellow"
+    },
+    {
+     "t": 21.1,
+     "type": "sticker",
+     "text": "SO DOES THEIR COPY",
+     "y": 1090,
+     "size": 46,
+     "anim": "fade",
+     "color": "green",
+     "angle": -3
+    }
+   ]
+  }
+ ]
+}
