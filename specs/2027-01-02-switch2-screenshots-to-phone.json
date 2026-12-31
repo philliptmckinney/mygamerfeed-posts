@@ -1,0 +1,332 @@
+{
+ "vo": "assets/silent-0.3s.wav",
+ "tag": "SWITCH 2",
+ "tail": 24.0,
+ "calm": true,
+ "music": "/mnt/user-data/uploads/Music/Nu_Alkemi_t_East_London_instrumental_3_05.mp3",
+ "music_note": "Nu Alkemi$t, East London (instrumental); offset 130 s; not on the claimed list",
+ "music_offset": 130.0,
+ "seed": 241,
+ "sources": [
+  "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68386/",
+  "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68387/",
+  "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68344/"
+ ],
+ "cover": {
+  "l1": "SCREENSHOTS",
+  "l2": "TO YOUR PHONE",
+  "stamp": "SWITCH 2 ALBUM",
+  "stamp_color": "red",
+  "pose": "merch_shocked",
+  "bg": {
+   "path": "press/switch2/ns2_tabletop_9x16.jpg",
+   "credit": "IMAGE: NINTENDO",
+   "focus_x": 0.5
+  },
+  "stamp_size": 52
+ },
+ "scenes": [
+  {
+   "t0": 0.0,
+   "t1": 3.4,
+   "kind": "text",
+   "bg": {
+    "path": "press/switch2/ns2_tabletop_9x16.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.3,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "SCREENSHOTS",
+     "y": 395,
+     "size": 120,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "text": "TO YOUR PHONE",
+     "y": 540,
+     "size": 96,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "text": "NO CABLE NEEDED",
+     "y": 665,
+     "size": 52,
+     "anim": "hold",
+     "color": "red",
+     "angle": -5
+    },
+    {
+     "t": 0.7,
+     "type": "pill",
+     "text": "SWITCH 2 ALBUM",
+     "y": 810,
+     "size": 52,
+     "anim": "fade"
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_shocked_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    }
+   ]
+  },
+  {
+   "t0": 3.4,
+   "t1": 8.8,
+   "kind": "text",
+   "bg": {
+    "path": "press/switch2/ns2_joycon_hands_9x16.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.62,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 3.45,
+     "type": "num",
+     "text": "1",
+     "y": 390
+    },
+    {
+     "t": 3.5,
+     "type": "white",
+     "text": "GET THE APP",
+     "y": 545,
+     "size": 120,
+     "anim": "fade"
+    },
+    {
+     "t": 4.2,
+     "type": "pill",
+     "text": "NINTENDO SWITCH APP",
+     "y": 720,
+     "size": 50,
+     "anim": "fade"
+    },
+    {
+     "t": 4.8,
+     "type": "pill",
+     "text": "SAME NINTENDO ACCOUNT",
+     "y": 825,
+     "size": 48,
+     "anim": "fade",
+     "color": "yellow"
+    },
+    {
+     "t": 5.3,
+     "type": "pill",
+     "text": "CONSOLE ONLINE",
+     "y": 930,
+     "size": 50,
+     "anim": "fade"
+    },
+    {
+     "t": 6.0,
+     "type": "sticker",
+     "text": "SIGN IN ON BOTH",
+     "y": 1055,
+     "size": 40,
+     "anim": "fade",
+     "color": "green",
+     "angle": -3
+    }
+   ]
+  },
+  {
+   "t0": 8.8,
+   "t1": 14.2,
+   "kind": "text",
+   "bg": {
+    "path": "press/switch2/ns2_handheld_float_9x16.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.62,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 8.85,
+     "type": "num",
+     "text": "2",
+     "y": 390
+    },
+    {
+     "t": 8.9,
+     "type": "white",
+     "text": "UPLOAD",
+     "y": 545,
+     "size": 140,
+     "anim": "fade"
+    },
+    {
+     "t": 9.5,
+     "type": "pill",
+     "text": "HOME MENU: ALBUM",
+     "y": 720,
+     "size": 50,
+     "anim": "fade"
+    },
+    {
+     "t": 9.9,
+     "type": "pill",
+     "text": "PICK ONE, PRESS A",
+     "y": 825,
+     "size": 50,
+     "anim": "fade",
+     "color": "yellow"
+    },
+    {
+     "t": 10.3,
+     "type": "pill",
+     "text": "UPLOAD TO SMART DEVICE",
+     "y": 930,
+     "size": 42,
+     "anim": "fade"
+    },
+    {
+     "t": 11.0,
+     "type": "sticker",
+     "text": "QUICK ACTIONS: UP TO 100",
+     "y": 1055,
+     "size": 38,
+     "anim": "fade",
+     "color": "green",
+     "angle": -3
+    }
+   ]
+  },
+  {
+   "t0": 14.2,
+   "t1": 18.6,
+   "kind": "text",
+   "bg": {
+    "path": "press/switch2/ns2_tabletop_9x16.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.62,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 14.25,
+     "type": "num",
+     "text": "3",
+     "y": 390
+    },
+    {
+     "t": 14.3,
+     "type": "white",
+     "text": "SAVE IT",
+     "y": 545,
+     "size": 150,
+     "anim": "fade"
+    },
+    {
+     "t": 14.6,
+     "type": "yellow",
+     "text": "FROM THE APP",
+     "y": 700,
+     "size": 100,
+     "anim": "fade"
+    },
+    {
+     "t": 15.3,
+     "type": "pill",
+     "text": "SAVE OR SHARE",
+     "y": 860,
+     "size": 54,
+     "anim": "fade"
+    },
+    {
+     "t": 15.9,
+     "type": "sticker",
+     "text": "KEPT FOR 30 DAYS",
+     "y": 985,
+     "size": 46,
+     "anim": "fade",
+     "color": "green",
+     "angle": -3
+    }
+   ]
+  },
+  {
+   "t0": 18.6,
+   "t1": 99,
+   "kind": "text",
+   "bg": {
+    "path": "press/switch2/ns2_joycon_hands_9x16.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "mode": "full",
+    "dim": 0.3,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 18.65,
+     "type": "pill",
+     "text": "THE ONE PEOPLE MISS",
+     "y": 425,
+     "size": 50,
+     "anim": "fade",
+     "color": "yellow"
+    },
+    {
+     "t": 18.8,
+     "type": "white",
+     "text": "TURN ON",
+     "y": 560,
+     "size": 100,
+     "anim": "fade"
+    },
+    {
+     "t": 19.1,
+     "type": "yellow",
+     "text": "AUTOMATIC UPLOADS",
+     "y": 705,
+     "size": 80,
+     "anim": "fade"
+    },
+    {
+     "t": 19.9,
+     "type": "pill",
+     "text": "ALBUM: UPLOAD SETTINGS",
+     "y": 870,
+     "size": 44,
+     "anim": "fade"
+    },
+    {
+     "t": 20.5,
+     "type": "pill",
+     "text": "NOW EVERY CAPTURE",
+     "y": 975,
+     "size": 48,
+     "anim": "fade",
+     "color": "yellow"
+    },
+    {
+     "t": 21.1,
+     "type": "sticker",
+     "text": "LANDS ON YOUR PHONE",
+     "y": 1090,
+     "size": 44,
+     "anim": "fade",
+     "color": "green",
+     "angle": -3
+    }
+   ]
+  }
+ ]
+}

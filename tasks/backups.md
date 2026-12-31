@@ -17,3 +17,4 @@ One line per reel: slug | status. Status is QA-PASSED (can be scheduled), NEEDS-
 - 2026-12-30-switch2-pro-controller-setup | USED 2027-01-01 (IG/TT Fri Jan 1 9 AM, FB Mon Jan 4 noon; QA PASS Dec 30; built Dec 30 by boss chat because streak guard is on hold while the Mac is offline; Switch 2 Pro Controller: pair, GL/GR, C Button, Switch 2 only; 24.3 s)
 - 2026-12-31-switch2-gameshare | USED 2027-01-02 (IG/TT Sat Jan 2 9 AM, FB Tue Jan 5 noon; QA PASS Dec 31; built Dec 31 by boss chat; streak guard on hold; Switch 2 GameShare: host, join, online via GameChat, local is free; 24.3 s)
 - 2027-01-01-ps5-remote-play | USED 2027-01-03 (IG/TT Sun Jan 3 9 AM, FB Wed Jan 6 noon; QA PASS Dec 31; built Dec 31 by boss chat; PS5 Remote Play setup: enable, rest mode, app, wired/5GHz; 24.3 s)
+- 2027-01-02-switch2-screenshots-to-phone | NEEDS-QA (built Dec 31 by boss; for IG/TT Mon Jan 4, FB Thu Jan 7)
