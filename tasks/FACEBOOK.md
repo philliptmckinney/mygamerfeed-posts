@@ -90,3 +90,4 @@ Tyler linked the Page in vidIQ on Dec 18 (platformAccountId 1419055811298798, ca
 - Dec 29 7:00 PM (Tyler: "we can't keep dropping the ball"): FB filled through Sun Jan 3 via vidIQ, noon each: Fri Jan 1 Switch 2 stick drift (13f46d6b-3be5-428f-9155-59896584ed9c), Sat Jan 2 PS5 3D audio (f057729e-5693-48a4-b800-c116eb3f1bab), Sun Jan 3 PS5 controller rest mode charging (4ce9914d-ded2-43c3-a0d4-fd439f0991cd). Skipped parental controls (gift/Christmas caption wording). No unused FB backups left except parental controls (needs caption rewrite).
 - Dec 30: Switch 2 Pro Controller via vidIQ Mon Jan 4 12:00 PM, postId 00ad7c43-6b1e-4fc6-9b7c-fac20e06c7fd.
 - Dec 31: Switch 2 GameShare via vidIQ Tue Jan 5 12:00 PM, postId 51b30af7-6646-4a41-aeb2-b1b8580e9ba4.
+- Dec 31: PS5 Remote Play via vidIQ Wed Jan 6 12:00 PM, postId 99b23a11-7157-4ec3-91f1-5772f5919f99.
