@@ -295,17 +295,17 @@
     {
      "t": 19.1,
      "type": "yellow",
-     "text": "NO SWITCH ONLINE",
+     "text": "NO SWITCH ONLINE NEEDED",
      "y": 705,
-     "size": 100,
+     "size": 78,
      "anim": "fade"
     },
     {
      "t": 19.9,
      "type": "pill",
-     "text": "NEEDED IN THE SAME ROOM",
+     "text": "WHEN YOU'RE IN THE SAME ROOM",
      "y": 870,
-     "size": 46,
+     "size": 42,
      "anim": "fade"
     },
     {
@@ -320,7 +320,7 @@
     {
      "t": 21.1,
      "type": "sticker",
-     "text": "SO DOES THEIR COPY",
+     "text": "SO DOES THEIR ACCESS",
      "y": 1090,
      "size": 46,
      "anim": "fade",
