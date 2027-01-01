@@ -93,3 +93,4 @@ Tyler linked the Page in vidIQ on Dec 18 (platformAccountId 1419055811298798, ca
 - Dec 31: PS5 Remote Play via vidIQ Wed Jan 6 12:00 PM, postId 99b23a11-7157-4ec3-91f1-5772f5919f99.
 - Dec 31: Switch 2 screenshots to phone via vidIQ Thu Jan 7 12:00 PM, postId 79428974-adfb-4db8-816d-62b288be7629.
 - Jan 1: Xbox Quick Resume via vidIQ Fri Jan 8 12:00 PM, postId 8d2e2d6a-06cd-4c4e-b398-cf5b4310edb2.
+- Jan 1: PS5 Safe Mode via vidIQ Sat Jan 9 12:00 PM, postId cc86d58c-1e71-4927-af11-c40e7656be3c (first with UTM gift-guide link).
