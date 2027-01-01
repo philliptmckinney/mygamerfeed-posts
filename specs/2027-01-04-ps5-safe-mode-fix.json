@@ -85,7 +85,7 @@
    "t1": 8.8,
    "kind": "text",
    "bg": {
-    "path": "press/playstation/ps5-dualsense-grey-gradient-background-block-desktop-01-en-30aug23.jpg",
+    "path": "press/playstation/prism-collection-controllers-xf-background-desktop-01-en-12oct26.jpg",
     "credit": "IMAGE: SONY INTERACTIVE ENTERTAINMENT",
     "mode": "full",
     "dim": 0.62,
@@ -220,8 +220,8 @@
      "t": 14.6,
      "type": "yellow",
      "y": 700,
-     "text": "OR LAG?",
-     "size": 110,
+     "text": "OR SLOWDOWN?",
+     "size": 100,
      "anim": "fade"
     },
     {
@@ -236,7 +236,7 @@
      "t": 15.7,
      "type": "pill",
      "y": 965,
-     "text": "LAG: CLEAR SYSTEM CACHE",
+     "text": "SLOW: CLEAR SYSTEM CACHE",
      "size": 46,
      "anim": "fade",
      "color": "yellow"
@@ -269,7 +269,7 @@
      "t": 18.65,
      "type": "pill",
      "y": 425,
-     "text": "THE ONE PEOPLE MISS",
+     "text": "KNOW THIS FIRST",
      "size": 50,
      "anim": "fade",
      "color": "yellow"
@@ -294,7 +294,7 @@
      "t": 19.9,
      "type": "pill",
      "y": 870,
-     "text": "SAFE MODE OPTION 3",
+     "text": "INSTEAD, TRY OPTION 3",
      "size": 46,
      "anim": "fade"
     },
@@ -311,8 +311,8 @@
      "t": 21.1,
      "type": "sticker",
      "y": 1090,
-     "text": "IT DOESN'T ERASE DATA",
-     "size": 44,
+     "text": "THIS ONE DOESN'T ERASE DATA",
+     "size": 40,
      "anim": "fade",
      "color": "green",
      "angle": -3
