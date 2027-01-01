@@ -140,7 +140,7 @@
    "t1": 14.2,
    "kind": "text",
    "bg": {
-    "path": "press/xbox/xsx_gallery_03.png",
+    "path": "press/xbox/xsx_ports_portrait.jpg",
     "credit": "IMAGE: MICROSOFT",
     "mode": "full",
     "dim": 0.8,
@@ -268,7 +268,7 @@
     {
      "t": 18.65,
      "type": "pill",
-     "text": "THE ONE PEOPLE MISS",
+     "text": "DON'T SKIP THIS",
      "y": 425,
      "size": 50,
      "anim": "fade",
