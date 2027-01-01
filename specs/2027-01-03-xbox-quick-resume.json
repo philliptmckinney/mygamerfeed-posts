@@ -1,0 +1,323 @@
+{
+ "vo": "assets/silent-0.3s.wav",
+ "tag": "XBOX",
+ "tail": 24.0,
+ "calm": true,
+ "music": "/mnt/user-data/uploads/Music/Matt_Wigton_Good_Times_instrumental_4_00.mp3",
+ "music_note": "Matt Wigton, Good Times (instrumental), from ~/mygamerfeed/Music; about 120 BPM; not on the claimed list; offset 170 s is a steady 27 s window (RMS min/mean 0.86, no gaps; earlier reels used offsets 6 to 150)",
+ "music_offset": 170.0,
+ "seed": 251,
+ "sources": [
+  "https://support.xbox.com/en-US/help/games-apps/game-setup-and-play/get-back-to-your-game-instantly-with-quick-resume"
+ ],
+ "cover": {
+  "l1": "XBOX",
+  "l2": "QUICK RESUME",
+  "stamp": "USE IT RIGHT",
+  "stamp_color": "red",
+  "pose": "merch_point",
+  "bg": {
+   "path": "press/xbox/xsx_console_portrait.jpg",
+   "credit": "IMAGE: MICROSOFT",
+   "focus_x": 0.5
+  },
+  "stamp_size": 52
+ },
+ "scenes": [
+  {
+   "t0": 0.0,
+   "t1": 3.4,
+   "kind": "text",
+   "bg": {
+    "path": "press/xbox/xsx_console_portrait.jpg",
+    "credit": "IMAGE: MICROSOFT",
+    "mode": "full",
+    "dim": 0.3,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "XBOX",
+     "y": 395,
+     "size": 130,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "text": "QUICK RESUME",
+     "y": 540,
+     "size": 110,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "text": "USE IT RIGHT",
+     "y": 665,
+     "size": 52,
+     "anim": "hold",
+     "color": "red",
+     "angle": -5
+    },
+    {
+     "t": 0.7,
+     "type": "pill",
+     "text": "HOLDS 3 SERIES X|S GAMES",
+     "y": 810,
+     "size": 48,
+     "anim": "fade"
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_point_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    }
+   ]
+  },
+  {
+   "t0": 3.4,
+   "t1": 8.8,
+   "kind": "text",
+   "bg": {
+    "path": "press/xbox/xsx_gallery_02.png",
+    "credit": "IMAGE: MICROSOFT",
+    "mode": "full",
+    "dim": 0.62,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 3.45,
+     "type": "num",
+     "text": "1",
+     "y": 390
+    },
+    {
+     "t": 3.5,
+     "type": "white",
+     "text": "FIND THEM",
+     "y": 545,
+     "size": 130,
+     "anim": "fade"
+    },
+    {
+     "t": 4.2,
+     "type": "pill",
+     "text": "MY GAMES & APPS > SEE ALL",
+     "y": 720,
+     "size": 48,
+     "anim": "fade"
+    },
+    {
+     "t": 4.8,
+     "type": "pill",
+     "text": "GROUPS > QUICK RESUME",
+     "y": 825,
+     "size": 50,
+     "anim": "fade",
+     "color": "yellow"
+    },
+    {
+     "t": 5.5,
+     "type": "sticker",
+     "text": "OR TOP RIGHT OF THE GUIDE",
+     "y": 955,
+     "size": 42,
+     "anim": "fade",
+     "color": "green",
+     "angle": -3
+    }
+   ]
+  },
+  {
+   "t0": 8.8,
+   "t1": 14.2,
+   "kind": "text",
+   "bg": {
+    "path": "press/xbox/xsx_gallery_03.png",
+    "credit": "IMAGE: MICROSOFT",
+    "mode": "full",
+    "dim": 0.8,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 8.85,
+     "type": "num",
+     "text": "2",
+     "y": 390
+    },
+    {
+     "t": 8.9,
+     "type": "white",
+     "text": "PIN 2 GAMES",
+     "y": 545,
+     "size": 120,
+     "anim": "fade"
+    },
+    {
+     "t": 9.5,
+     "type": "pill",
+     "text": "HIGHLIGHT THE GAME",
+     "y": 720,
+     "size": 50,
+     "anim": "fade"
+    },
+    {
+     "t": 10.0,
+     "type": "pill",
+     "text": "MENU > PIN TO QUICK RESUME",
+     "y": 825,
+     "size": 46,
+     "anim": "fade",
+     "color": "yellow"
+    },
+    {
+     "t": 10.8,
+     "type": "sticker",
+     "text": "THEY STAY, WHATEVER YOU LAUNCH",
+     "y": 955,
+     "size": 38,
+     "anim": "fade",
+     "color": "green",
+     "angle": -3
+    }
+   ]
+  },
+  {
+   "t0": 14.2,
+   "t1": 18.6,
+   "kind": "text",
+   "bg": {
+    "path": "press/xbox/xsx_gallery_01.png",
+    "credit": "IMAGE: MICROSOFT",
+    "mode": "full",
+    "dim": 0.7,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 14.25,
+     "type": "num",
+     "text": "3",
+     "y": 390
+    },
+    {
+     "t": 14.3,
+     "type": "white",
+     "text": "ONLINE GAME",
+     "y": 545,
+     "size": 120,
+     "anim": "fade"
+    },
+    {
+     "t": 14.6,
+     "type": "yellow",
+     "text": "ACTING UP?",
+     "y": 700,
+     "size": 110,
+     "anim": "fade"
+    },
+    {
+     "t": 15.2,
+     "type": "pill",
+     "text": "MENU > MANAGE GAME AND ADD-ONS",
+     "y": 860,
+     "size": 40,
+     "anim": "fade"
+    },
+    {
+     "t": 15.7,
+     "type": "pill",
+     "text": "QUICK RESUME SETTINGS",
+     "y": 965,
+     "size": 48,
+     "anim": "fade",
+     "color": "yellow"
+    },
+    {
+     "t": 16.3,
+     "type": "sticker",
+     "text": "DISABLE IT FOR THAT GAME",
+     "y": 1090,
+     "size": 42,
+     "anim": "fade",
+     "color": "green",
+     "angle": -3
+    }
+   ]
+  },
+  {
+   "t0": 18.6,
+   "t1": 99,
+   "kind": "text",
+   "bg": {
+    "path": "press/xbox/xsx_console_portrait.jpg",
+    "credit": "IMAGE: MICROSOFT",
+    "mode": "full",
+    "dim": 0.62,
+    "focus_x": 0.5
+   },
+   "items": [
+    {
+     "t": 18.65,
+     "type": "pill",
+     "text": "THE ONE PEOPLE MISS",
+     "y": 425,
+     "size": 50,
+     "anim": "fade",
+     "color": "yellow"
+    },
+    {
+     "t": 18.8,
+     "type": "white",
+     "text": "SAVE BEFORE",
+     "y": 560,
+     "size": 110,
+     "anim": "fade"
+    },
+    {
+     "t": 19.1,
+     "type": "yellow",
+     "text": "YOU SWITCH",
+     "y": 705,
+     "size": 110,
+     "anim": "fade"
+    },
+    {
+     "t": 19.9,
+     "type": "pill",
+     "text": "IF QUICK RESUME IS LOST",
+     "y": 870,
+     "size": 46,
+     "anim": "fade"
+    },
+    {
+     "t": 20.5,
+     "type": "pill",
+     "text": "UNSAVED PROGRESS GOES TOO",
+     "y": 975,
+     "size": 46,
+     "anim": "fade",
+     "color": "yellow"
+    },
+    {
+     "t": 21.1,
+     "type": "sticker",
+     "text": "XBOX SAYS SAVE FIRST",
+     "y": 1090,
+     "size": 46,
+     "anim": "fade",
+     "color": "green",
+     "angle": -3
+    }
+   ]
+  }
+ ]
+}
