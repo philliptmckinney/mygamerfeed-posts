@@ -5,7 +5,7 @@ Page: My Gamer Feed, id 61596810372939, asset_id 1419055811298798. Not linked to
 ## PRIMARY ROUTE (Dec 18): vidIQ Facebook Pages publishing
 Tyler linked the Page in vidIQ on Dec 18 (platformAccountId 1419055811298798, canPublish true). Facebook posts are free (only X costs credits). STANDING APPROVAL (Tyler, Dec 18: "This approval covers future Facebook posts of reels that have passed QA. I approve."): publish QA-passed reels without asking each time.
 1. vidiq_video_upload(url=raw GitHub URL of reels/<slug>.mp4) gives uploadId. No size cap issue, no shrinking needed.
-2. vidiq_social_post_draft_create: media [{type:video,id:uploadId}], text = IG caption with "at the link in our bio" changed to "at mygamerfeed.com", destinations [{platform:FACEBOOK_PAGES, platformAccountId:"1419055811298798", publishAt:"<ISO with -06:00>"}].
+2. vidiq_social_post_draft_create: media [{type:video,id:uploadId}], text = IG caption with "Our free gamer gift guide is at the link in our bio." replaced by the QA_REEL rule 5 UTM line "Free gamer gift guide: https://mygamerfeed.com/pages/gamer-gift-guide?utm_source=facebook&utm_medium=social&utm_campaign=<reel-slug>" (from Jan 1; posts scheduled before that use "at mygamerfeed.com"), destinations [{platform:FACEBOOK_PAGES, platformAccountId:"1419055811298798", publishAt:"<ISO with -06:00>"}].
 3. vidiq_social_post_publish(postId, revision). Decline the paid captions/pause-removal offers (reels already have on-screen text; VO edits are final).
 4. Log the postId here. Check vidiq_social_post_status after the time passes.
 
