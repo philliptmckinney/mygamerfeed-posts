@@ -1,0 +1,333 @@
+{
+ "vo": "assets/silent-0.3s.wav",
+ "tag": "JANUARY",
+ "tail": 24.0,
+ "calm": true,
+ "music": "/mnt/user-data/uploads/Music/Nu_Alkemi_t_East_London_instrumental_3_05.mp3",
+ "music_note": "Nu Alkemi$t, East London (instrumental); offset 15 s; not on the claimed list",
+ "music_offset": 15.0,
+ "seed": 251,
+ "sources": [
+  "https://sega.co.jp/en/release/260608_3.html",
+  "https://www.gematsu.com/2026/10/forza-horizon-6-for-ps5-launches-january-26-2027-alongside-first-expansion",
+  "https://blog.playstation.com/2026/09/03/until-dawn-2-launches-january-28/",
+  "https://www.nintendo.com/us/store/products/metroid-ravenous-switch-2/"
+ ],
+ "cover": {
+  "l1": "4 BIG GAMES",
+  "l2": "THIS JANUARY",
+  "stamp": "MARK YOUR CALENDAR",
+  "stamp_color": "red",
+  "pose": "merch_shocked",
+  "bg": {
+   "path": "press/playstation/prism-collection-controllers-xf-background-desktop-01-en-12oct26.jpg",
+   "credit": "IMAGE: SONY",
+   "focus_x": 0.5
+  },
+  "stamp_size": 52
+ },
+ "scenes": [
+  {
+   "t0": 0.0,
+   "t1": 3.4,
+   "kind": "text",
+   "bg": {
+    "path": "press/playstation/prism-collection-controllers-xf-background-desktop-01-en-12oct26.jpg",
+    "credit": "IMAGE: SONY",
+    "focus_x": 0.5,
+    "mode": "full",
+    "dim": 0.3
+   },
+   "items": [
+    {
+     "t": 0.2,
+     "type": "white",
+     "text": "4 BIG GAMES",
+     "y": 395,
+     "size": 120,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "yellow",
+     "text": "THIS JANUARY",
+     "y": 540,
+     "size": 100,
+     "anim": "hold"
+    },
+    {
+     "t": 0.2,
+     "type": "sticker",
+     "text": "MARK YOUR CALENDAR",
+     "y": 665,
+     "size": 46,
+     "anim": "hold",
+     "color": "red",
+     "angle": -5
+    },
+    {
+     "t": 0.7,
+     "type": "pill",
+     "text": "JANUARY 2027",
+     "y": 810,
+     "size": 52,
+     "anim": "fade"
+    },
+    {
+     "t": 0.2,
+     "type": "img",
+     "y": 1290,
+     "path": "poses/mgf_pose_merch_shocked_cutout.png",
+     "h": 640,
+     "anim": "hold"
+    }
+   ]
+  },
+  {
+   "t0": 3.4,
+   "t1": 8.8,
+   "kind": "text",
+   "bg": {
+    "path": "press/xbox/xsx_glow_portrait.jpg",
+    "credit": "IMAGE: MICROSOFT",
+    "focus_x": 0.5,
+    "mode": "full",
+    "dim": 0.62
+   },
+   "items": [
+    {
+     "t": 3.45,
+     "type": "num",
+     "text": "1",
+     "y": 390
+    },
+    {
+     "t": 3.5,
+     "type": "white",
+     "text": "JAN 15",
+     "y": 545,
+     "size": 150,
+     "anim": "fade"
+    },
+    {
+     "t": 4.2,
+     "type": "pill",
+     "text": "STRANGER THAN HEAVEN",
+     "y": 720,
+     "size": 44,
+     "anim": "fade"
+    },
+    {
+     "t": 4.8,
+     "type": "pill",
+     "text": "FROM THE LIKE A DRAGON TEAM",
+     "y": 825,
+     "size": 38,
+     "anim": "fade",
+     "color": "yellow"
+    },
+    {
+     "t": 5.3,
+     "type": "pill",
+     "text": "PS5, XBOX AND PC",
+     "y": 930,
+     "size": 50,
+     "anim": "fade"
+    },
+    {
+     "t": 6.0,
+     "type": "sticker",
+     "text": "DAY ONE ON GAME PASS",
+     "y": 1055,
+     "size": 40,
+     "anim": "fade",
+     "color": "green",
+     "angle": -3
+    }
+   ]
+  },
+  {
+   "t0": 8.8,
+   "t1": 14.2,
+   "kind": "text",
+   "bg": {
+    "path": "press/playstation/prism-collection-controllers-xf-background-desktop-01-en-12oct26.jpg",
+    "credit": "IMAGE: SONY",
+    "focus_x": 0.5,
+    "mode": "full",
+    "dim": 0.62
+   },
+   "items": [
+    {
+     "t": 8.85,
+     "type": "num",
+     "text": "2",
+     "y": 390
+    },
+    {
+     "t": 8.9,
+     "type": "white",
+     "text": "JAN 26",
+     "y": 545,
+     "size": 150,
+     "anim": "fade"
+    },
+    {
+     "t": 9.5,
+     "type": "pill",
+     "text": "FORZA HORIZON 6",
+     "y": 720,
+     "size": 50,
+     "anim": "fade"
+    },
+    {
+     "t": 9.9,
+     "type": "pill",
+     "text": "FINALLY ON PS5",
+     "y": 825,
+     "size": 52,
+     "anim": "fade",
+     "color": "yellow"
+    },
+    {
+     "t": 10.3,
+     "type": "pill",
+     "text": "PREMIUM PLAYS JAN 21",
+     "y": 930,
+     "size": 46,
+     "anim": "fade"
+    },
+    {
+     "t": 11.0,
+     "type": "sticker",
+     "text": "FIRST EXPANSION TOO",
+     "y": 1055,
+     "size": 40,
+     "anim": "fade",
+     "color": "green",
+     "angle": -3
+    }
+   ]
+  },
+  {
+   "t0": 14.2,
+   "t1": 18.6,
+   "kind": "text",
+   "bg": {
+    "path": "press/playstation/Prism-Collection-video-homepage-hero-desktop-thumb-01-en-09oct26.jpg",
+    "credit": "IMAGE: SONY",
+    "focus_x": 0.5,
+    "mode": "full",
+    "dim": 0.78
+   },
+   "items": [
+    {
+     "t": 14.25,
+     "type": "num",
+     "text": "3",
+     "y": 390
+    },
+    {
+     "t": 14.3,
+     "type": "white",
+     "text": "JAN 28",
+     "y": 545,
+     "size": 150,
+     "anim": "fade"
+    },
+    {
+     "t": 14.6,
+     "type": "yellow",
+     "text": "UNTIL DAWN 2",
+     "y": 700,
+     "size": 100,
+     "anim": "fade"
+    },
+    {
+     "t": 15.3,
+     "type": "pill",
+     "text": "PS5 ONLY",
+     "y": 860,
+     "size": 54,
+     "anim": "fade"
+    },
+    {
+     "t": 15.9,
+     "type": "sticker",
+     "text": "EVERY CHOICE MATTERS",
+     "y": 985,
+     "size": 46,
+     "anim": "fade",
+     "color": "green",
+     "angle": -3
+    }
+   ]
+  },
+  {
+   "t0": 18.6,
+   "t1": 99,
+   "kind": "text",
+   "bg": {
+    "path": "press/switch2/ns2_handheld_float_9x16.jpg",
+    "credit": "IMAGE: NINTENDO",
+    "focus_x": 0.5,
+    "mode": "full",
+    "dim": 0.3
+   },
+   "items": [
+    {
+     "t": 18.65,
+     "type": "pill",
+     "text": "SAME DAY",
+     "y": 425,
+     "size": 50,
+     "anim": "fade",
+     "color": "yellow"
+    },
+    {
+     "t": 18.8,
+     "type": "white",
+     "text": "METROID",
+     "y": 560,
+     "size": 110,
+     "anim": "fade"
+    },
+    {
+     "t": 19.1,
+     "type": "yellow",
+     "text": "RAVENOUS",
+     "y": 705,
+     "size": 100,
+     "anim": "fade"
+    },
+    {
+     "t": 19.9,
+     "type": "pill",
+     "text": "NEW 2D METROID",
+     "y": 870,
+     "size": 46,
+     "anim": "fade"
+    },
+    {
+     "t": 20.5,
+     "type": "pill",
+     "text": "SWITCH 2 ONLY",
+     "y": 975,
+     "size": 52,
+     "anim": "fade",
+     "color": "yellow"
+    },
+    {
+     "t": 21.1,
+     "type": "sticker",
+     "text": "ALSO JAN 28",
+     "y": 1090,
+     "size": 46,
+     "anim": "fade",
+     "color": "green",
+     "angle": -3
+    }
+   ]
+  }
+ ]
+}
